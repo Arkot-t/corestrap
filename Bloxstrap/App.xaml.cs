@@ -13,22 +13,21 @@ namespace Bloxstrap
     /// </summary>
     public partial class App : Application
     {
+        // TODO: move the rest of these to StaticContent.cs at some point
 #if QA_BUILD
-        public const string ProjectName = "Bloxstrap-QA";
+        public const string ProjectName = "Corestrap-QA";
 #else
-        public const string ProjectName = "Bloxstrap";
+        public const string ProjectName = "Corestrap";
 #endif
-        public const string ProjectOwner = "Bloxstrap";
-        public const string ProjectRepository = "bloxstraplabs/bloxstrap";
-        public const string ProjectDownloadLink = "https://bloxstraplabs.com";
-        public const string ProjectHelpLink = "https://bloxstraplabs.com/wiki/help/";
-        public const string ProjectSupportLink = "https://github.com/bloxstraplabs/bloxstrap/issues/new";
+        public const string ProjectOwner = "Selvoxel Software";
+        public const string ProjectRepository = "selvoxel/corestrap";
 
         public const string RobloxPlayerAppName = "RobloxPlayerBeta";
         public const string RobloxStudioAppName = "RobloxStudioBeta";
 
         // simple shorthand for extremely frequently used and long string - this goes under HKCU
-        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\{ProjectName}";
+        // old subkey name is kept for compatibility purposes
+        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Bloxstrap";
 
         public static LaunchSettings LaunchSettings { get; private set; } = null!;
 
@@ -148,10 +147,10 @@ namespace Bloxstrap
         {
             // dont let user switch web environment if debug mode is not on
             if (Settings.Prop.WebEnvironment == WebEnvironment.Production || !Settings.Prop.DeveloperMode)
-                return "services.bloxstraplabs.com";
+                return "services.corestrap.app";
 
             string? sub = Settings.Prop.WebEnvironment.GetDescription();
-            return $"services-{sub}.bloxstraplabs.com";
+            return $"services-{sub}.corestrap.app";
         }
 
         public static bool CanSendLogs()
@@ -357,6 +356,13 @@ namespace Bloxstrap
                 Paths.Initialize(installLocation);
 
                 Logger.WriteLine(LOG_IDENT, "Entering main logic");
+                
+                // v2.12.0 --- this is immensely dumb and i'm sorry
+                // the auto updater will expect the old version to already be present at the path
+                // but the old version is at Bloxstrap.exe and the new version will look for Corestrap.exe
+                // so we need to trick it by coping the old version over
+                if (File.Exists(Paths.ApplicationOld) && !File.Exists(Paths.Application))
+                    File.Copy(Paths.ApplicationOld, Paths.Application);
 
                 // ensure executable is in the install directory
                 if (Paths.Process != Paths.Application && !File.Exists(Paths.Application))

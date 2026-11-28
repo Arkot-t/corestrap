@@ -770,7 +770,7 @@ namespace Bloxstrap
             // i don't like this, but there isn't much better way of doing it /shrug
             if (Process.GetProcessesByName(App.ProjectName).Length > 1)
             {
-                App.Logger.WriteLine(LOG_IDENT, $"More than one Bloxstrap instance running, aborting update check");
+                App.Logger.WriteLine(LOG_IDENT, $"More than one Corestrap instance running, aborting update check");
                 return false;
             }
 
@@ -862,7 +862,7 @@ namespace Bloxstrap
                     MessageBoxImage.Information
                 );
 
-                Utilities.ShellExecute(App.ProjectDownloadLink);
+                Utilities.ShellExecute(StaticContent.DownloadURL);
             }
 
             return false;
@@ -1350,7 +1350,10 @@ namespace Bloxstrap
                 if (!App.Settings.Prop.UseFastFlagManager && String.Equals(relativeFile, "ClientSettings\\ClientAppSettings.json", StringComparison.OrdinalIgnoreCase))
                     continue;
 
-                if (relativeFile.EndsWith(".lock"))
+                if (relativeFile.EndsWith(".lock", StringComparison.OrdinalIgnoreCase))
+                    continue;
+
+                if (_launchMode == LaunchMode.Player && relativeFile.EndsWith(".mesh", StringComparison.OrdinalIgnoreCase))
                     continue;
 
                 modFolderFiles.Add(relativeFile);
@@ -1562,7 +1565,7 @@ namespace Bloxstrap
 
                         Frontend.ShowConnectivityDialog(
                             Strings.Dialog_Connectivity_UnableToDownload,
-                            String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, "[https://bloxstraplabs.com/wiki/help/bloxstrap-cannot-download-roblox/](https://bloxstraplabs.com/wiki/help/bloxstrap-cannot-download-roblox/)"),
+                            String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, "[https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/](https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/)"),
                             MessageBoxImage.Error,
                             ex
                         );

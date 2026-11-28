@@ -401,7 +401,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             dialog.Margin = new Thickness(0, 0, 0, 0);
             dialog.Padding = new Thickness(0, 0, 0, 0);
 
-            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Bloxstrap";
+            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Corestrap";
             dialog.Title = title;
 
             bool ignoreTitleBarInset = ParseXmlAttribute<bool>(xmlElement, "IgnoreTitleBarInset", false);
@@ -443,7 +443,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             dialog.RootTitleBar.ShowMinimize = ParseXmlAttribute<bool>(xmlElement, "ShowMinimize", true);
             dialog.RootTitleBar.ShowClose = ParseXmlAttribute<bool>(xmlElement, "ShowClose", true);
 
-            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Bloxstrap";
+            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Corestrap";
             dialog.RootTitleBar.Title = title;
 
             return new DummyFrameworkElement(); // dont add anything
@@ -575,18 +575,6 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 Binding textBinding = new Binding("Message") { Mode = BindingMode.OneWay };
                 BindingOperations.SetBinding(textBlock, TextBlock.TextProperty, textBinding);
             }
-
-            return textBlock;
-        }
-
-        private static UIElement HandleXmlElement_MarkdownTextBlock(CustomDialog dialog, XElement xmlElement)
-        {
-            var textBlock = new MarkdownTextBlock();
-            HandleXmlElement_TextBlock_Base(dialog, textBlock, xmlElement);
-
-            string? text = GetTranslatedText(xmlElement.Attribute("Text")?.Value);
-            if (text != null)
-                textBlock.MarkdownText = text;
 
             return textBlock;
         }
