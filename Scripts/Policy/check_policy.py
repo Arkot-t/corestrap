@@ -87,6 +87,13 @@ BRAND = re.compile(r"(?i)(?<!ro)blox|corestrap|byfron")
 BRAND_ALLOWED_FRAGMENTS = re.compile(r"selvoxel/corestrap|pizzaboxer/bloxstrap|bloxstraplabs/bloxstrap")
 # Files that legitimately contain such names: the license (copyright holder) and real people's user names.
 BRAND_ALLOWED_FILES = ("LICENSE", "Prismstrap/UI/Elements/About/Pages/TranslatorsPage.xaml")
+# The settings importer reads the configuration of other launchers, so it has to name them (folder names, file formats).
+# Those files, and only those, may contain the launchers' names; the anti-cheat vendor's name is never allowed.
+IMPORTER_FILES = ("Prismstrap/Models/SettingsImporter.cs", "Prismstrap/SettingsImportService.cs",
+                  "Prismstrap.Tests/SettingsImporterTests.cs")
+BRAND_VENDOR_ONLY = re.compile(r"(?i)byfron")
+# The one sentence the import screen uses to tell people which launchers it understands (English and Spanish).
+BRAND_ALLOWED_FRAGMENTS = re.compile(BRAND_ALLOWED_FRAGMENTS.pattern + r"|Bloxstrap, Corestrap (?:or|o) Fishstrap")
 BRAND_TEXT_SUFFIXES = (".cs", ".xaml", ".resx", ".csproj", ".sln", ".md", ".yml", ".yaml", ".json", ".xml",
                        ".txt", ".html", ".css", ".svg", ".manifest", ".config", ".props")
 
@@ -219,7 +226,8 @@ def check_branding(root):
             if not name.endswith(BRAND_TEXT_SUFFIXES) and name != "CODEOWNERS":
                 continue
             for number, line in enumerate(read_text(path).splitlines(), 1):
-                hit = BRAND.search(BRAND_ALLOWED_FRAGMENTS.sub("", line))
+                pattern = BRAND_VENDOR_ONLY if path_rel in IMPORTER_FILES else BRAND
+                hit = pattern.search(BRAND_ALLOWED_FRAGMENTS.sub("", line))
                 if hit:
                     problems.append(f"{path_rel}:{number}: '{hit.group(0)}' - forbidden name (see POLICY.md)")
     return problems

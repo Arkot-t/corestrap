@@ -1369,4 +1369,46 @@ This is a pre-release: it can still have bugs.</value>
 
 Nothing was changed. Do you want to open the download page?</value>
   </data>
+  <data name="Menu.Prismstrap.Import.Title" xml:space="preserve">
+    <value>Import settings</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Description" xml:space="preserve">
+    <value>Brings over safe settings (theme, dialog style, language, Discord and update options) and the FastFlags Roblox allows from Bloxstrap, Corestrap or Fishstrap, if one is installed. Nothing in their folders is ever changed.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Button" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Nothing" xml:space="preserve">
+    <value>No Bloxstrap, Corestrap or Fishstrap configuration was found on this computer.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Unreadable" xml:space="preserve">
+    <value>The configuration of {0} could not be read, so it was skipped:
+{1}</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.NothingToImport" xml:space="preserve">
+    <value>{0} has no settings that Prismstrap can import.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Confirm" xml:space="preserve">
+    <value>A {0} configuration was found in:
+{1}
+
+This will import {2} setting(s) and {3} FastFlag(s), replacing the current values of those settings. Your current files are backed up first.{4}
+
+Import?</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Skipped" xml:space="preserve">
+    <value>
+
+Left out ({0}) because Prismstrap does not have them, never imports them, or Roblox ignores them:
+{1}</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Done" xml:space="preserve">
+    <value>Imported {0} setting(s) and {1} FastFlag(s) from {2}. Close and reopen the settings to see the new values. The language and theme apply the next time Prismstrap starts.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Failed" xml:space="preserve">
+    <value>The import could not be completed:
+{0}
+
+Your previous files were kept next to the originals with the ending .before-import.</value>
+  </data>
 </root>

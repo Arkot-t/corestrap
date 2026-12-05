@@ -20,6 +20,86 @@ namespace Prismstrap.UI.ViewModels.Settings
             set => App.Settings.Prop.ShowNewsfeed = value;
         }
 
+        public ICommand ImportSettingsCommand => new RelayCommand(ImportSettings);
+
+        private void ImportSettings()
+        {
+            const string LOG_IDENT = "PrismstrapViewModel::ImportSettings";
+
+            var candidates = SettingsImportService.FindInstalled();
+
+            if (candidates.Count == 0)
+            {
+                Frontend.ShowMessageBox(Strings.Menu_Prismstrap_Import_Nothing, MessageBoxImage.Information);
+                return;
+            }
+
+            // each launcher found is offered in turn; the first one the person accepts is imported
+            foreach (var candidate in candidates)
+            {
+                string name = candidate.Source.ToString();
+                ImportPlan plan;
+
+                try
+                {
+                    plan = SettingsImportService.ReadPlan(candidate);
+                }
+                catch (Exception ex) when (ex is JsonException or IOException or UnauthorizedAccessException)
+                {
+                    App.Logger.WriteLine(LOG_IDENT, $"Could not read the configuration of {name}");
+                    App.Logger.WriteException(LOG_IDENT, ex);
+
+                    Frontend.ShowMessageBox(String.Format(Strings.Menu_Prismstrap_Import_Unreadable, name, ex.Message), MessageBoxImage.Warning);
+                    continue;
+                }
+
+                if (plan.IsEmpty)
+                {
+                    Frontend.ShowMessageBox(String.Format(Strings.Menu_Prismstrap_Import_NothingToImport, name), MessageBoxImage.Information);
+                    continue;
+                }
+
+                // names only: the reasons are written for the log, not for the person
+                var leftOut = plan.SkippedSettings.Select(x => x.Split(':')[0]).Concat(plan.SkippedFlags).ToList();
+                string skipped = "";
+
+                if (leftOut.Count > 0)
+                {
+                    string shown = String.Join(", ", leftOut.Take(10));
+
+                    if (leftOut.Count > 10)
+                        shown += ", ...";
+
+                    skipped = String.Format(Strings.Menu_Prismstrap_Import_Skipped, leftOut.Count, shown);
+                }
+
+                var answer = Frontend.ShowMessageBox(
+                    String.Format(Strings.Menu_Prismstrap_Import_Confirm, name, candidate.Directory, plan.SettingCount, plan.Flags.Count, skipped),
+                    MessageBoxImage.Question,
+                    MessageBoxButton.YesNo
+                );
+
+                if (answer != MessageBoxResult.Yes)
+                    continue;
+
+                try
+                {
+                    SettingsImportService.Apply(plan);
+                }
+                catch (Exception ex)
+                {
+                    App.Logger.WriteLine(LOG_IDENT, "The import failed");
+                    App.Logger.WriteException(LOG_IDENT, ex);
+
+                    Frontend.ShowMessageBox(String.Format(Strings.Menu_Prismstrap_Import_Failed, ex.Message), MessageBoxImage.Warning);
+                    return;
+                }
+
+                Frontend.ShowMessageBox(String.Format(Strings.Menu_Prismstrap_Import_Done, plan.SettingCount, plan.Flags.Count, name), MessageBoxImage.Information);
+                return;
+            }
+        }
+
         private AsyncRelayCommand? _checkForUpdatesCommand;
 
         public ICommand CheckForUpdatesCommand => _checkForUpdatesCommand ??= new AsyncRelayCommand(CheckForUpdatesAsync);

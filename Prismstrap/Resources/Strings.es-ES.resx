@@ -1403,4 +1403,46 @@ Es una versión preliminar: aún puede tener errores.</value>
 
 No se cambió nada. ¿Quieres abrir la página de descarga?</value>
   </data>
+  <data name="Menu.Prismstrap.Import.Title" xml:space="preserve">
+    <value>Importar configuración</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Description" xml:space="preserve">
+    <value>Trae los ajustes seguros (tema, estilo del diálogo, idioma, opciones de Discord y de actualización) y las FastFlags que Roblox permite desde Bloxstrap, Corestrap o Fishstrap, si hay alguno instalado. No se cambia nada en sus carpetas.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Button" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Nothing" xml:space="preserve">
+    <value>No se encontró ninguna configuración de Bloxstrap, Corestrap o Fishstrap en este equipo.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Unreadable" xml:space="preserve">
+    <value>No se pudo leer la configuración de {0}, así que se omitió:
+{1}</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.NothingToImport" xml:space="preserve">
+    <value>{0} no tiene ajustes que Prismstrap pueda importar.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Confirm" xml:space="preserve">
+    <value>Se encontró una configuración de {0} en:
+{1}
+
+Se importarán {2} ajuste(s) y {3} FastFlag(s), reemplazando los valores actuales de esos ajustes. Antes se hace una copia de tus archivos actuales.{4}
+
+¿Importar?</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Skipped" xml:space="preserve">
+    <value>
+
+Se dejan fuera ({0}) porque Prismstrap no los tiene, nunca los importa, o Roblox los ignora:
+{1}</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Done" xml:space="preserve">
+    <value>Se importaron {0} ajuste(s) y {1} FastFlag(s) desde {2}. Cierra y vuelve a abrir los ajustes para ver los valores nuevos. El idioma y el tema se aplican la próxima vez que se inicie Prismstrap.</value>
+  </data>
+  <data name="Menu.Prismstrap.Import.Failed" xml:space="preserve">
+    <value>No se pudo completar la importación:
+{0}
+
+Tus archivos anteriores se conservaron junto a los originales con la terminación .before-import.</value>
+  </data>
 </root>

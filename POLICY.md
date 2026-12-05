@@ -90,7 +90,9 @@ emoji font downloads (checked against a known checksum).
 - The **Policy check** workflow runs `Scripts/Policy/check_policy.py` on every push and pull request. It fails when
   `NativeMethods.txt` lists an API that is not in `Scripts/Policy/allowed_native_methods.txt`, when source code uses an API
   on the forbidden list, when raw P/Invoke or unreviewed COM interop appears, or when the names of the upstream
-  launchers or of Roblox's anti-cheat vendor appear outside the license and the credits.
+  launchers or of Roblox's anti-cheat vendor appear outside the license and the credits. The one exception is the
+  settings importer, which has to name the launchers whose configuration it reads (three source files and the one
+  sentence on the import screen, listed in the guard); the anti-cheat vendor's name has no exception.
 - The guard is a safety net, not the policy. Reviewers apply this document.
 - Changes to this file and to `Scripts/Policy/` need code-owner review (see `.github/CODEOWNERS`).
 - To propose an exception, open an issue that says what is needed, why it is not a red-zone behaviour, and what published

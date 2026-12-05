@@ -30,6 +30,12 @@
         </controls:OptionControl>
 
         <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Prismstrap_Import_Title}"
+            Description="{x:Static resources:Strings.Menu_Prismstrap_Import_Description}">
+            <ui:Button MinWidth="100" Icon="ArrowDownload16" Content="{x:Static resources:Strings.Menu_Prismstrap_Import_Button}" Command="{Binding ImportSettingsCommand}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl 
             Header="{x:Static resources:Strings.Menu_Prismstrap_Newsfeed_Title}">
             <ui:ToggleSwitch IsChecked="{Binding NewsfeedEnabled, Mode=TwoWay}" />
         </controls:OptionControl>

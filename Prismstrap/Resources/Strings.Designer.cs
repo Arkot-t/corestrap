@@ -3528,5 +3528,95 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Prismstrap.Update.InstallFailed", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import settings.
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Title {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Brings over safe settings (theme, dialog style, language, Discord and update options) and the FastFlags Roblox allows from Bloxstrap, Corestrap or Fishstrap, if one is installed. Nothing in their folders is ever changed..
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Description {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import.
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Button {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No Bloxstrap, Corestrap or Fishstrap configuration was found on this computer..
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Nothing {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Nothing", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The configuration of {0} could not be read, so it was skipped: {1}.
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Unreadable {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Unreadable", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} has no settings that Prismstrap can import..
+        /// </summary>
+        public static string Menu_Prismstrap_Import_NothingToImport {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.NothingToImport", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A {0} configuration was found in: {1}  This will import {2} setting(s) and {3} FastFlag(s), replacing the current values of those settings. Your current files are backed up first.{4}  Import?.
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Confirm {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Confirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to   Left out ({0}) because Prismstrap does not have them, never imports them, or Roblox ignores them: {1}.
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Skipped {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Skipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Imported {0} setting(s) and {1} FastFlag(s) from {2}. Close and reopen the settings to see the new values. The language and theme apply the next time Prismstrap starts..
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Done {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The import could not be completed: {0}  Your previous files were kept next to the originals with the ending .before-import..
+        /// </summary>
+        public static string Menu_Prismstrap_Import_Failed {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Import.Failed", resourceCulture);
+            }
+        }
     }
 }
