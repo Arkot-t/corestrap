@@ -313,27 +313,6 @@ Jei ne, praneškite apie šią išimtį per [„GitHub“ problemą]({1}) kartu 
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>„Vista“ (2008-2011 m.)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 m. („Cartoony“)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 m. („Angular“)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>„Catmoji“</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>Numatytasis („Twemoji“)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>„Windows 10“</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>„Windows 11“</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>„Windows 8“</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>Privatus serveris</value>
   </data>
@@ -665,24 +644,6 @@ Pasirinkus Ne, šis įspėjimas bus ignoruojamas ir diegimas bus tęsiamas.</val
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>Atverti modifikacijų aplanką</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Pasirinkite, kokio tipo jaustukas turėtų naudoti „Roblox“.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Pageidaujamas jaustuko tipas</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Pasirinkite iš dviejų klasikinių „Roblox“ žymeklių stilių.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Pelės žymeklis</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Bandymas apytiksliai sugrąžinti iki 2014 m. veikėjo naudotus garsus.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Imituoti senus veikėjo garsus</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>Modifikacijos</value>
   </data>
@@ -902,9 +863,6 @@ Jei ne, praneškite apie šią išimtį šio atšakos prižiūrėtojams. Neprane
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Prisijungta prie rezervuoto serverio</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Jaustukų modifikacijos šiuo metu negalima taikyti.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Palaukite, kol diegimas bus baigtas.</value>

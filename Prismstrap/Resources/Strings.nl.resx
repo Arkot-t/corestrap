@@ -313,27 +313,6 @@ Als dit niet het geval is, meld dan deze uitzondering via een [GitHub issue]({1}
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008-2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Tekenfilmachtig)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Hoekig)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Catmoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>Standaard (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>Windows 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>Windows 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>Windows 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>Privéserver</value>
   </data>
@@ -665,24 +644,6 @@ Als je 'Nee' selecteert, wordt deze waarschuwing genegeerd en wordt de installat
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>Map met mods openen</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Kies welk type emoji Roblox moet gebruiken.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Voorkeur emoji-type</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Kies tussen twee klassieke Roblox-cursorstijlen.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Muisaanwijzer</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Een poging om de karaktergeluiden van voor 2014 ongeveer terug te brengen.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Emuleer oude karaktergeluiden</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>Modificaties</value>
   </data>
@@ -902,9 +863,6 @@ Als dit niet het geval is, rapporteer dit probleem dan aan de beheerders van dez
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Verbonden met een reserveerde server</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>De emoji mod kan nu niet toegepast worden.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Wacht alstublieft tot de installatie klaar is.</value>

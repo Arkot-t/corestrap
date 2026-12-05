@@ -313,27 +313,6 @@
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>ویستا (٢٠٠٨ - ٢٠١١)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>۲۰۰۶ (کارتونی)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>۲۰۱۳ (زاویه ای)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Catmoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>پیش فرض (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>ویندوز ۱۰</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>ویندوز ۱۱</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>ویندوز ۸</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>سرور شخصی</value>
   </data>
@@ -664,24 +643,6 @@
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>باز کردن پوشۀ مود ها</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>انتخاب کنید چه نوع ایموجی برای روبلاکس میخواهید استفاده کنید.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>نوع ایموجی تجریحی</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>بین دو سبک نشانگر کلاسیک روبلاکس یکی را انتخاب کنید.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>نشانگر موس</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>تلاشی برای بازگرداندن تقریباً همه صداهای کارکتر که قبل از سال 2014 استفاده می‌شدند.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>تقلید کردن صدای کارکتر های قدیمی</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>مودها</value>
   </data>
@@ -901,9 +862,6 @@
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>به سرور رزرو شده وصل شدید </value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>مود ایموجی در حال حاضر قابل اعمال نیست.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>لطفا صبر کنید تا نصب به اتمام برسد.</value>

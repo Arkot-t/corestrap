@@ -313,27 +313,6 @@ Ja tā nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) kop
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008 - 2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Komikss)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Leņķisks)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Kaķumoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>Noklusējuma (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>Windows 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>Windows 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>Windows 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>Privātais serveris</value>
   </data>
@@ -666,24 +645,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>Atvērt Modifikāciju Mapi</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Izvēlēties, kādu emoji veidu Roblox lietot.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Vēlamais emoji veids</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Izvēlēties starp divu klasisku Roblox kursora stilu izmantošanu.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Peles kursors</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Mēģinājums ieviest tēlu skaņas, kas tika izmantotas pirms 2014.gada.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Emulēt vecās tēlu skaņas</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>Modifikācijas</value>
   </data>
@@ -904,9 +865,6 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu šī fork uzturētājiem. Neziņ
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Savienots ar rezervētu serveri</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Šobrīd emoji modifikācija nevar tikt pielietota.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Lūdzu uzgaidiet, kamēr instalācija beidzas.</value>

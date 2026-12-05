@@ -313,27 +313,6 @@
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>ويندوز فيستا (2008 - 2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>(كارتوني) 2006</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>(الزاوي) 2013</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>كاتموجي</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>تويموجي (الأصلي)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>نظام ويندوز 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>نظام ويندوز 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>نظام ويندوز 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>السيرفر الخاص</value>
   </data>
@@ -663,24 +642,6 @@
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>افتح مجلد التعديل (المودات)</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>اختر نوع الإيموجي الذي تريد أن تستخدمها في Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>نوع الإيموجي المفضل</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>الاختيار بين أشكال مؤشر Roblox الكلاسيكية.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>مؤشر الفأرة</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>إعادة أصوات الشخصيات المستخدمة قبل عام 2014 تقريبًا.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>استخدام أصوات الشخصيات القديمة</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>التعديلات (المودات)</value>
   </data>
@@ -900,9 +861,6 @@
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>متصل بالسيرفر الخاص</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>لا يمكن تطبيق رمز التعبيرات في هذا الوقت.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>الرجاء الانتظار حتى ينتهي التثبيت.</value>

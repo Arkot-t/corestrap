@@ -1603,24 +1603,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to 2006 (Cartoony).
-        /// </summary>
-        public static string Enums_CursorType_From2006 {
-            get {
-                return ResourceManager.GetString("Enums.CursorType.From2006", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to 2013 (Angular).
-        /// </summary>
-        public static string Enums_CursorType_From2013 {
-            get {
-                return ResourceManager.GetString("Enums.CursorType.From2013", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Blank.
         /// </summary>
         public static string Enums_CustomThemeTemplate_Blank {
@@ -1635,51 +1617,6 @@ namespace Prismstrap.Resources {
         public static string Enums_CustomThemeTemplate_Simple {
             get {
                 return ResourceManager.GetString("Enums.CustomThemeTemplate.Simple", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Catmoji.
-        /// </summary>
-        public static string Enums_EmojiType_Catmoji {
-            get {
-                return ResourceManager.GetString("Enums.EmojiType.Catmoji", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Default (Twemoji).
-        /// </summary>
-        public static string Enums_EmojiType_Default {
-            get {
-                return ResourceManager.GetString("Enums.EmojiType.Default", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Windows 10.
-        /// </summary>
-        public static string Enums_EmojiType_Windows10 {
-            get {
-                return ResourceManager.GetString("Enums.EmojiType.Windows10", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Windows 11.
-        /// </summary>
-        public static string Enums_EmojiType_Windows11 {
-            get {
-                return ResourceManager.GetString("Enums.EmojiType.Windows11", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Windows 8.
-        /// </summary>
-        public static string Enums_EmojiType_Windows8 {
-            get {
-                return ResourceManager.GetString("Enums.EmojiType.Windows8", resourceCulture);
             }
         }
         
@@ -3158,69 +3095,6 @@ namespace Prismstrap.Resources {
         public static string Menu_Mods_OpenModsFolder_Title {
             get {
                 return ResourceManager.GetString("Menu.Mods.OpenModsFolder.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose which type of emoji should Roblox use..
-        /// </summary>
-        public static string Menu_Mods_Presets_EmojiType_Description {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.EmojiType.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The emoji mod can not be applied at this time..
-        /// </summary>
-        public static string Menu_Mods_Presets_EmojiType_Error {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.EmojiType.Error", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Preferred emoji type.
-        /// </summary>
-        public static string Menu_Mods_Presets_EmojiType_Title {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.EmojiType.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose between using two classic Roblox cursor styles..
-        /// </summary>
-        public static string Menu_Mods_Presets_MouseCursor_Description {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.MouseCursor.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Mouse cursor.
-        /// </summary>
-        public static string Menu_Mods_Presets_MouseCursor_Title {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.MouseCursor.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An attempt to roughly bring back the character sounds used prior to 2014..
-        /// </summary>
-        public static string Menu_Mods_Presets_OldCharacterSounds_Description {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.OldCharacterSounds.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Emulate old character sounds.
-        /// </summary>
-        public static string Menu_Mods_Presets_OldCharacterSounds_Title {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.OldCharacterSounds.Title", resourceCulture);
             }
         }
         

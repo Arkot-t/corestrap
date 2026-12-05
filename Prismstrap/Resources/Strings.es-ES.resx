@@ -313,27 +313,6 @@ Si no lo está, por favor reporte esta excepción mediante un [issue en GitHub](
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008 - 2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Caricaturesco)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Angular)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Catmoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>Por defecto (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>Windows 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>Windows 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>Windows 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>Servidor privado</value>
   </data>
@@ -665,24 +644,6 @@ Seleccionar "No" va a ignorar esta advertencia y continuara con la instalación.
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>Abre la carpeta de Modificaciones (mods)</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Elige el tipo de emojis que usara Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Tipo de emoji preferido</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Escoge entre usar dos estilos del cursor de Roblox clásico.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Cursor de ratón</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Un intento de traer bruscamente los sonidos de personaje utilizados antes del 2014.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Emular sonidos antiguos del personaje</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>Modificadores (mods)</value>
   </data>
@@ -902,9 +863,6 @@ Si no es así, informa de esta excepción a los mantenedores de este fork. No lo
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Conectado a un servidor reservado</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>La modificación de emojis no se puede aplicar en este momento.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Por favor, espere a que la instalación termine.</value>
@@ -1347,5 +1305,23 @@ Revirtiendo al tema {1}.</value>
   </data>
   <data name="Menu.Mods.Description" xml:space="preserve">
     <value>Gestiona y aplica mods de archivos al cliente de Roblox. Solo se aplican cursores, sonidos, fuentes, skyboxes y FastFlags; cualquier otro archivo de la carpeta Modifications se ignora.</value>
+  </data>
+  <data name="Common.RobloxPlayer" xml:space="preserve">
+    <value>Roblox Player</value>
+  </data>
+  <data name="Common.RobloxStudio" xml:space="preserve">
+    <value>Roblox Studio</value>
+  </data>
+  <data name="Common.Settings" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="LaunchMenu.News.WhatsNew" xml:space="preserve">
+    <value>Novedades</value>
+  </data>
+  <data name="LaunchMenu.News.More" xml:space="preserve">
+    <value>Más noticias</value>
+  </data>
+  <data name="Menu.Prismstrap.Newsfeed.Title" xml:space="preserve">
+    <value>Mostrar noticias</value>
   </data>
 </root>

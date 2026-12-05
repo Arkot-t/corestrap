@@ -313,27 +313,6 @@ Eğer ele alınmamışsa, lütfen bu istisnayı [GitHub issue]({1}) aracılığ�
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008-2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Karikatür)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Köşeli)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Catmoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>Varsayılan (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>Windows 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>Windows 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>Windows 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>Özel sunucu</value>
   </data>
@@ -664,24 +643,6 @@ Aşağıdaki konuma değiştirilmesi önerilir:
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>Mod klasörünü aç</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Roblox'un hangi emoji türünü kullanması gerektiğini seçin.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Tercih edilen emoji türü</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>İki klasik Roblox imleç stilini kullanmak arasında seçim yapın.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Fare imleci</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>2014'ten önce kullanılan karakter seslerini kabaca geri getirme girişimi.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Eski karakter seslerini kullan</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>Modlar</value>
   </data>
@@ -901,9 +862,6 @@ Prismstrap “{1}” konumuna yüklenmiştir.</value>
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Rezerve sunucuya bağlanıldı</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Emoji modu şu an uygulanamamaktadır.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Lütfen yükleme işleminin bitmesini bekleyin.</value>

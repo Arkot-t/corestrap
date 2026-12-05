@@ -67,37 +67,6 @@ namespace Prismstrap.UI.ViewModels.Settings
 
         public ICommand OpenCompatSettingsCommand => new RelayCommand(OpenCompatSettings);
 
-        public ModPresetTask OldCharacterSoundsTask { get; } = new("OldCharacterSounds", new()
-        {
-            { @"content\sounds\action_footsteps_plastic.mp3", "Sounds.OldWalk.mp3"  },
-            { @"content\sounds\action_jump.mp3",              "Sounds.OldJump.mp3"  },
-            { @"content\sounds\action_get_up.mp3",            "Sounds.OldGetUp.mp3" },
-            { @"content\sounds\action_falling.mp3",           "Sounds.Empty.mp3"    },
-            { @"content\sounds\action_jump_land.mp3",         "Sounds.Empty.mp3"    },
-            { @"content\sounds\action_swim.mp3",              "Sounds.Empty.mp3"    },
-            { @"content\sounds\impact_water.mp3",             "Sounds.Empty.mp3"    }
-        });
-
-        public EmojiModPresetTask EmojiFontTask { get; } = new();
-
-        public EnumModPresetTask<Enums.CursorType> CursorTypeTask { get; } = new("CursorType", new()
-        {
-            {
-                Enums.CursorType.From2006, new()
-                {
-                    { @"content\textures\Cursors\KeyboardMouse\ArrowCursor.png",    "Cursor.From2006.ArrowCursor.png"    },
-                    { @"content\textures\Cursors\KeyboardMouse\ArrowFarCursor.png", "Cursor.From2006.ArrowFarCursor.png" }
-                }
-            },
-            {
-                Enums.CursorType.From2013, new()
-                {
-                    { @"content\textures\Cursors\KeyboardMouse\ArrowCursor.png",    "Cursor.From2013.ArrowCursor.png"    },
-                    { @"content\textures\Cursors\KeyboardMouse\ArrowFarCursor.png", "Cursor.From2013.ArrowFarCursor.png" }
-                }
-            }
-        });
-
         public FontModPresetTask TextFontTask { get; } = new();
 
         private void OpenCompatSettings()

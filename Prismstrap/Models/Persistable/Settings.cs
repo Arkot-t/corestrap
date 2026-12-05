@@ -14,7 +14,7 @@ namespace Prismstrap.Models.Persistable
         public bool DeveloperMode { get; set; } = false;
         public bool CheckForUpdates { get; set; } = true;
         public bool ConfirmLaunches { get; set; } = false;
-        public string Locale { get; set; } = "nil";
+        public string Locale { get; set; } = "es-ES"; // Spanish by default; the installer's language dialog and Settings > Appearance can change it
         public bool UseFastFlagManager { get; set; } = true;
         public bool WPFSoftwareRender { get; set; } = false;
         public bool BackgroundUpdatesEnabled { get; set; } = false;

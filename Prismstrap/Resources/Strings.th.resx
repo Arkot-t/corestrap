@@ -313,27 +313,6 @@
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008 - 2011)</value>
   </data>
-  <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Cartoony)</value>
-  </data>
-  <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Angular)</value>
-  </data>
-  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
-    <value>Catmoji</value>
-  </data>
-  <data name="Enums.EmojiType.Default" xml:space="preserve">
-    <value>ค่าเริ่มต้น (Twemoji)</value>
-  </data>
-  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
-    <value>Windows 10</value>
-  </data>
-  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
-    <value>Windows 11</value>
-  </data>
-  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
-    <value>Windows 8</value>
-  </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>เซิร์ฟเวอร์ส่วนตัว</value>
   </data>
@@ -664,24 +643,6 @@
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
     <value>เปิดโฟลเดอร์ Mods</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>เลือกชนิดอิโมจิที่ Roblox ควรใช้</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>ชนิดอิโมจิที่ต้องการ</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>เลือกว่าจะใช้เคอร์เซอร์ของเมาส์แบบไหน</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>เคอเซอร์เมาส์</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>ลองพยายามนำเสียงของตัวละครที่ถูกใช้ในปี 2014 กลับมา</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>จำลองเสียงตัวละครเก่า</value>
-  </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
     <value>ม็อด</value>
   </data>
@@ -899,9 +860,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>เชื่อมต่อกับเซิร์ฟเวอร์ที่สงวนไว้</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>ไม่สามารถใช้ม็อดอีโมจิได้ในขณะนี้</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>กรุณารอให้การติดตั้งเสร็จสิ้น</value>
