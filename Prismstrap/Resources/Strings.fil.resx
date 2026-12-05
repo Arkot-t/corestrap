@@ -1013,12 +1013,6 @@ Pakialisin mismo ang Prismstrap.exe sa install location o subukan mong i-restart
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>I-extract ang mga icon ng Roblox sa folder</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Binibigyang-daan kang gamitin yung Prismstrap ang mga Roblox icons para sa iyong shortcuts. [Pakita kung paano.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Hindi makapagsulat sa Windows Registry ang Prismstrap. Malamang ang antivirus ay nakialam at nagdudulot ng mga isyu. Pakitignan para sigurado na walang anumang bagay na pumipigil sa operasyon ng Prismstrap.</value>
   </data>
@@ -1051,10 +1045,6 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>I-install</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Mga icon</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Version {0}</value>

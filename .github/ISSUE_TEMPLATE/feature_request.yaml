@@ -8,7 +8,7 @@ body:
         ### **Preliminary instructions**
         - Please first check to see if your idea has already been suggested. You can check by [searching all previous issues](https://github.com/Arkot-t/prismstrap/issues?q=is%3Aissue).
         - If your feature suggestion is to do with Roblox itself, please consider that what's possible is heavily constrained by what [FastFlags](https://arkot-t.github.io/prismstrap/wiki/#engine-settings) are available.
-        - Don't ask for support on Linux or Mac. That's not happening anytime soon, sorry.
+        - Don't ask for support on Linux or Mac, multiple Roblox instances, or anything that touches Roblox's anti-cheat or gives a gameplay advantage. Those are out of scope by policy; see [POLICY.md](https://github.com/Arkot-t/prismstrap/blob/main/POLICY.md).
   - type: checkboxes
     id: terms
     attributes:

@@ -1013,12 +1013,6 @@ Prismstrap е инсталиран в "{1}".</value>
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Извлечете иконите на Roblox в папка</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Позволява ви да използвате разнообразната колекция от икони на Prismstrap за вашите преки пътища. [Вижте как.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap не може да редактира регистъра на Windows. Най вероятно антивирусна програма пречи и причинява проблеми. Моля, проверете дали няма нещо, което би ограничило правата на Prismstrap.</value>
   </data>
@@ -1051,10 +1045,6 @@ Prismstrap е инсталиран в "{1}".</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Инсталирай</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Икони</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Версия {0}</value>

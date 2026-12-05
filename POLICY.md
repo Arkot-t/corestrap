@@ -62,13 +62,14 @@ These are Roblox's statements, not ours. Read the originals; we do not speak for
 
 ## 5. Process handling
 
-Allowed: starting the official client; waiting for it to exit; reading its process ID and exit state; listing processes
-by name to learn whether Roblox or Prismstrap is running; closing processes the user asked us to close (updating,
-uninstalling) through the standard .NET APIs.
+Allowed: starting the official client and keeping no handle to it beyond reading its process ID; checking whether it has
+exited; listing processes by name to learn whether Roblox or Prismstrap is running; closing the client (and only the
+client) when the user asks, or when an update requires it, through the standard .NET APIs.
 
 Not allowed: anything else involving another process. That includes opening it with specific access rights, inspecting
-its memory, modules, threads or handles, changing its priority, affinity or working set, and touching other
-applications' windows.
+its memory, modules, threads or handles, opening its named kernel objects (such as its singleton mutex), changing its
+priority, affinity or working set, closing its helper or reporting processes, enumerating every process on the machine,
+and reading or touching other applications' windows.
 
 ## 6. Privacy
 
@@ -81,7 +82,8 @@ interface.
 
 - The **Policy check** workflow runs `Scripts/Policy/check_policy.py` on every push and pull request. It fails when
   `NativeMethods.txt` lists an API that is not in `Scripts/Policy/allowed_native_methods.txt`, when source code uses an API
-  on the forbidden list, or when raw P/Invoke or unreviewed COM interop appears.
+  on the forbidden list, when raw P/Invoke or unreviewed COM interop appears, or when the names of the upstream
+  launchers or of Roblox's anti-cheat vendor appear outside the license and the credits.
 - The guard is a safety net, not the policy. Reviewers apply this document.
 - Changes to this file and to `Scripts/Policy/` need code-owner review (see `.github/CODEOWNERS`).
 - To propose an exception, open an issue that says what is needed, why it is not a red-zone behaviour, and what published

@@ -108,7 +108,7 @@ namespace Prismstrap
 
             ActivityWatcher?.Start();
 
-            while (Utilities.GetProcessesSafe().Any(x => x.Id == _watcherData.ProcessId))
+            while (Utilities.IsProcessRunning(_watcherData.ProcessId))
                 await Task.Delay(1000);
 
             if (_watcherData.AutoclosePids is not null)

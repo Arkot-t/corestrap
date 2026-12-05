@@ -1,87 +1,80 @@
-> [!CAUTION]
-> The only official places to download Prismstrap are this GitHub repository and [prismstraplabs.com](https://arkot-t.github.io/prismstrap). Any other websites offering downloads or claiming to be us are not owned by us.
+# Prismstrap
 
-> [!IMPORTANT]
-> Prismstrap is not under active development anymore. Any issues or pull requests opened may take a while to get a response.
+> Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.
+>
+> *Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation.*
 
-<p align="center">
-    <img src="https://github.com/Arkot-t/prismstrap/raw/main/Images/Prismstrap-full-dark.png#gh-dark-mode-only" width="380">
-    <img src="https://github.com/Arkot-t/prismstrap/raw/main/Images/Prismstrap-full-light.png#gh-light-mode-only" width="380">
-</p>
+[![License][shield-license]][repo-license]
+[![Build][shield-workflow]][repo-actions]
+[![Policy check][shield-policy]][repo-policy-actions]
 
-<div align="center">
+Prismstrap is a community-made launcher for Roblox on Windows. It downloads Roblox from Roblox's own servers, keeps the
+files untouched, applies the options Roblox itself exposes, and starts the official client.
 
-[![License][shield-repo-license]][repo-license]
-[![GitHub Workflow Status][shield-repo-workflow]][repo-actions]
-[![Crowdin][shield-crowdin-status]][crowdin-project]
-[![Downloads][shield-repo-releases]][repo-releases]
-[![Version][shield-repo-latest]][repo-latest]
-[![Discord][shield-discord-server]][discord-invite]
-[![lol][shield-tenor-meme]][tenor-gif]
+**Status: pre-release (0.1.0).** It is built on an existing open-source launcher (see [Credits](#credits)) and is being
+reviewed feature by feature against its [policy](POLICY.md). Anything the policy forbids is removed, not hidden.
 
-</div>
+## What it will and will not do
 
-----
+Prismstrap exists to make Roblox more comfortable: appearance, convenience, and performance options that Roblox allows.
 
-Prismstrap is a third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improvements.
+- It never interacts with Roblox's anti-cheat, and never reads or writes the memory of the Roblox process.
+- It never patches, replaces, or hooks Roblox binaries, and never touches the session cookie.
+- It gives no gameplay advantage, and has no multi-instance, macro, or window-manipulation features.
+- It has no telemetry. No analytics endpoint exists in the code.
+- Features that Roblox does not officially support (for example switching the deployment channel) are off by default,
+  explained when enabled, and reversible in one click.
 
-Running into a problem or need help with something? [Check out the Wiki](https://arkot-t.github.io/prismstrap/wiki/). If you can't find anything, or would like to suggest something, please [submit an issue](https://github.com/Arkot-t/prismstrap/issues).
+The full rules, and how a CI check enforces them, are in [POLICY.md](POLICY.md). Roblox does not officially support
+third-party launchers and can change its position at any time; use Prismstrap at your own risk.
 
-Prismstrap is only supported for PCs running Windows.
+## Install
 
-## Frequently Asked Questions
+1. Download the latest `Prismstrap-vX.Y.Z.exe` from the [Releases page][repo-releases] of this repository. It is the only
+   official download location.
+2. You need the [.NET 6 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/6.0) (x64). Windows will offer to
+   install it if it is missing.
+3. Run it, choose your options, and install. Prismstrap is added to your Start Menu.
 
-**Q: Is this malware?**
+Releases are **not code-signed**, so Windows SmartScreen will probably warn on first run ("More info" → "Run anyway").
+Check that the file came from this repository's Releases page before you do.
 
-**A:** No. The source code here is viewable to all, and it'd be impossible for us to slip anything malicious into the downloads without anyone noticing. Just be sure you're downloading it from an official source. The only two official sources are this GitHub repository and [prismstraplabs.com](https://arkot-t.github.io/prismstrap).
+## Build from source
 
-**Q: Can using this get me banned?**
-
-**A:** No, it shouldn't. Prismstrap doesn't interact with the Roblox client in the same way that exploits do. [Read more about that here.](https://arkot-t.github.io/prismstrap/wiki/#bans-and-risk)
-## Features
-
-- Hassle-free Discord Rich Presence to let your friends know what you're playing at a glance
-- Simple support for modding of content files for customizability (death sound, mouse cursor, etc)
-- See where your server is geographically located (courtesy of [ipinfo.io](https://ipinfo.io))
-- Ability to configure graphics fidelity and UI experience
-
-## Installing
-Download the [latest release of Prismstrap](https://github.com/Arkot-t/prismstrap/releases/latest), and run it. Configure your preferences if needed, and install. That's about it!
-
-Alternatively, you can install Prismstrap via [Winget](https://winstall.app/apps/pizzaboxer.Prismstrap) by running this in a Command Prompt window:
 ```
-> winget install prismstrap
+git clone --recurse-submodules https://github.com/Arkot-t/prismstrap.git
+cd prismstrap
+dotnet build Prismstrap.sln
 ```
 
-You will also need the [.NET 6 Desktop Runtime](https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=win11-x64&apphost_version=6.0.36&gui=true). If you don't already have it installed, you'll be prompted to install it anyway. Be sure to install Prismstrap after you've installed this.
+The project targets `net6.0-windows` and uses [WPF UI](https://github.com/lepoco/wpfui) as a Git submodule. `global.json`
+pins the .NET 6 SDK. Run the policy guard locally with `python3 -I Scripts/Policy/check_policy.py`.
 
-It's not unlikely that Windows Smartscreen will show a popup when you run Prismstrap for the first time. This happens because it's an unknown program, not because it's actually detected as being malicious. To dismiss it, just click on "More info" and then "Run anyway".
+## Contributing
 
-Once installed, Prismstrap is added to your Start Menu, where you can access the menu and reconfigure your preferences if needed.
+Open an issue before a large change. Pull requests must pass the **Policy check** workflow; changes to `POLICY.md` and
+`Scripts/Policy/` need code-owner review. To propose a feature that needs an exception, follow section 7 of the policy.
 
-## Code
+## Credits
 
-Prismstrap uses the [WPF UI](https://github.com/lepoco/wpfui) library for the user interface design. We currently use and maintain our own fork of WPF UI at [selvoxel/wpfui](https://github.com/selvoxel/wpfui).
+Prismstrap is a fork of [selvoxel/corestrap](https://github.com/selvoxel/corestrap), the continuation of an open-source
+Roblox launcher created by **pizzaboxer** and its contributors. Their work is used under the MIT license, and the
+original copyright notice is kept in [LICENSE](LICENSE). Translations in `Prismstrap/Resources` were written by that
+project's community translators, who are credited in the app's *About → Translators* page.
 
+Libraries: WPF UI, Markdig, AvalonEdit, SharpZipLib, DiscordRPC, ShellLink, XamlAnimatedGif, and others; see the app's
+*About → Licenses* page.
 
-[shield-repo-license]:  https://img.shields.io/github/license/prismstraplabs/prismstrap
-[shield-repo-workflow]: https://img.shields.io/github/actions/workflow/status/prismstraplabs/prismstrap/ci-release.yml?branch=main&label=builds
-[shield-repo-releases]: https://img.shields.io/github/downloads/prismstraplabs/prismstrap/latest/total?color=981bfe
-[shield-repo-latest]:   https://img.shields.io/github/v/release/prismstraplabs/prismstrap?color=7a39fb
+## License
 
-[shield-crowdin-status]: https://badges.crowdin.net/prismstrap/localized.svg
-[shield-discord-server]: https://img.shields.io/discord/1099468797410283540?logo=discord&logoColor=white&label=discord&color=4d3dff
-[shield-tenor-meme]:     https://img.shields.io/badge/mom_made-pizza_rolls-orange
+MIT. Copyright (c) 2022 pizzaboxer; (c) 2026 Arkot-t. Roblox and its logos are trademarks of Roblox Corporation; the name
+is used here only to describe compatibility.
 
-[repo-license]:  https://github.com/Arkot-t/prismstrap/blob/main/LICENSE
-[repo-actions]:  https://github.com/Arkot-t/prismstrap/actions
+[shield-license]: https://img.shields.io/github/license/Arkot-t/prismstrap
+[shield-workflow]: https://img.shields.io/github/actions/workflow/status/Arkot-t/prismstrap/ci-release.yml?branch=main&label=build
+[shield-policy]: https://img.shields.io/github/actions/workflow/status/Arkot-t/prismstrap/policy-check.yml?branch=main&label=policy
+
+[repo-license]: https://github.com/Arkot-t/prismstrap/blob/main/LICENSE
+[repo-actions]: https://github.com/Arkot-t/prismstrap/actions/workflows/ci-release.yml
+[repo-policy-actions]: https://github.com/Arkot-t/prismstrap/actions/workflows/policy-check.yml
 [repo-releases]: https://github.com/Arkot-t/prismstrap/releases
-[repo-latest]:   https://github.com/Arkot-t/prismstrap/releases/latest
-
-[crowdin-project]: https://crowdin.com/project/prismstrap
-[discord-invite]:  https://discord.gg/nKjV3mGq6R
-[tenor-gif]:       https://media.tenor.com/FIkSGbGycmAAAAAd/manly-roblox.gif
-
-## Code signing policy
-
-Thanks to [SignPath.io](https://signpath.io/) for providing a free code signing service, and the [SignPath Foundation](https://signpath.org/) for providing the free code signing certificate.

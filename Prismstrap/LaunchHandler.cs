@@ -189,7 +189,9 @@ namespace Prismstrap
             {
                 App.Logger.WriteLine(LOG_IDENT, "Found an already existing menu window");
 
-                var process = Utilities.GetProcessesSafe().Where(x => x.MainWindowTitle == Strings.Menu_Title).FirstOrDefault();
+                // only ever look at other Prismstrap processes, never at other applications' windows
+                int ownPid = Environment.ProcessId;
+                var process = Process.GetProcessesByName(App.ProjectName).FirstOrDefault(x => x.Id != ownPid && x.MainWindowHandle != IntPtr.Zero);
 
                 if (process is not null)
                     PInvoke.SetForegroundWindow((HWND)process.MainWindowHandle);
@@ -223,11 +225,9 @@ namespace Prismstrap
                 App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
             }
 
-            if (App.Settings.Prop.ConfirmLaunches && launchMode != LaunchMode.Studio && Mutex.TryOpenExisting("ROBLOX_singletonMutex", out var _))
+            if (App.Settings.Prop.ConfirmLaunches && launchMode != LaunchMode.Studio && Process.GetProcessesByName(App.RobloxPlayerAppName).Length > 0)
             {
-                // this currently doesn't work very well since it relies on checking the existence of the singleton mutex
-                // which often hangs around for a few seconds after the window closes
-                // it would be better to have this rely on the activity tracker when we implement IPC in the planned refactoring
+                // listing processes by name is all we do to find out whether Roblox is already running
 
                 var result = Frontend.ShowMessageBox(Strings.Bootstrapper_ConfirmLaunch, MessageBoxImage.Warning, MessageBoxButton.YesNo);
 

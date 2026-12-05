@@ -1023,12 +1023,6 @@ Prismstrapが原因である可能性があります。詳細は[ヘルプ]({0})
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Robloxアイコンをフォルダに抽出する</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Prismstrapのショートカットアイコンとして使用できるようにします。[詳細はこちら]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Windowsレジストリに書き込むことができません。ウイルス対策ソフトが干渉している可能性があります。 Prismstrapの動作を制限するものがないか確認してください。</value>
   </data>
@@ -1061,10 +1055,6 @@ Prismstrapが原因である可能性があります。詳細は[ヘルプ]({0})
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>インストール</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>アイコン</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Ver. {0}</value>

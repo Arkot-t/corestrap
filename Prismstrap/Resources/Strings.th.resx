@@ -1010,12 +1010,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>แตกไฟล์ไอคอน Roblox ไปยังโฟลเดอร์</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>อนุญาตให้คุณใช้ไอคอน Roblox จาก Prismstrap สำหรับการสร้างทางลัดของคุณ [ดูวิธีการ] ({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap ไม่สามารถเขียนลงใน Windows Registry ได้ อาจมีซอฟต์เเวร์ป้องกันไวรัสที่เข้ามาขัดขวางเเละทำให้เกิดปัญหา กรุณาตรวจสอบเพื่อให้เเน่ใจว่าไม่มีอะไรที่จำกัดการทำงานของ Prismstrap</value>
   </data>
@@ -1048,10 +1042,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>ติดตั้ง</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>ไอคอน</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>เวอร์ชั่น {0}</value>

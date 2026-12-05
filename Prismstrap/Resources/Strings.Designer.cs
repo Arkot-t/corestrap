@@ -3306,24 +3306,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows you to use Prismstrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
-        /// </summary>
-        public static string Menu_Shortcuts_ExtractIcons_Description {
-            get {
-                return ResourceManager.GetString("Menu.Shortcuts.ExtractIcons.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Extract Roblox icons to folder.
-        /// </summary>
-        public static string Menu_Shortcuts_ExtractIcons_Title {
-            get {
-                return ResourceManager.GetString("Menu.Shortcuts.ExtractIcons.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Create shortcuts for quick access to specific functions. These will all be placed on the Desktop..
         /// </summary>
         public static string Menu_Shortcuts_Function_Description {
@@ -3396,15 +3378,6 @@ namespace Prismstrap.Resources {
         public static string Menu_UnsavedChanges {
             get {
                 return ResourceManager.GetString("Menu.UnsavedChanges", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Icons.
-        /// </summary>
-        public static string Paths_Icons {
-            get {
-                return ResourceManager.GetString("Paths.Icons", resourceCulture);
             }
         }
         

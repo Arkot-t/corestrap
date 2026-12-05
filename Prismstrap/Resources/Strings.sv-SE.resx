@@ -1016,12 +1016,6 @@ Ta manuellt bort Prismstrap.exe från installationsplatsen eller försök starta
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Extrahera Roblox-ikoner till en mapp</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Låter dig använda Prismstraps utbud av Roblox ikoner för dina genvägar. [Visa hur.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap kan inte skriva till Windows-registret. Det beror förmodligen på ett antivirus som orsakar problem. Kontrollera att det inte finns något som skulle begränsa Prismstraps funktion.</value>
   </data>
@@ -1054,10 +1048,6 @@ Vill du aktivera testläge?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Installera</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Ikoner</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Version {0}</value>

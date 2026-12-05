@@ -1018,12 +1018,6 @@ Vui lòng xóa thủ công Prismstrap.exe khỏi vị trí cài đặt hoặc th
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Trích xuất biểu tượng Roblox vào thư mục</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Cho phép bạn sử dụng các biểu tượng Roblox có sẵn trong Prismstrap cho các phím tắt của bạn. [Xem cách.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap không thể ghi vào Registry của Windows. Có thể một phần mềm diệt virus đang can thiệp và gây ra vấn đề. Vui lòng kiểm tra để đảm bảo không có gì làm ảnh hưởng Prismstrap.</value>
   </data>
@@ -1056,10 +1050,6 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Cài đặt</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Biểu tượng</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Phiên bản {0}</value>

@@ -9,6 +9,8 @@ Fails (exit code 1) when the code base:
      input synthesis, other applications' windows, cookie access, ...);
   3. declares raw P/Invoke (DllImport / LibraryImport) - native calls must go through the
      reviewed CsWin32 allowlist - or COM interop outside the reviewed files.
+  4. mentions names that must not appear in this product (the upstream launchers' names and Roblox's
+     anti-cheat vendor), outside the few places where credit or a license requires them.
 
 Standard library only. Run it with:  python3 -I Scripts/Policy/check_policy.py
 Prove the guard itself works:        python3 -I Scripts/Policy/check_policy.py --self-test
@@ -48,6 +50,14 @@ FORBIDDEN = [
      "changes another process's priority, affinity or memory working set"),
     (r"\.(PriorityClass|ProcessorAffinity|MinWorkingSet|MaxWorkingSet|MainModule|PriorityBoostEnabled)\b",
      "changes or inspects another process through System.Diagnostics.Process"),
+    (r"\bProcess\.GetProcesses\s*\(",
+     "lists every process on the machine; look processes up by name or id instead"),
+    (r"\.MainWindowTitle\b",
+     "reads the title of another application's window"),
+    (r"ROBLOX_singletonMutex",
+     "opens Roblox's singleton mutex; check for the process by name instead"),
+    (r"RobloxCrashHandler",
+     "touches Roblox's crash handler (a reporting component)"),
     (r"\b(ProcessModule|ProcessThread)\b",
      "enumerates modules/threads of another process"),
     # --- other applications' windows, hooks, input --------------------------------------------
@@ -69,6 +79,16 @@ FORBIDDEN = [
 ]
 
 COMIMPORT = re.compile(r"\[\s*ComImport\b")
+
+# Names we never use in code, UI, resources, docs or file names. "Roblox" is deliberately not matched
+# (the lookbehind skips it): it is allowed, but only to describe compatibility.
+BRAND = re.compile(r"(?i)(?<!ro)blox|corestrap|byfron")
+# Coordinates of the credited upstream projects; they may appear (links and credits).
+BRAND_ALLOWED_FRAGMENTS = re.compile(r"selvoxel/corestrap|pizzaboxer/bloxstrap|bloxstraplabs/bloxstrap")
+# Files that legitimately contain such names: the license (copyright holder) and real people's user names.
+BRAND_ALLOWED_FILES = ("LICENSE", "Prismstrap/UI/Elements/About/Pages/TranslatorsPage.xaml")
+BRAND_TEXT_SUFFIXES = (".cs", ".xaml", ".resx", ".csproj", ".sln", ".md", ".yml", ".yaml", ".json", ".xml",
+                       ".txt", ".html", ".css", ".svg", ".manifest", ".config", ".props")
 
 
 def rel(path):
@@ -184,9 +204,31 @@ def check_sources(root):
     return problems
 
 
+def check_branding(root):
+    problems = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        for name in filenames:
+            path = os.path.join(dirpath, name)
+            path_rel = rel(path)
+            if path_rel.startswith("Scripts/Policy/") or path_rel in BRAND_ALLOWED_FILES:
+                continue
+            hit = BRAND.search(path_rel)
+            if hit:
+                problems.append(f"{path_rel}: file name contains '{hit.group(0)}' - forbidden name (see POLICY.md)")
+            if not name.endswith(BRAND_TEXT_SUFFIXES) and name != "CODEOWNERS":
+                continue
+            for number, line in enumerate(read_text(path).splitlines(), 1):
+                hit = BRAND.search(BRAND_ALLOWED_FRAGMENTS.sub("", line))
+                if hit:
+                    problems.append(f"{path_rel}:{number}: '{hit.group(0)}' - forbidden name (see POLICY.md)")
+    return problems
+
+
 def run(root, allowed):
     problems, found_native = check_native_methods(root, allowed)
     problems += check_sources(root)
+    problems += check_branding(root)
     return problems, found_native
 
 
@@ -201,14 +243,20 @@ def self_test():
                 "class Bad {\n"
                 "  // OpenProcess in a comment must be ignored\n"
                 "  void F(System.Diagnostics.Process p) { p.PriorityClass = 0; var c = \".ROBLOSECURITY\"; }\n"
+                "  void G() { var all = Process.GetProcesses(); var m = \"ROBLOX_singletonMutex\"; var h = \"RobloxCrashHandler\"; }\n"
+                "  string T(Process p) => p.MainWindowTitle;\n"
                 "  [DllImport(\"kernel32\")] static extern int X();\n"
                 "}\n"
             )
+        with open(os.path.join(tmp, "Proj", "Page.xaml"), "w") as handle:
+            handle.write('<TextBlock Text="Welcome to Bloxstrap" />\n<!-- credit: https://github.com/selvoxel/corestrap -->\n')
         problems, _ = run(tmp, load_allowed())
         text = "\n".join(problems)
-        expected = ["'WriteProcessMemory' is not in", "'.PriorityClass'", "ROBLOSECURITY", "DllImport"]
+        expected = ["'WriteProcessMemory' is not in", "'.PriorityClass'", "ROBLOSECURITY", "DllImport",
+                    "Process.GetProcesses(", "ROBLOX_singletonMutex", "RobloxCrashHandler", ".MainWindowTitle",
+                    "Page.xaml:1: 'Blox'"]
         missing = [e for e in expected if e not in text]
-        if missing or "OpenProcess" in text:
+        if missing or "OpenProcess" in text or "Page.xaml:2" in text:
             print("SELF-TEST FAILED. Missing detections: %s. Output was:\n%s" % (missing, text))
             return 1
         print("self-test ok: %d violations detected in the sample tree, comments ignored" % len(problems))

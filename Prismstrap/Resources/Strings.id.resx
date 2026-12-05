@@ -862,11 +862,11 @@ Apa yang ingin Anda lakukan?</value>
     <value>Menghapus Prismstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Melakukan ini akan menghapus Bloxtrap dari perangkat anda, dan secara otomatis mengonfigurasi ulang ke standar peluncur Roblox jika masih terpasang.
+    <value>Melakukan ini akan menghapus Prismstrap dari perangkat anda, dan secara otomatis mengonfigurasi ulang ke standar peluncur Roblox jika masih terpasang.
 
-Penghapusan proses akan meninggalkan beberapa hal, anda mungkin perlu menghapus berkas tersebut secara manual dimana Bloxtrap terpasang.
+Penghapusan proses akan meninggalkan beberapa hal, anda mungkin perlu menghapus berkas tersebut secara manual dimana Prismstrap terpasang.
 
-Bloxtrap terpasang di "{1}".</value>
+Prismstrap terpasang di "{1}".</value>
   </data>
   <data name="Uninstaller.KeepData.Label" xml:space="preserve">
     <value>Simpan pengaturan dan mod saya</value>
@@ -884,9 +884,9 @@ Bloxtrap terpasang di "{1}".</value>
     <value>Prismstrap tidak dapat membuat pintasan untuk Desktop dan Start menu. Coba membuatnya nanti melalui pengaturan.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Periksa [Bloxtrap Wiki]({0}) dahulu untuk mengecek jika masalah anda sudah ditangani.
+    <value>Periksa [Prismstrap Wiki]({0}) dahulu untuk mengecek jika masalah anda sudah ditangani.
 
-Jika tidak, silahkan laporkan ini kepada pengelola cabang. Jangan melaporkannya ke Github masalah Bloxtrap, karena ini adalah build yang tidak resmi.</value>
+Jika tidak, silahkan laporkan ini kepada pengelola cabang. Jangan melaporkannya ke Github masalah Prismstrap, karena ini adalah build yang tidak resmi.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
@@ -1016,12 +1016,6 @@ Tolong hapus Prismstrap.exe secara manual dari lokasi pemasangan atau coba untuk
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Ekstrak ikon Roblox ke folder</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Memungkinkan Anda untuk menggunakan jangkauan Prismstrap dari simbol Roblox untuk pintasan Anda. [Lihat caranya.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap gagal menulis ke Registry Windows. Kemungkinan ada antivirus yang menghalangi dan menyebabkan masalah. Coba periksa jika ada yang mengganggu operasi Prismstrap.</value>
   </data>
@@ -1054,10 +1048,6 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Pasang</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Ikon</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Versi {0}</value>

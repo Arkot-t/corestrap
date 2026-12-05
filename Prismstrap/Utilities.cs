@@ -119,19 +119,20 @@ namespace Prismstrap
             return ParseVersionSafe(str);
         }
 
-        public static Process[] GetProcessesSafe()
+        public static bool IsProcessRunning(int pid)
         {
-            const string LOG_IDENT = "Utilities::GetProcessesSafe";
-
             try
             {
-                return Process.GetProcesses();
+                using var process = Process.GetProcessById(pid);
+                return !process.HasExited;
             }
-            catch (ArithmeticException ex) // thanks microsoft
+            catch (ArgumentException) // no process with that id
             {
-                App.Logger.WriteLine(LOG_IDENT, $"Unable to fetch processes!");
-                App.Logger.WriteException(LOG_IDENT, ex);
-                return Array.Empty<Process>(); // can we retry?
+                return false;
+            }
+            catch (InvalidOperationException) // exited while we were looking
+            {
+                return false;
             }
         }
 

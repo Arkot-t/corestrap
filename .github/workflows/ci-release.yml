@@ -1,12 +1,15 @@
 name: CI (Release)
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: windows-latest
 
-    outputs:
-      artifact-id: ${{ steps.upload-artifact.outputs.artifact-id }}
+    permissions:
+      contents: write # only used to create a draft release when a version tag is pushed
 
     steps:
     - uses: actions/checkout@v6
@@ -27,64 +30,20 @@ jobs:
       run: dotnet publish -p:PublishSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -r win-x64 -c Release --self-contained false .\Prismstrap\Prismstrap.csproj
 
     - name: Upload Artifact
-      id: upload-artifact
       uses: actions/upload-artifact@v7
       with:
         name: Prismstrap (Release) (${{ github.sha }})
         path: .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\*
 
-  release:
-    needs: build
-    runs-on: ubuntu-latest
-    if: startsWith(github.ref, 'refs/tags/v')
-
-    steps:
-      - name: Sign and download artifact
-        uses: signpath/github-action-submit-signing-request@v2.0
-        with:
-          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
-          organization-id: '107b3de5-057b-42fc-a985-3546e4261775'
-          project-slug: 'prismstrap'
-          signing-policy-slug: 'release-signing'
-          artifact-configuration-slug: 'github-ci'
-          github-artifact-id: '${{ needs.build.outputs.artifact-id }}'
-          wait-for-completion: true
-          output-artifact-directory: 'release'
-
-      - name: Rename binaries
-        run: mv release/Prismstrap.exe Prismstrap-${{ github.ref_name }}.exe
-
-      - name: Create release
-        uses: softprops/action-gh-release@v2
-        with:
-          draft: true
-          files: Prismstrap-${{ github.ref_name }}.exe
-          name: Prismstrap ${{ github.ref_name }}
-
-  release-test:
-    needs: build
-    runs-on: ubuntu-latest
-    if: startsWith(github.ref, 'refs/tags/release-test')
-
-    steps:
-      - name: Sign and download artifact
-        uses: signpath/github-action-submit-signing-request@v2.0
-        with:
-          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
-          organization-id: '107b3de5-057b-42fc-a985-3546e4261775'
-          project-slug: 'prismstrap'
-          signing-policy-slug: 'release-signing'
-          artifact-configuration-slug: 'github-ci'
-          github-artifact-id: '${{ needs.build.outputs.artifact-id }}'
-          wait-for-completion: true
-          output-artifact-directory: 'release'
-
-      - name: Rename binaries
-        run: mv release/Prismstrap.exe Prismstrap-${{ github.ref_name }}.exe
-
-      - name: Create release
-        uses: softprops/action-gh-release@v2
-        with:
-          draft: true
-          files: Prismstrap-${{ github.ref_name }}.exe
-          name: Prismstrap ${{ github.ref_name }}
+    # Releases are unsigned: Windows SmartScreen will warn on first run (documented in the README).
+    # The updater downloads the first asset of the latest release, so a release must hold exactly one .exe.
+    - name: Create draft release
+      if: startsWith(github.ref, 'refs/tags/v')
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        TAG: ${{ github.ref_name }}
+      run: |
+        $asset = "Prismstrap-$env:TAG.exe"
+        Copy-Item .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\Prismstrap.exe $asset
+        gh release create $env:TAG $asset --draft --title "Prismstrap $env:TAG" --generate-notes

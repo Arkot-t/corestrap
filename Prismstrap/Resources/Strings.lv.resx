@@ -1017,12 +1017,6 @@ Lūdzu manuāli dzēsiet Prismstrap.exe no instalēšanas vietas, vai pamēģini
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Izvilkt Roblox ikonas uz mapi</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ļauj jums izmantot Prismstrap Roblox ikonas priekš jūsu īsceļiem. [Redzēt kā.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap nespēj rakstīt iekš Windows Registry. Visticamāk, antivīruss iejaucas un rada problēmas. Lūdzu pārbaudiet, vai nav nekas, kas varētu traucēt Prismstrap darbībām.</value>
   </data>
@@ -1054,10 +1048,6 @@ Vai jūs vēlaties iespējot testēšanas režīmu?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instalēt</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Ikonas</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Versija {0}</value>

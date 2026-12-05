@@ -984,12 +984,6 @@ Molimo ručno izbrišite Prismstrap.exe sa lokacije za instalaciju ili pokušajt
 {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Izvucite Roblox ikone u fascikl</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Omogućava vam da koristite Prismstrap asortiman Roblox ikona za svoje prečice. [Pogledajte kako.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap ne može pisati u Windows Registry. Antivirus vjerovatno ometa i uzrokuje probleme. Molimo provjerite da ne postoji ništa što bi ograničilo rad Prismstrapa.</value>
   </data>
@@ -1019,10 +1013,6 @@ Dok je omogućen, automatski će pokrenuti Roblox nakon zatvaranja postavki i po
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instaliraj</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Ikone</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Verzija {0}</value>

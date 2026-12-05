@@ -980,12 +980,6 @@ Sila buang fail Prismstrap.exe secara manual dari lokasi pemasangan atau cuba mu
     <value>Ikon bootstrapper yang dipilih tidak dapat dimuat. {0}</value>
     <comment>{0} is an exception message</comment>
   </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
-    <value>Ekstrak ikon Roblox ke fail</value>
-  </data>
-  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Membenarkan anda menggunakan pelbagai ikon Roblox Prismstrap untuk pintasan anda. [Lihat bagaimana ia berfungsi.]({0})</value>
-  </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Prismstrap tidak dapat menulis ke Windows Registry, berkemungkinan antivirus sedang mengganggu dan menyebabkan masalah. Sila semak dan pastikan tiada apa-apa yang menghalang operasi Prismstrap.</value>
   </data>
@@ -1015,10 +1009,6 @@ Adakah anda ingin mengaktifkan mod pengujian?</value>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Pasang</value>
     <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
-  </data>
-  <data name="Paths.Icons" xml:space="preserve">
-    <value>Ikon</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Versi {0}</value>

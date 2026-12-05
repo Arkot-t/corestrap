@@ -5,11 +5,12 @@ body:
     attributes:
       value: |
         > [!IMPORTANT]
-        > Prismstrap isn't actively maintained anymore. We might not get to your report unless it may be important (like if it's about a feature breaking). Sorry about that.
+        > Prismstrap is a young community project (pre-release). Reports are read, but replies can take a while.
         > If your problem keeps happening, it can typically be fixed by [reinstalling](https://arkot-t.github.io/prismstrap/wiki/#uninstalling).
+        > Prismstrap does not support anything that interacts with Roblox's anti-cheat or gives a gameplay advantage; see [POLICY.md](https://github.com/Arkot-t/prismstrap/blob/main/POLICY.md). Reports about such use will be closed.
         ### **Instructions**
         - Before you open this report, please [check the Wiki first](https://arkot-t.github.io/prismstrap/wiki/). Most common problems will be addressed here.
-        - Also, don't open a report if it's in the [currently known issues](https://github.com/Arkot-t/prismstrap/issues/5779). Common problems will be mentioned here too.
+        - Also, search the [open issues](https://github.com/Arkot-t/prismstrap/issues) first; your problem may already be reported.
         - Make sure you are using the [latest version of Prismstrap](https://github.com/Arkot-t/prismstrap/releases/latest). Your report won't be valid if you aren't.
         - If you're finding that some feature is missing, it's probably because of a recent update. Check the [latest version's release notes](https://github.com/Arkot-t/prismstrap/releases/latest).
         - Your report will be closed if it's lazily made and has too little detail.

@@ -956,8 +956,8 @@ namespace Prismstrap
             const string LOG_IDENT = "Bootstrapper::KillRobloxInstances";
 
             List<Process> processes = new List<Process>();
+            // only the client itself is closed; Roblox's own helper processes are left alone and exit on their own
             processes.AddRange(Process.GetProcessesByName(AppData.ProcessName));
-            processes.AddRange(Process.GetProcessesByName("RobloxCrashHandler")); // roblox studio doesnt depend on crash handler being open, so this should be fine
 
             foreach (Process process in processes)
             {
