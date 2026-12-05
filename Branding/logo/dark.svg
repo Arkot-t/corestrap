@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Prismstrap logo, for dark backgrounds">
   <title>Prismstrap logo, for dark backgrounds</title>
-  <polygon points="130.0,124.5 130.0,31.5 210.6,78.0" fill="#a995ff"/>
-  <polygon points="132.0,128.0 212.6,81.5 212.6,174.5" fill="#6fdcff"/>
-  <polygon points="130.0,131.5 210.6,178.0 130.0,224.5" fill="#6b9cff"/>
-  <polygon points="126.0,131.5 126.0,224.5 45.4,178.0" fill="#8467ff"/>
-  <polygon points="124.0,128.0 43.4,174.5 43.4,81.5" fill="#d98bff"/>
-  <polygon points="126.0,124.5 45.4,78.0 126.0,31.5" fill="#ff8aa9"/>
+  <polygon points="130.0,124.5 130.0,31.5 210.6,78.0" fill="#7adfff"/>
+  <polygon points="132.0,128.0 212.6,81.5 212.6,174.5" fill="#5db3ff"/>
+  <polygon points="130.0,131.5 210.6,178.0 130.0,224.5" fill="#7285ff"/>
+  <polygon points="126.0,131.5 126.0,224.5 45.4,178.0" fill="#8c68ff"/>
+  <polygon points="124.0,128.0 43.4,174.5 43.4,81.5" fill="#bb6fff"/>
+  <polygon points="126.0,124.5 45.4,78.0 126.0,31.5" fill="#ff8fb5"/>
 </svg>
