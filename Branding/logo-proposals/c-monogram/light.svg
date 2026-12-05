@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Prismstrap logo, proposal C (Monogram P), for light backgrounds">
+  <title>Prismstrap logo, proposal C (Monogram P), for light backgrounds</title>
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b3df5"/><stop offset="1" stop-color="#2ec5ff"/></linearGradient><clipPath id="b"><path clip-rule="evenodd" d="M116 36 H168 L214 90 L168 144 H116 Z M140 66 H160 L178 90 L160 114 H140 Z"/></clipPath></defs>
+  <polygon points="72,36 116,36 116,220 72,220" fill="url(#s)" stroke="url(#s)" stroke-width="6" stroke-linejoin="round"/>
+  <g clip-path="url(#b)">
+    <rect x="100" y="0" width="140" height="90" fill="#ff5c8a"/>
+    <rect x="100" y="90" width="140" height="120" fill="#c04bff"/>
+  </g>
+</svg>

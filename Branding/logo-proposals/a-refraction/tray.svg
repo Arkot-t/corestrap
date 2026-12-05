@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Prismstrap tray icon, proposal A (Refraction)">
+  <title>Prismstrap tray icon, proposal A (Refraction)</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#4a2fe0"/></linearGradient></defs>
+  <polygon points="128,30 226,200 30,200" fill="url(#g)" stroke="url(#g)" stroke-width="12" stroke-linejoin="round"/>
+  <polyline points="6,160 70,128 184,128" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="184" y1="128" x2="248" y2="96" stroke="#ff5c8a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="184" y1="128" x2="248" y2="134" stroke="#ffb02e" stroke-width="14" stroke-linecap="round"/>
+  <line x1="184" y1="128" x2="248" y2="172" stroke="#2ec5ff" stroke-width="14" stroke-linecap="round"/>
+</svg>

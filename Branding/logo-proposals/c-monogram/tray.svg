@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Prismstrap tray icon, proposal C (Monogram P)">
+  <title>Prismstrap tray icon, proposal C (Monogram P)</title>
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b3df5"/><stop offset="1" stop-color="#2ec5ff"/></linearGradient><clipPath id="b"><path clip-rule="evenodd" d="M118 30 H172 L222 92 L172 154 H118 Z M144 62 H164 L184 92 L164 122 H144 Z"/></clipPath></defs>
+  <polygon points="62,30 118,30 118,226 62,226" fill="url(#s)" stroke="url(#s)" stroke-width="6" stroke-linejoin="round"/>
+  <g clip-path="url(#b)">
+    <rect x="100" y="0" width="140" height="92" fill="#ff5c8a"/>
+    <rect x="100" y="92" width="140" height="120" fill="#c04bff"/>
+  </g>
+</svg>
