@@ -79,10 +79,31 @@ jobs:
         $notes = ($notes -split "`n" | ForEach-Object { $_.TrimStart() }) -join "`n"
         Set-Content -Encoding utf8 notes.md $notes
 
-        # 0.x versions are pre-releases; from 1.0 on the release becomes the "latest" one
-        if ($env:TAG -match '^v0\.') {
-          gh release create $env:TAG $asset "$asset.sha256" --prerelease --title "Prismstrap $env:TAG (pre-release)" --notes-file notes.md --generate-notes
-        } else {
-          gh release create $env:TAG $asset "$asset.sha256" --latest --title "Prismstrap $env:TAG" --notes-file notes.md --generate-notes
+        # a release for this tag may already exist (created by hand on GitHub's Releases page): then the files are added to it
+        gh release view $env:TAG --json tagName *> $null
+        $exists = ($LASTEXITCODE -eq 0)
+        $isZero = $env:TAG -match '^v0\.'
+
+        if ($exists) {
+          gh release upload $env:TAG $asset "$asset.sha256" --clobber
+          if ($LASTEXITCODE -ne 0) { throw "gh release upload failed" }
+
+          if ($isZero) { gh release edit $env:TAG --prerelease } else { gh release edit $env:TAG --prerelease=false --latest }
+          if ($LASTEXITCODE -ne 0) { throw "gh release edit failed" }
+
+          # keep any notes that were written by hand; add ours only when the description is empty
+          $body = gh release view $env:TAG --json body --jq .body
+          if ([string]::IsNullOrWhiteSpace($body)) {
+            gh release edit $env:TAG --notes-file notes.md
+            if ($LASTEXITCODE -ne 0) { throw "gh release edit (notes) failed" }
+          }
         }
-        if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
+        elseif ($isZero) {
+          # 0.x versions are pre-releases; from 1.0 on the release becomes the "latest" one
+          gh release create $env:TAG $asset "$asset.sha256" --prerelease --title "Prismstrap $env:TAG (pre-release)" --notes-file notes.md --generate-notes
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
+        }
+        else {
+          gh release create $env:TAG $asset "$asset.sha256" --latest --title "Prismstrap $env:TAG" --notes-file notes.md --generate-notes
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
+        }
