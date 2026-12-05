@@ -22,11 +22,20 @@ Prismstrap exists to make Roblox more comfortable: appearance, convenience, and 
 - It never patches, replaces, or hooks Roblox binaries, and never touches the session cookie.
 - It gives no gameplay advantage, and has no multi-instance, macro, or window-manipulation features.
 - It has no telemetry. No analytics endpoint exists in the code.
-- Features that Roblox does not officially support (for example switching the deployment channel) are off by default,
-  explained when enabled, and reversible in one click.
+- Mods are limited to a closed list: cursors, sounds, fonts, skyboxes and allowlisted FastFlags. Executables, libraries,
+  scripts, meshes and place files are never applied.
+- Anything Roblox does not officially support is off by default, explained when enabled, and reversible in one click.
 
 The full rules, and how a CI check enforces them, are in [POLICY.md](POLICY.md). Roblox does not officially support
 third-party launchers and can change its position at any time; use Prismstrap at your own risk.
+
+### Known gaps in 0.1.0
+
+- The inherited FastFlag editor can still write any flag name. Roblox ignores flags that are not on its
+  [allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569), but Prismstrap
+  does not yet restrict the editor to it. Allowlist-based presets are the next planned change.
+- The updater downloads the release executable from this repository over HTTPS without a separate checksum check yet.
+- The application icon and artwork are placeholders until the new logo lands.
 
 ## Install
 

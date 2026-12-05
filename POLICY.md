@@ -38,19 +38,20 @@ These are Roblox's statements, not ours. Read the originals; we do not speak for
 | Zone | What it covers |
 |---|---|
 | **Green: allowed** | Downloading Roblox from its official endpoints with checksum verification. Starting the official client through its command line and `roblox://` / `roblox-player:` links. Reading the client's own log files, read-only, for rich presence, game history and server hints. Editing Roblox's user-facing settings files with values the in-game settings could set. FastFlags that are on Roblox's **current** allowlist. Our own UI: themes, loading screens, icons. Shortcuts and the tray icon. Public Roblox web APIs, without credentials and within rate limits. Cleaning caches and logs the user confirms. Process handling as described in section 5. |
-| **Gray: allowed with rules** | Switching the Roblox deployment channel, and content-file mods. Rules in section 4. |
+| **Gray: allowed with rules** | The deployment channel (following the one Roblox names, or a future switch), and content-file mods. Rules in section 4. |
 | **Red: never** | Patching, replacing or hooking Roblox binaries or DLLs, or shipping a modified client. Reading or writing another process's memory; injecting code or threads; debugging or suspending another process. Hooks (window events, keyboard, mouse); synthetic input (macros); capturing keystrokes. Touching the session cookie (`.ROBLOSECURITY`, `RobloxCookies.dat`) or any DPAPI-protected credential store; cookie-based account switching or automation. Bypassing, widening or working around the FastFlag allowlist. Interfering with Roblox's own reporting components (for example disabling its crash handler). Anything that gives an in-game advantage (aiming overlays, tuning physics or networking for an edge). Anything that requires disabling or evading Windows security features. |
 | **Out of scope: decided** | Multi-instance launching. Manipulating the Roblox window (borderless tricks, retitling, repositioning). RAM trimming and process priority changes. Cross-platform ports. |
 
 ## 4. Rules for gray features
 
-**Deployment channel switching**
+**Deployment channel**
 
-- Off by default; the default channel is production.
-- Enabling it shows a consent dialog: it runs at the user's own responsibility, Roblox may not support it, and it can
-  break the installation.
-- The current channel is always visible, and one click returns to production.
-- Presets and other features never change the channel on their own.
+- Today Prismstrap has no channel-switching feature. It follows the channel that is named in the launch link
+  (`channel:` parameter), on its command line, or in Roblox's own channel registry value, as Roblox's launcher does;
+  otherwise it uses production.
+- If a channel switch is ever added to the interface, it must be off by default, show a consent dialog (it runs at the
+  user's own responsibility, Roblox may not support it, and it can break the installation), always show the current
+  channel, and return to production in one click. Presets and other features never change the channel on their own.
 
 **Content mods (closed whitelist)**
 
@@ -58,7 +59,8 @@ These are Roblox's statements, not ours. Read the originals; we do not speak for
 - Never applied: executables, libraries, scripts, meshes, place files, or any file type not on the list.
 - Categories on the list: cursors, sounds, fonts (including emoji fonts), skyboxes, and Roblox's `ClientAppSettings.json`
   for allowlisted FastFlags.
-- The list lives in code with tests. Extending it is a policy change.
+- A file must also not look like an executable, script or archive, and recognised formats must carry their own signature.
+- The list lives in `Prismstrap/Models/ModAllowlist.cs` with tests in `Prismstrap.Tests`. Extending it is a policy change.
 
 ## 5. Process handling
 
