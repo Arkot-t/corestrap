@@ -126,19 +126,23 @@ namespace Prismstrap
             Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
         }
 
+        /// <summary>
+        /// The newest release this version may be offered (see <see cref="UpdateChecker"/>), or null if none could be read.
+        /// Callers compare its tag with <see cref="Version"/> themselves.
+        /// </summary>
         public static async Task<GithubRelease?> GetLatestRelease()
         {
             const string LOG_IDENT = "App::GetLatestRelease";
 
             try
             {
-                var releaseInfo = await Http.GetJson<GithubRelease>($"https://api.github.com/repos/{ProjectRepository}/releases/latest");
+                var releases = await Http.GetJson<List<GithubRelease>>($"https://api.github.com/repos/{ProjectRepository}/releases?per_page=20");
 
-                if (releaseInfo is null || releaseInfo.Assets is null)
-                {
-                    Logger.WriteLine(LOG_IDENT, "Encountered invalid data");
-                    return null;
-                }
+                var current = UpdateChecker.ParseVersion(Version) ?? new Version(0, 0, 0, 0);
+                var releaseInfo = UpdateChecker.PickLatest(releases, current);
+
+                if (releaseInfo is null)
+                    Logger.WriteLine(LOG_IDENT, "No published release found");
 
                 return releaseInfo;
             }

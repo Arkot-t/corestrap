@@ -3438,5 +3438,95 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Prismstrap.CleanCache.DoneWithFailures", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Check for updates.
+        /// </summary>
+        public static string Menu_Prismstrap_Update_Title {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You have Prismstrap {0}. Updates come from the project's releases and are checked against their SHA-256 checksum before they are installed..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_Description {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Check now.
+        /// </summary>
+        public static string Menu_Prismstrap_Update_Button {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You already have the latest version ({0})..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_UpToDate {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.UpToDate", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Could not check for updates. Check your connection and try again..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_Failed {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.Failed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Version {0} is available (you have {1}).{2}  Install it now? Prismstrap will restart..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_Available {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.Available", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to   This is a pre-release: it can still have bugs..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_PrereleaseNote {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.PrereleaseNote", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Close Roblox and every other Prismstrap window, then try again..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_CloseOthers {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.CloseOthers", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You have unsaved changes. Close this window to save them, then check for updates again..
+        /// </summary>
+        public static string Menu_Prismstrap_Update_SaveFirst {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.SaveFirst", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The update could not be installed: {0}  Nothing was changed. Do you want to open the download page?.
+        /// </summary>
+        public static string Menu_Prismstrap_Update_InstallFailed {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.Update.InstallFailed", resourceCulture);
+            }
+        }
     }
 }

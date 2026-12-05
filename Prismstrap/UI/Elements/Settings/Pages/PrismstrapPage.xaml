@@ -24,6 +24,12 @@
         </controls:OptionControl>
 
         <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Prismstrap_Update_Title}"
+            Description="{Binding UpdateDescription, Mode=OneTime}">
+            <ui:Button MinWidth="100" Icon="ArrowSync16" Content="{x:Static resources:Strings.Menu_Prismstrap_Update_Button}" Command="{Binding CheckForUpdatesCommand}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl 
             Header="{x:Static resources:Strings.Menu_Prismstrap_Newsfeed_Title}">
             <ui:ToggleSwitch IsChecked="{Binding NewsfeedEnabled, Mode=TwoWay}" />
         </controls:OptionControl>

@@ -11,6 +11,7 @@
 
   <ItemGroup>
     <Using Include="System.Text.Json" />
+    <Using Include="System.Text.Json.Serialization" />
     <Using Include="Xunit" />
   </ItemGroup>
 
@@ -19,6 +20,9 @@
     <Compile Include="..\Prismstrap\Models\ModAllowlist.cs" Link="ModAllowlist.cs" />
     <Compile Include="..\Prismstrap\Models\FastFlagAllowlist.cs" Link="FastFlagAllowlist.cs" />
     <Compile Include="..\Prismstrap\Models\CacheCleaner.cs" Link="CacheCleaner.cs" />
+    <Compile Include="..\Prismstrap\Models\UpdateChecker.cs" Link="UpdateChecker.cs" />
+    <Compile Include="..\Prismstrap\Models\APIs\GitHub\GithubRelease.cs" Link="GithubRelease.cs" />
+    <Compile Include="..\Prismstrap\Models\APIs\GitHub\GitHubReleaseAsset.cs" Link="GitHubReleaseAsset.cs" />
   </ItemGroup>
 
   <ItemGroup>

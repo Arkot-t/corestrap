@@ -810,45 +810,21 @@ namespace Prismstrap
 
                 File.Copy(Paths.Process, downloadLocation, true);
 #else
-                var asset = releaseInfo.Assets![0];
-
-                string downloadLocation = Path.Combine(Paths.TempUpdates, asset.Name);
-
-                Directory.CreateDirectory(Paths.TempUpdates);
-
-                App.Logger.WriteLine(LOG_IDENT, $"Downloading {releaseInfo.TagName}...");
-                
-                if (!File.Exists(downloadLocation))
-                {
-                    var response = await App.HttpClient.GetAsync(asset.BrowserDownloadUrl);
-
-                    await using var fileStream = new FileStream(downloadLocation, FileMode.OpenOrCreate, FileAccess.Write);
-                    await response.Content.CopyToAsync(fileStream);
-                }
+                string downloadLocation = await SelfUpdater.DownloadVerifiedAsync(releaseInfo);
 #endif
 
                 App.Logger.WriteLine(LOG_IDENT, $"Starting {version}...");
 
-                ProcessStartInfo startInfo = new()
-                {
-                    FileName = downloadLocation,
-                };
+                var extraArguments = new List<string>(App.LaunchSettings.Args);
 
-                startInfo.ArgumentList.Add("-upgrade");
-
-                foreach (string arg in App.LaunchSettings.Args)
-                    startInfo.ArgumentList.Add(arg);
-
-                if (_launchMode == LaunchMode.Player && !startInfo.ArgumentList.Contains("-player"))
-                    startInfo.ArgumentList.Add("-player");
-                else if (_launchMode == LaunchMode.Studio && !startInfo.ArgumentList.Contains("-studio"))
-                    startInfo.ArgumentList.Add("-studio");
+                if (_launchMode == LaunchMode.Player && !extraArguments.Contains("-player"))
+                    extraArguments.Add("-player");
+                else if (_launchMode == LaunchMode.Studio && !extraArguments.Contains("-studio"))
+                    extraArguments.Add("-studio");
 
                 App.Settings.Save();
 
-                new InterProcessLock("AutoUpdater");
-                
-                Process.Start(startInfo);
+                SelfUpdater.StartUpgrade(downloadLocation, extraArguments);
 
                 return true;
             }

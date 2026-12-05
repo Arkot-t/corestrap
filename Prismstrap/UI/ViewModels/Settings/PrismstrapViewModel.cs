@@ -20,6 +20,87 @@ namespace Prismstrap.UI.ViewModels.Settings
             set => App.Settings.Prop.ShowNewsfeed = value;
         }
 
+        private AsyncRelayCommand? _checkForUpdatesCommand;
+
+        public ICommand CheckForUpdatesCommand => _checkForUpdatesCommand ??= new AsyncRelayCommand(CheckForUpdatesAsync);
+
+        public string UpdateDescription => String.Format(Strings.Menu_Prismstrap_Update_Description, App.Version);
+
+        private async Task CheckForUpdatesAsync()
+        {
+            const string LOG_IDENT = "PrismstrapViewModel::CheckForUpdates";
+
+            var release = await App.GetLatestRelease();
+
+            if (release is null)
+            {
+                Frontend.ShowMessageBox(Strings.Menu_Prismstrap_Update_Failed, MessageBoxImage.Warning);
+                return;
+            }
+
+            var latest = UpdateChecker.ParseVersion(release.TagName);
+            var current = UpdateChecker.ParseVersion(App.Version);
+
+            if (latest is null || current is null || latest <= current)
+            {
+                Frontend.ShowMessageBox(String.Format(Strings.Menu_Prismstrap_Update_UpToDate, App.Version), MessageBoxImage.Information);
+                return;
+            }
+
+            // the running program cannot be replaced while Roblox's watcher or another window uses it
+            if (Process.GetProcessesByName(App.ProjectName).Length > 1)
+            {
+                Frontend.ShowMessageBox(Strings.Menu_Prismstrap_Update_CloseOthers, MessageBoxImage.Warning);
+                return;
+            }
+
+            // the program ends right after the update starts, which would lose edits that were not saved yet
+            if (App.FastFlags.Changed || App.PendingSettingTasks.Any())
+            {
+                Frontend.ShowMessageBox(Strings.Menu_Prismstrap_Update_SaveFirst, MessageBoxImage.Information);
+                return;
+            }
+
+            var answer = Frontend.ShowMessageBox(
+                String.Format(
+                    Strings.Menu_Prismstrap_Update_Available,
+                    release.TagName.TrimStart('v'),
+                    App.Version,
+                    release.Prerelease ? Strings.Menu_Prismstrap_Update_PrereleaseNote : ""
+                ),
+                MessageBoxImage.Question,
+                MessageBoxButton.YesNo
+            );
+
+            if (answer != MessageBoxResult.Yes)
+                return;
+
+            try
+            {
+                string program = await SelfUpdater.DownloadVerifiedAsync(release);
+
+                App.Settings.Save();
+
+                // the new copy replaces the installed one once this process has ended, then opens the settings again
+                SelfUpdater.StartUpgrade(program, new[] { "-menu" });
+                App.Terminate();
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteLine(LOG_IDENT, "The update could not be installed");
+                App.Logger.WriteException(LOG_IDENT, ex);
+
+                var open = Frontend.ShowMessageBox(
+                    String.Format(Strings.Menu_Prismstrap_Update_InstallFailed, ex.Message),
+                    MessageBoxImage.Warning,
+                    MessageBoxButton.YesNo
+                );
+
+                if (open == MessageBoxResult.Yes)
+                    Utilities.ShellExecute(StaticContent.DownloadURL);
+            }
+        }
+
         private AsyncRelayCommand? _cleanCacheCommand;
 
         public ICommand CleanCacheCommand => _cleanCacheCommand ??= new AsyncRelayCommand(CleanCacheAsync);

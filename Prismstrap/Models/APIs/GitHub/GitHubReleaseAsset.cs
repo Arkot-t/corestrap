@@ -5,4 +5,8 @@
 
     [JsonPropertyName("name")]
     public string Name { get; set; } = null!;
+
+    // "sha256:<hex>", published by GitHub for every uploaded asset
+    [JsonPropertyName("digest")]
+    public string? Digest { get; set; }
 }
