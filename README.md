@@ -1,4 +1,11 @@
-# Prismstrap
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Branding/logo/dark.svg">
+    <img src="Branding/logo/light.svg" alt="Prismstrap logo" width="120">
+  </picture>
+</p>
+
+<h1 align="center">Prismstrap</h1>
 
 > Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.
 >
@@ -35,7 +42,6 @@ third-party launchers and can change its position at any time; use Prismstrap at
   [allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569), but Prismstrap
   does not yet restrict the editor to it. Allowlist-based presets are the next planned change.
 - The updater downloads the release executable from this repository over HTTPS without a separate checksum check yet.
-- The application icon and artwork are placeholders until the new logo lands.
 
 ## Install
 
