@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prismstrap help</title>
+<meta name="description" content="Help pages for Prismstrap, a community launcher for Roblox.">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Prismstrap news" href="../newsletter/rss.xml">
+</head>
+<body>
+<header>
+  <a class="brand" href="../">Prismstrap</a>
+  <nav>
+    <a href="../wiki/">Help</a>
+    <a href="../newsletter/">News</a>
+    <a href="https://github.com/Arkot-t/prismstrap/releases/latest">Download</a>
+    <a href="https://github.com/Arkot-t/prismstrap">GitHub</a>
+  </nav>
+</header>
+<main>
+<h1>Help</h1>
+<p class="lead">Answers for the options and problems you are most likely to meet.</p>
+
+<ol class="toc">
+  <li><a href="#bans-and-risk">Bans and risk</a></li>
+  <li><a href="#cannot-download-roblox">Cannot download Roblox</a></li>
+  <li><a href="#roblox-crashes">Roblox crashes or does not start</a></li>
+  <li><a href="#modding">Modding</a></li>
+  <li><a href="#engine-settings">Engine settings (FastFlags)</a></li>
+  <li><a href="#activity-tracking">Activity tracking</a></li>
+  <li><a href="#server-location-hints">Server location</a></li>
+  <li><a href="#discord-rich-presence">Discord Rich Presence</a></li>
+  <li><a href="#discord-rich-presence-not-working">Rich Presence not working</a></li>
+  <li><a href="#dont-exit-to-desktop-app">Don't exit to desktop app</a></li>
+  <li><a href="#uninstalling">Uninstalling</a></li>
+  <li><a href="#privacy-policy">Privacy</a></li>
+</ol>
+
+<h2 id="bans-and-risk">Bans and risk</h2>
+<p>Prismstrap does not modify Roblox's programs and does not interact with Roblox's anti-cheat, which is the line Roblox has drawn. That is not a guarantee: Roblox does not officially support third-party launchers and can change its position at any time.</p>
+<p>What Roblox has said, in its own words:</p>
+<ul>
+  <li><a href="https://devforum.roblox.com/t/an-update-on-automated-action-against-modified-clients/3640609">An update on automated action against modified clients</a> (6 May 2025). Roblox defines "modified clients" as custom versions of its application downloaded from third-party websites, or the official version modified at runtime by external tools, and may act on accounts that use them. Its FAQ says launchers that do not modify the client binary should not be affected, while stating it does not officially support third-party software.</li>
+  <li><a href="https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569">Allowlist for local client configuration via FastFlags</a> (29 Sep 2025). Only flags on Roblox's allowlist are recognised by the client; others are ignored.</li>
+</ul>
+<p>Never use Prismstrap with anything that injects into, hooks or edits the Roblox process. Those tools are what the rules above are about, and they are not part of Prismstrap.</p>
+
+<h2 id="cannot-download-roblox">Cannot download Roblox</h2>
+<p>Prismstrap downloads Roblox from Roblox's own hosts (<code>setup.rbxcdn.com</code>, with a few official mirrors). If it cannot:</p>
+<ul>
+  <li>Check that you can open <a href="https://www.roblox.com">roblox.com</a> in a browser.</li>
+  <li>Check that your firewall, antivirus, VPN, proxy or DNS filter is not blocking <code>rbxcdn.com</code>.</li>
+  <li>Try again later. A "checksum" error usually means a download was cut short or altered on the way; a retry normally fixes it.</li>
+  <li>If it keeps failing, send the log from the error window in a <a href="https://github.com/Arkot-t/prismstrap/issues">bug report</a>.</li>
+</ul>
+
+<h2 id="roblox-crashes">Roblox crashes or does not start</h2>
+<ul>
+  <li>Move everything out of the <code>Modifications</code> folder (next to the Prismstrap install) and launch again. If Roblox now starts, one of the mods was the cause.</li>
+  <li>Update your graphics drivers and make sure Windows is up to date.</li>
+  <li>Reinstall Prismstrap (see <a href="#uninstalling">Uninstalling</a>) to get a clean Roblox download.</li>
+  <li>If Roblox crashes the same way without Prismstrap, the cause is probably not Prismstrap; contact Roblox support.</li>
+</ul>
+
+<h2 id="modding">Modding</h2>
+<p>Prismstrap applies mods from a <strong>closed list</strong>. Put files in the <code>Modifications</code> folder using the same layout as the Roblox installation (Settings → Mods → Open Mods Folder):</p>
+<table>
+  <thead><tr><th>What</th><th>Folder</th><th>File types</th></tr></thead>
+  <tbody>
+    <tr><td>Cursors</td><td><code>content\textures\Cursors\</code> (and subfolders)</td><td><code>.png</code></td></tr>
+    <tr><td>Sounds</td><td><code>content\sounds\</code> (and subfolders)</td><td><code>.mp3</code> <code>.ogg</code> <code>.wav</code></td></tr>
+    <tr><td>Fonts and emoji fonts</td><td><code>content\fonts\</code></td><td><code>.ttf</code> <code>.otf</code> <code>.ttc</code></td></tr>
+    <tr><td>Font families</td><td><code>content\fonts\families\</code></td><td><code>.json</code></td></tr>
+    <tr><td>Skyboxes</td><td><code>content\textures\sky\</code></td><td><code>.tex</code> <code>.png</code> <code>.jpg</code></td></tr>
+    <tr><td>FastFlags</td><td><code>ClientSettings\ClientAppSettings.json</code></td><td>this one file</td></tr>
+  </tbody>
+</table>
+<p>Everything else is ignored and written to the log: programs, libraries, scripts, meshes, place files and any other file type. A file must also really be what its extension says; a program renamed to <code>.png</code> is refused. The skybox location and formats follow Roblox's default sky; if Roblox does not read the format you used, the file has no effect.</p>
+<p>The emoji font presets download from this project's upstream font collection and are only used if the file matches its known checksum.</p>
+
+<h2 id="engine-settings">Engine settings (FastFlags)</h2>
+<p>FastFlags are settings Roblox's client reads from <code>ClientSettings\ClientAppSettings.json</code>. Since September 2025 Roblox ignores any flag that is not on its allowlist, with no further action. The list can change at any time, so a flag that works today may stop working tomorrow. Prismstrap does not try to work around the allowlist, and the editor's presets will be limited to allowlisted flags.</p>
+
+<h2 id="activity-tracking">Activity tracking</h2>
+<p>When enabled, Prismstrap reads Roblox's own log files (read-only) to learn when you join or leave a game. Nothing is sent anywhere by this alone. Rich Presence, server location and the game history use it. It never reads Roblox's memory.</p>
+
+<h2 id="server-location-hints">Server location</h2>
+<p>If you turn this on, Prismstrap takes the server address from Roblox's log and asks the third-party service <a href="https://ipinfo.io">ipinfo.io</a> where it is, to show it to you. That means the server's IP address is sent to ipinfo.io. It is off by default.</p>
+
+<h2 id="discord-rich-presence">Discord Rich Presence</h2>
+<p>Shows what you are playing on your Discord profile. Prismstrap talks only to the Discord app running on your PC. It requires <a href="#activity-tracking">activity tracking</a>. You can turn it off in Settings → Integrations.</p>
+
+<h2 id="discord-rich-presence-not-working">Rich Presence not working</h2>
+<ul>
+  <li>Make sure the Discord desktop app is running (the web version cannot show it).</li>
+  <li>In Discord's settings, make sure sharing your activity status is turned on.</li>
+  <li>Make sure activity tracking is enabled in Prismstrap, then restart Roblox through Prismstrap.</li>
+</ul>
+
+<h2 id="dont-exit-to-desktop-app">Don't exit to desktop app</h2>
+<p>When on, Roblox closes completely when you leave a game, instead of returning to its app screen. It works by noticing the app screen in Roblox's log and then closing the Roblox window normally. It needs <a href="#activity-tracking">activity tracking</a> and can interfere with things that expect the app screen, so turn it off if something misbehaves.</p>
+
+<h2 id="uninstalling">Uninstalling</h2>
+<p>Open Windows Settings → Apps → Installed apps, find Prismstrap and uninstall it. The uninstaller asks whether to keep your settings and mods. Prismstrap's files live in <code>%LocalAppData%\Prismstrap</code>. Uninstalling also gives Roblox's links (<code>roblox:</code>) back to Roblox's own launcher if it is still installed; if it is not, reinstall Roblox from roblox.com.</p>
+
+<h2 id="privacy-policy">Privacy</h2>
+<p>Prismstrap has no telemetry and no analytics endpoint. Data leaves your PC only for: downloads from Roblox's official hosts; update checks against this project's GitHub releases; and options you turn on and that are described in the interface (for example the server-location lookup above, or the optional newsfeed, which is off by default). Prismstrap never reads or stores your Roblox session cookie.</p>
+
+</main>
+<footer>
+  <p>Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.<br>
+  <em>Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation.</em></p>
+  <p>Roblox and its logos are trademarks of Roblox Corporation. Prismstrap is MIT licensed.
+  <a href="https://github.com/Arkot-t/prismstrap">Source code</a> · <a href="https://github.com/Arkot-t/prismstrap/blob/main/POLICY.md">Policy</a></p>
+</footer>
+</body>
+</html>

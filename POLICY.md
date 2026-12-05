@@ -75,10 +75,11 @@ and reading or touching other applications' windows.
 
 ## 6. Privacy
 
-No telemetry by default and no analytics endpoint is configured. Data leaves the machine only for downloads from
-Roblox's official hosts, update checks against this project's GitHub releases, and optional features the user turns on
-(for example Discord rich presence, or server location through a third-party IP lookup), each of them disclosed in the
-interface.
+No telemetry and no analytics endpoint exists in the code. Data leaves the machine only for downloads from Roblox's
+official hosts, update checks against this project's GitHub releases, and optional features described in the
+interface: Discord rich presence (on by default; it talks only to the Discord app on the same PC), the server location
+lookup through a third-party IP service (off by default), the newsfeed from this project's site (off by default), and
+emoji font downloads (checked against a known checksum).
 
 ## 7. Enforcement
 
