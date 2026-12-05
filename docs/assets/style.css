@@ -241,6 +241,22 @@ code, kbd {
 
 /* ---------- components ---------- */
 
+/* shown only where the app cannot run: small screens and touch-only devices; the site itself works everywhere */
+.device-note {
+  display: none;
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--f2);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+@media (max-width: 700px), (hover: none) and (pointer: coarse) {
+  .device-note { display: block; }
+}
+
 .notice {
   background: var(--card);
   border: 1px solid var(--border);
