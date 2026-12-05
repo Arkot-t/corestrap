@@ -1,0 +1,5 @@
+# Policy changes need the owner's review. See POLICY.md, section 7.
+/POLICY.md              @Arkot-t
+/Scripts/Policy/        @Arkot-t
+/.github/workflows/     @Arkot-t
+/.github/CODEOWNERS     @Arkot-t
