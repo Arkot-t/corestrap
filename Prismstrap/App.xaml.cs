@@ -26,7 +26,6 @@ namespace Prismstrap
         public const string RobloxStudioAppName = "RobloxStudioBeta";
 
         // simple shorthand for extremely frequently used and long string - this goes under HKCU
-        // old subkey name is kept for compatibility purposes
         public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Prismstrap";
 
         public static LaunchSettings LaunchSettings { get; private set; } = null!;
@@ -69,20 +68,6 @@ namespace Prismstrap
 
         private static bool _showingExceptionDialog = false;
 
-        private static string? _webUrl = null;
-        public static string WebUrl
-        {
-            get {
-                if (_webUrl != null)
-                    return _webUrl;
-
-                string url = ConstructPrismstrapWebUrl();
-                if (Settings.Loaded) // only cache if settings are done loading
-                    _webUrl = url;
-                return url;
-            }
-        }
-        
         public static void Terminate(ErrorCode exitCode = ErrorCode.ERROR_SUCCESS)
         {
             int exitCodeNum = (int)exitCode;
@@ -128,8 +113,6 @@ namespace Prismstrap
 
             _showingExceptionDialog = true;
 
-            SendLog();
-
             if (Bootstrapper?.Dialog != null)
             {
                 if (Bootstrapper.Dialog.TaskbarProgressValue == 0)
@@ -141,25 +124,6 @@ namespace Prismstrap
             Frontend.ShowExceptionDialog(ex);
 
             Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
-        }
-
-        public static string ConstructPrismstrapWebUrl()
-        {
-            // dont let user switch web environment if debug mode is not on
-            if (Settings.Prop.WebEnvironment == WebEnvironment.Production || !Settings.Prop.DeveloperMode)
-                return "services.prismstrap.app";
-
-            string? sub = Settings.Prop.WebEnvironment.GetDescription();
-            return $"services-{sub}.prismstrap.app";
-        }
-
-        public static bool CanSendLogs()
-        {
-            // non developer mode always uses production
-            if (!Settings.Prop.DeveloperMode || Settings.Prop.WebEnvironment == WebEnvironment.Production)
-                return IsProductionBuild;
-
-            return true;
         }
 
         public static async Task<GithubRelease?> GetLatestRelease()
@@ -184,39 +148,6 @@ namespace Prismstrap
             }
 
             return null;
-        }
-
-        public static async void SendStat(string key, string value)
-        {
-            if (!Settings.Prop.EnableAnalytics)
-                return;
-
-            try
-            {
-                await HttpClient.GetAsync($"https://{WebUrl}/metrics/post?key={key}&value={value}");
-            }
-            catch (Exception ex)
-            {
-                Logger.WriteException("App::SendStat", ex);
-            }
-        }
-
-        public static async void SendLog()
-        {
-            if (!Settings.Prop.EnableAnalytics || !CanSendLogs())
-                return;
-
-            try
-            {
-                await HttpClient.PostAsync(
-                    $"https://{WebUrl}/metrics/post-exception", 
-                    new StringContent(Logger.AsDocument)
-                );
-            }
-            catch (Exception ex)
-            {
-                Logger.WriteException("App::SendLog", ex);
-            }
         }
 
         public static void AssertWindowsOSVersion()
@@ -357,13 +288,6 @@ namespace Prismstrap
 
                 Logger.WriteLine(LOG_IDENT, "Entering main logic");
                 
-                // v2.12.0 --- this is immensely dumb and i'm sorry
-                // the auto updater will expect the old version to already be present at the path
-                // but the old version is at Prismstrap.exe and the new version will look for Prismstrap.exe
-                // so we need to trick it by coping the old version over
-                if (File.Exists(Paths.ApplicationOld) && !File.Exists(Paths.Application))
-                    File.Copy(Paths.ApplicationOld, Paths.Application);
-
                 // ensure executable is in the install directory
                 if (Paths.Process != Paths.Application && !File.Exists(Paths.Application))
                 {
@@ -390,7 +314,6 @@ namespace Prismstrap
                 }
 
                 Logger.WriteLine(LOG_IDENT, $"Developer mode: {Settings.Prop.DeveloperMode}");
-                Logger.WriteLine(LOG_IDENT, $"Web environment: {Settings.Prop.WebEnvironment}");
 
                 Locale.Set(Settings.Prop.Locale);
 

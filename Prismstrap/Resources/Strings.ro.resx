@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Așteptând pentru celelalte instanțe...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Previzualizare stil - Apasă pe butonul X din dreapta sus pentru a închide</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Previzualizare stil - Apasă pe Anulare pentru a închide</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Dacă nu, atunci vă rugăm să raportați această excepție prin intermediul u
   <data name="Common.Custom" xml:space="preserve">
     <value>Personalizat</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Începutul lui 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Sfârșitul lui 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron Fals (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Clasic)</value>
   </data>
@@ -369,26 +356,8 @@ Dacă nu, atunci vă rugăm să raportați această excepție prin intermediul u
     <value>Versiunea de Prismstrap pe care ați lansat-o este diferită de versiunea pe care o aveți instalată în prezent.
 Doriți să actualizați versiunea instalată în prezent?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Contributori</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Cod</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Aceștia sunt oamenii care au adus contribuții notabile la Prismstrap, ajutând la transformarea acestuia în ceea ce este.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Idei de funcții</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Mulțumiri speciale</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Un inițializator alternativ pentru Roblox cu o mulțime de funcții suplimentare.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Server de Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>Depozit GitHub</value>
@@ -1065,15 +1034,6 @@ Vă rugăm să ștergeți manual Prismstrap.exe din locația de instalare sau s�
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Configurați opțiunile legate de comportamentul Prismstrap-ului.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Activează trimiterea de date analitice</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Este anonimă și fără intenții rele, vă promitem. Pentru a vedea ce colectăm și de ce, vedeți [politica noastră de confidențialitate]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitice</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Resetează totul la valorile implicite</value>
   </data>
@@ -1090,9 +1050,6 @@ Vă rugăm să ștergeți manual Prismstrap.exe din locația de instalare sau s�
 Cât timp este activat, acesta va lansa automat Roblox după închiderea setărilor și va redeschide setările după închiderea Roblox, într-un ciclu până când îl dezactivați.
 
 Doriți să activați modul de testare?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Toate traducerile Prismstrap sunt realizate prin [Crowdin]({0}). Toții listat aici sunt oameni care s-au oferit cu generozitate ca voluntari să își ofere timpul și efortul pentru a ajuta la localizarea Prismstrap. Mulțumiri masive tuturor celor de aici!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instalează</value>
@@ -1361,9 +1318,6 @@ Setat implicit la {1}.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Se oprește {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Comunitate Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Datorită [actualizării listei de permisiuni Fast Flag]({0}), majoritatea Fast Flag-urilor personalizate nu vor mai avea efect.</value>

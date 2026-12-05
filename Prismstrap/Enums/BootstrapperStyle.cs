@@ -7,7 +7,6 @@
         LegacyDialog2011,
         ProgressDialog,
         ClassicFluentDialog,
-        ByfronDialog,
         [EnumName(StaticName = "Prismstrap")]
         FluentDialog,
         FluentAeroDialog,

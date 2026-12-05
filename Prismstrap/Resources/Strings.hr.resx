@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Čekanje ostalih instanca...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Pretpregled stila - Kliknite gumb X gore desno kako biste zatvorili</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Pretpregled stila - Kliknite Poništi da biste zatvorili</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Ako ne postoji, molimo da prijavite ovu iznimku preko [GitHub problema]({1}) zaj
   <data name="Common.Custom" xml:space="preserve">
     <value>Prilagođeno</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Rana 2015-ta</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Kasna 2015-ta</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Lažni Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klasično)</value>
   </data>
@@ -368,26 +355,8 @@ Ako ne postoji, molimo da prijavite ovu iznimku preko [GitHub problema]({1}) zaj
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
     <value>Verzija Prismstrapa koju ste pokrenuli drukčija je od verzije koju imate instaliranu. Želite li nadograditi svoju trenutno instaliranu verziju?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Doprinositelji</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Kod</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ovo su ljudi koji su dali značajan doprinos Prismstrapu, pomažući da postane ono što jest.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Značajne Ideje</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Posebno Hvala</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Alternativni pokretač za Roblox s mnoštvom dodatnih značajki.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub repozitorij</value>
@@ -1063,15 +1032,6 @@ Molimo ručno izbrišite Prismstrap.exe iz lokacije instalacije ili pokušajte p
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfigurirajte postavke vezane za samo Prismstrapovo ponašanje.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Uključi slanje analitike</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Anonimno je i nije ništa zlo, obećajemo. Za uvid u ono što pokupljamo i zašto, pogledajte našu [politiku privatnosti]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitika</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Resetira sve na zadane postavke</value>
   </data>
@@ -1088,9 +1048,6 @@ Molimo ručno izbrišite Prismstrap.exe iz lokacije instalacije ili pokušajte p
 Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i ponovno otvoriti postavke nakon zatvaranja Roblox-a, u krugu sve dok ga ne isključite.
 
 Želite li uključiti testni mod?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Svi Prismstrapovi prijevodi su crowdsourcani preko [Crowdin-a]({0}). Svi navedeni ovdje su ljudi koji su velikodušno volontirali svoje vrijeme i trud kako bi pomogli lokalizirati Prismstrap. Veliko hvala svima ovdje!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instaliraj</value>
@@ -1359,9 +1316,6 @@ Prebacivanje na zadani {1}.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>{product} se gasi</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox Zajednica</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Zbog [ažuriranja o popisu dozvoljenih Fast Flag-ova]({0}), većina prilagođenih Fast Flag-ova neće imati učinka na Roblox pokretač.</value>

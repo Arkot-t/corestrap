@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>กำลังรออินสแตนซ์อื่นๆ...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>กำลังดูตัวอย่างสไตล์ - คลิกที่ปุ่ม X ที่มุมขวาบนเพื่อปิด</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>กำลังดูสไตล์ - คลิกยกเลิกเพื่อปิด</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>กำหนดเอง</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>ช่วงเริ่มต้นปี 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>ช่วงท้ายปี 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron ปลอม (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (ดั้งเดิม)</value>
   </data>
@@ -369,26 +356,8 @@
     <value>เวอร์ชั่นของ Prismstrap ที่คุณใช้งานอยู่นั้นจะแตกต่างออกไปกับเวอร์ชั่นที่คุณได้ติดตั้งไว้
 คุณต้องการอัพเกรดให้เป็นเวอร์ชั่นล่าสุดมั้ย?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>ผู้มีส่วนร่วม</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Code</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>คนเหล่านี้คือคนที่มีส่วนร่วมใน Prismstrap และช่วยพัฒนามันให้เป็นอย่างที่เป็น.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>ไอเดียเกี่ยวกับฟีเจอร์</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>ขอบคุณมากเป็นพิเศษ</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>มีทางเลือกมากมายสำหรับ bootstrapper สำหรับ Roblox กับกลุ่มฟีเจอร์ที่มากมาย</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>เซิฟเวอร์ดิสคอร์ด</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>ที่เก็บข้อมูลของ GitHub</value>
@@ -1059,15 +1028,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>กำหนดค่าเกี่ยวกับตัวเลือกที่เกี่ยวข้องกับพฤติกรรมของ Prismstrap เอง</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>เปิดใช้งานการส่งข้อมูลวิเคราะห์</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>มันเป็นข้อมูลที่ไม่ระบุชื่อและไม่มีอะไรที่ไม่ดีแน่นอน สําหรับข้อมูลเกี่ยวกับสิ่งที่เรารวบรวมและเหตุผล โปรดดูที่ [นโยบายความเป็นส่วนตัวของเรา]({0})</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>วิเคราะห์</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>รีเซ็ตทุกอย่างเป็นค่าเริ่มต้น</value>
   </data>
@@ -1084,9 +1044,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
 เมื่อเปิดใช้งาน มันจะเปิด Roblox โดยอัตโนมัติหลังจากปิดการตั้งค่า และจะเปิดการตั้งค่าอีกครั้งหลังจากปิด Roblox ในลูปจนกว่าคุณจะปิดใช้งานมัน
 
 คุณต้องการเปิดใช้งานโหมดทดสอบหรือไม่?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>การแปลทั้งหมดของ Prismstrap เป็นการรวบรวมจากผู้ใช้ผ่าน [Crowdin]({0}) ทุกคนที่ระบุอยู่ที่นี่คือผู้ที่อาสาสมัครเวลาและความพยายามของพวกเขาเพื่อช่วยในการแปล Prismstrap ขอบคุณมาก ๆ สำหรับทุกคนที่นี่!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>ติดตั้ง</value>
@@ -1355,9 +1312,6 @@ Prismstrap ถูกติดตั้งที่ "{1}"</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>กําลังปิด {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>ชุมชน Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>เนื่องจาก[อัปเดตไวต์ลิสต์ Fast Flag]({0}) Fast Flags ส่วนใหญ่จะไม่มีผลอะไรเลย</value>

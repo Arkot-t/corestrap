@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Várakozás más példányokra...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Stílus előnézet - A bezáráshoz kattintson a jobb felső sarokban lévő X gombra</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Stílus előnézet - Kattintson a "Mégse" gombra a bezáráshoz</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -291,15 +287,6 @@ Kattintson további információért</value>
   <data name="Common.Custom" xml:space="preserve">
     <value>Saját</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Korai 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Késő 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Kamu Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klasszikus)</value>
   </data>
@@ -361,26 +348,8 @@ Kattintson további információért</value>
     <value>A Prismstrap elindított verziója eltér a jelenleg telepített verziótól.
 Szeretné frissíteni a jelenleg telepített verzióját?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Hozzájárulók</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Programozók</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ezek azok az emberek, akik jelentős mértékben hozzájárultak a Prismstraphez, és segítettek abban, hogy azzá váljon, ami.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Funkció Ajánlók</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Különleges Köszönet</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Egy alternatív indító a Roblox-hoz csomó extra funkcióval.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord szerver</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub tároló</value>
@@ -1041,15 +1010,6 @@ Kérjük, manuálisan törölje a Prismstrap.exe fájlt a telepítési helyről,
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>A Prismstrap viselkedésével kapcsolatos beállítások konfigurálása.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Az analitika küldésének engedélyezése</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Névtelen és semmi rossz, ígérjük. Ha többet szeretne megtudni arról, hogy mit és miért gyűjtünk, olvassa el az [adatvédelmi szabályzatunkat]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitika</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Minden visszaállítása alapértelmezettbe</value>
   </data>
@@ -1066,9 +1026,6 @@ Kérjük, manuálisan törölje a Prismstrap.exe fájlt a telepítési helyről,
 Amíg engedélyezve van, a beállítások bezárása után automatikusan elindítja a Robloxot, és a Roblox bezárása után újra megnyitja a beállításokat, egy ciklusban, amíg le nem tiltod.
 
 Szeretné engedélyezni a teszt üzemmódot?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>A Prismstrap összes fordítása a [Crowdin]({0}) segítségével készül. Mindenki, aki itt szerepel, olyan ember, aki nagylelkűen önkéntes munkát végzett, hogy segítsen a Prismstrap lokalizálásában. Hatalmas köszönet mindenkinek!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Telepítés</value>

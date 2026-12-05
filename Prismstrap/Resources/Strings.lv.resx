@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Gaida uz pārējiem logiem...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Stila priekšskats - Noklikšķiniet uz X pogu, kas atrodas augšējā labajā stūri, lai aizvērtu</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Stila priekšskats - Noklikšķiniet uz Atcelt, lai aizvērtu</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Ja tā nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) kop
   <data name="Common.Custom" xml:space="preserve">
     <value>Pielāgots</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Agrais 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Vēlais 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Viltots Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klasiskais)</value>
   </data>
@@ -368,26 +355,8 @@ Ja tā nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) kop
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
     <value>Tā Prismstrap versija, ko tu esi atvēris, ir atšķirīga tai versijai, kas tev šobrīd ir instalēta. Vai tu vēlies jaunināt savu pašreiz instalēto versiju?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Līdzstrādnieki</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Kods</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Šie ir tie cilvēki, kas ir devuši ievērojamu ieguldījumu Prismstrap, palīdzot izveidot to tādu, kāds tas ir.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Funkciju Idejas</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Īpašs Paldies</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Alternatīvs palaišanas ielādētājs priekš Roblox, ar daudz papildus funkcijām.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord serveris</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub krātuve</value>
@@ -1066,15 +1035,6 @@ Lūdzu manuāli dzēsiet Prismstrap.exe no instalēšanas vietas, vai pamēģini
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfigurē opcijas saistītas ar paša Prismstrap uzvedību.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Iespējo analītiku sūtīšanu</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Tas ir anonīmi un nav ļauni, apsolam. Priekš ieskata, ko mēs vācam un kāpēc, skatiet mūsu [privātuma politiku]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analītikas</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Atiestatīt visu uz noklusējumu</value>
   </data>
@@ -1090,9 +1050,6 @@ Lūdzu manuāli dzēsiet Prismstrap.exe no instalēšanas vietas, vai pamēģini
 
 Kamēr iespējots, tas automātiski atvērs Roblox pēc iestatījumu aizvēršanas, un no jauna atvērs Iestatījumus pēc Roblox aizvēršanas, ciklā, kamēr jūs to atspējosiet.
 Vai jūs vēlaties iespējot testēšanas režīmu?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Visi Prismstrap tulkojumi ir izveidoti ar sabiedrības palīdzību caur [Crowdin]({0}). Visi šeit minētie cilvēki ir dāsni veltījuši savu laiku un pūles, lai palīdzētu lokalizēt Prismstrap. Liels paldies visiem šeit!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instalēt</value>
@@ -1362,9 +1319,6 @@ Ir nepieciešama vismaz 5GB brīvas krātuves vietas priekš šīs iespējas.</v
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Izslēdz {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox kopiena</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Dēļ [Fast Flag allowlist atjauninājuma]({0}), lielākajai daļai no pielāgotajiem Fast Flags nebūs efekta uz Roblox spēlētāju.</value>

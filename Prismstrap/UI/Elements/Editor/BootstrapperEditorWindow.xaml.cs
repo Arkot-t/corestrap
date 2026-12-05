@@ -86,7 +86,7 @@ namespace Prismstrap.UI.Elements.Editor
                     attributes.Add(attribute.Key, attribute.Value);
 
                     if (!Types.ContainsKey(attribute.Value))
-                        throw new Exception($"Schema for type {attribute.Value} is missing. Blame Matt!");
+                        throw new Exception($"Schema for type {attribute.Value} is missing.");
 
                     Type type = Types[attribute.Value];
                     if (type.CanHaveElement)

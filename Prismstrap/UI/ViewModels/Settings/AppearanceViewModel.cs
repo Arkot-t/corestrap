@@ -31,10 +31,7 @@ namespace Prismstrap.UI.ViewModels.Settings
         {
             IBootstrapperDialog dialog = App.Settings.Prop.BootstrapperStyle.GetNew();
 
-            if (App.Settings.Prop.BootstrapperStyle == BootstrapperStyle.ByfronDialog)
-                dialog.Message = Strings.Bootstrapper_StylePreview_ImageCancel;
-            else
-                dialog.Message = Strings.Bootstrapper_StylePreview_TextCancel;
+            dialog.Message = Strings.Bootstrapper_StylePreview_TextCancel;
 
             dialog.CancelEnabled = true;
             dialog.ShowBootstrapper();

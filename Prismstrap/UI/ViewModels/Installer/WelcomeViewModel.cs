@@ -5,9 +5,11 @@
         // formatting is done here instead of in xaml, it's just a bit easier
         public string MainText => String.Format(
             Strings.Installer_Welcome_MainText,
-            "[github.com/selvoxel/corestrap](https://github.com/selvoxel/corestrap)",
-            "[prismstrap.app](https://arkot-t.github.io/prismstrap)"
+            $"[github.com/{App.ProjectRepository}]({StaticContent.RepositoryURL})",
+            $"[{WebsiteLabel}]({StaticContent.WebsiteBase})"
         );
+
+        private static string WebsiteLabel => StaticContent.WebsiteBase.Replace("https://", "");
 
         public string VersionNotice { get; private set; } = "";
 

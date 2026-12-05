@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Wachten op andere instanties...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Stijlvoorbeeld - Klik op de knop X rechtsboven om te sluiten</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Stijlvoorbeeld - Klik op Annuleren om te sluiten</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Als dit niet het geval is, meld dan deze uitzondering via een [GitHub issue]({1}
   <data name="Common.Custom" xml:space="preserve">
     <value>Aangepast</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Begin 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Eind 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Nep-Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klassiek)</value>
   </data>
@@ -369,26 +356,8 @@ Als dit niet het geval is, meld dan deze uitzondering via een [GitHub issue]({1}
     <value>De versie van Prismstrap die je hebt gelanceerd is anders dan de versie die je momenteel hebt geïnstalleerd.
 Wil je je huidige geïnstalleerde versie bijwerken?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Bijdragers</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Code</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Dit zijn de mensen die een opmerkelijke bijdrage hebben geleverd aan Prismstrap en het hebben gemaakt tot wat het is.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Functie-ideeën</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Speciaal dankwoord</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Een alternatieve bootstrapper voor Roblox met een heleboel extra functies.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord-server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub-archief</value>
@@ -1064,15 +1033,6 @@ Verwijder handmatig Prismstrap.EXE van de installatielocatie of probeer je syste
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Configureer opties gerelateerd aan het gedrag van Prismstrap zelf.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Het verzenden van analytics inschakelen</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Het is anoniem en niets slecht, beloofd. Voor inzicht in wat we verzamelen en waarom, zie ons ({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Statistieken</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Alle standaard instellingen herstellen</value>
   </data>
@@ -1089,9 +1049,6 @@ Verwijder handmatig Prismstrap.EXE van de installatielocatie of probeer je syste
 Wanneer ingeschakeld, zal Roblox automatisch starten na het sluiten van de instellingen, en de Instellingen heropenen na het sluiten van Roblox, in een cyclus totdat u het uitschakelt.
 
 Wilt u de testmodus inschakelen?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Alle vertalingen van Prismstrap zijn gecrowdsourcet via [Crowdin]({0}). Iedereen die hier op de lijst staat, zijn mensen die zich ruimhartig hebben ingezet voor het lokaliseren van Prismstrap. Een grote dank aan iedereen hier!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Installeer</value>
@@ -1360,9 +1317,6 @@ Word ingesteld op de standaard {1}.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>{product} wordt afgesloten</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox Gemeenschap</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Vanwege de [Fast Flag allowlist update]({0}), zullen de meeste aangepaste Fast Flags geen effect hebben op de Roblox speler.</value>

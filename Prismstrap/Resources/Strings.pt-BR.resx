@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Esperando pelas outras janelas...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Pré-visualização de estilo — Pressione o botão X no canto superior direito para fechar</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Pré-visualização de estilo — Clique em Cancelar para fechar</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Caso contrário, por favor reporte esta exceção através de uma [issue no GitH
   <data name="Common.Custom" xml:space="preserve">
     <value>Personalizado</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Início de 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Final de 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron Falso (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Clássico)</value>
   </data>
@@ -369,26 +356,8 @@ Caso contrário, por favor reporte esta exceção através de uma [issue no GitH
     <value>A versão do Prismstrap que você abriu difere da versão que você tem instalada.
 Você quer atualizar para a versão instalada?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Contribuidores</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Código</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Estas pessoas tiveram uma contribuição notável para o Prismstrap, ajudando-o a ser o que é.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Ideias de Funcionalidades</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Agradecimentos especiais</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Um inicializador alternativo para o Roblox com algumas ferramentas extras.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Servidor do Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>Repositório do GitHub</value>
@@ -1065,15 +1034,6 @@ Por favor, exclua manualmente o arquivo Prismstrap.exe do local de instalação 
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Configure opções relacionadas ao comportamento do Prismstrap.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Habilitar o envio de análises</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>É anônimo e nada mau, eu prometo. Para saber o que coletamos e o porquê, veja nossa [política de privacidade]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Análises</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Redefinir tudo para os padrões</value>
   </data>
@@ -1090,9 +1050,6 @@ Por favor, exclua manualmente o arquivo Prismstrap.exe do local de instalação 
 Enquanto ativo, ele iniciará o Roblox automaticamente após fechar as Configurações e reabrirá as Configurações após fechar o Roblox, em um ciclo até que você o desative.
 
 Gostaria de habilitar o modo de teste?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Todas as traduções do Prismstrap são colaborativas através do [Crowdin]({0}). Todos listados aqui são pessoas que gentilmente usaram seu tempo e esforço para ajudar a localizar o Prismstrap. Um enorme agradecimento a todos!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instalar</value>
@@ -1361,9 +1318,6 @@ Revertendo para {1}.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Encerrando {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Comunidade do Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Devido à [atualização da lista de Fast Flags permitidas]({0}), a maioria das Fast Flags personalizadas não terá efeito no jogo.</value>

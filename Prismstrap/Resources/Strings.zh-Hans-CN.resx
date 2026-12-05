@@ -165,10 +165,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>正在等待其他 Roblox 进程退出...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>样式预览 - 单击右上角的 “X” 按钮来关闭</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>样式预览 - 单击 “取消” 来关闭</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -303,15 +299,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>自定义</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>2015 前半年</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>2015 后半年</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>仿 Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (经典)</value>
   </data>
@@ -388,26 +375,8 @@
     <value>您启动的 Prismstrap 版本与您当前已安装的版本并不一致。
 您是否要更新当前已安装的版本？</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>贡献者</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>代码贡献者</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>这是那些曾经为 Prismstrap 贡献了许多帮助的贡献者们；没有他们，发展到如今绝无可能。</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>特色功能贡献者</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>特别鸣谢</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>一款专门为 Roblox 所设计且具有许多额外功能的第三方启动器。</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord 服务器</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub 代码仓库</value>
@@ -1114,15 +1083,6 @@ Prismstrap 的安装根目录为「{1}」。</value>
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>您可以在此处配置 Prismstrap 本身行为相关的选项。</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>允许发送分析数据</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Prismstrap 承诺所有收集的数据都是匿名无害的。若要了解我们为什么而收集；请参阅我们的 [隐私政策]({0})。</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>分析数据</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>重置所有设置为默认值</value>
   </data>
@@ -1141,9 +1101,6 @@ Prismstrap 的安装根目录为「{1}」。</value>
 如此循环，直到您禁用为止。
 
 您想启用 “测试模式” 吗？</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Prismstrap 的所有翻译都是由 [Crowdin]({0}) 来众包；在此处列出的每一个人都是慷慨地自愿贡献自己的时间和精力来帮助 本地化 Prismstrap 的人。因此向每一个人的贡献表示衷心的感谢！</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>安装</value>
@@ -1418,9 +1375,6 @@ Prismstrap 的安装根目录为「{1}」。</value>
   </data>
   <data name="LaunchMenu.PrismstrapWiki" xml:space="preserve">
     <value>Prismstrap Wiki</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox 群组</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>由于 [FFlag 白名单更新]({0})，大多数自定义 Fast Flags 将不会对 Roblox 游戏本体产生任何效果。</value>

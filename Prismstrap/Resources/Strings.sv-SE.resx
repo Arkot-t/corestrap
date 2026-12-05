@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Väntar på andra instanser...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Stilförhandsvisning - Klicka på krysset i högra hörnet för att stänga</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Stilförhandsvisning - Klicka på avbryt för att stänga</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Om det inte är fallet, vänligen rapportera detta fel genom en [GitHub-issue]({
   <data name="Common.Custom" xml:space="preserve">
     <value>Egen</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Tidigt 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Sent 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Fejk Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klassisk)</value>
   </data>
@@ -369,26 +356,8 @@ Om det inte är fallet, vänligen rapportera detta fel genom en [GitHub-issue]({
     <value>Versionen av Prismstrap som du har öppnat är en annan version än den du nuvarande har installerad.
 Vill du uppdatera din nuvarande installerade version?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Medverkande</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Kod</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Detta är de som har gjort anmärkningsvärda bidrag till Prismstrap och hjälpt till att göra det till vad det är.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Funktionsidéer</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Speciella tack</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Ett alternativt startprogram för Roblox med en massa extra funktioner.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord-server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub-repository</value>
@@ -1065,15 +1034,6 @@ Ta manuellt bort Prismstrap.exe från installationsplatsen eller försök starta
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfigurera alternativ relaterade till Prismstraps beteende i sig.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Skicka telemetri</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Det är anonymt och inget ont. För att se vad vi samlar in och varför, se vår [integritetspolicy]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Telemetri</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Återställ allt till standard</value>
   </data>
@@ -1090,9 +1050,6 @@ Ta manuellt bort Prismstrap.exe från installationsplatsen eller försök starta
 När testläge är aktiverat kommer Prismstrap automatiskt att starta Roblox efter att du stänger inställningsmenyn, och kommer sedan öppna inställningsmenyn igen varje gång du stänger Roblox, tills du inaktiverar testläget.
 
 Vill du aktivera testläge?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Alla Prismstraps översättningar är insamlade med crowdsourcing via [Crowdin]({0}). Alla listade här är människor som frivilligt lagt ner sin tid och ansträngning för att hjälpa till at lokalisera Prismstrap. Ett stort tack till alla här!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Installera</value>
@@ -1361,9 +1318,6 @@ Använder {1} istället.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Stänger ner {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox-communityn</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Eftersom [Roblox har begränsat vilka Fast Flags som kan användas]({0}) kommer de flesta egna flaggorna inte ha någon påverkan på Roblox-klienten.</value>

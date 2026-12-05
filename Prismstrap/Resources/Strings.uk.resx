@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Чекаємо на інші інстанції...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Перегляд стилю - натисніть кнопку X у верхньому правому кутку, щоб завершити перегляд</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Перегляд стилю - Натисніть кнопку "Скасувати", щоб закрити</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -291,15 +287,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>Користувацький</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Ранній 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Кінець 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Fake Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Класичний)</value>
   </data>
@@ -361,26 +348,8 @@
     <value>Версія Prismstrap, яку ви запустили, відрізняється від версії, яку ви зараз встановили.
 Бажаєте оновити встановлену версію?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Помічники</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Код</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Це люди, які зробили значний внесок у розвиток Prismstrap, допомагаючи зробити його таким, яким він є.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Ідеї щодо функцій</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Особлива Подяка</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Альтернативний завантажник (бутстраппер) для Roblox з купою додаткових функцій.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord сервер</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub репозиторій</value>
@@ -1033,15 +1002,6 @@ Roblox ще не встановлено; це станеться, коли ви 
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Налаштуйте параметри, пов'язані з поведінкою самого Prismstrap.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Увімкнути надсилання аналітики</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Це анонімно і нічого злого, обіцяємо. Щоб дізнатися, що ми збираємо і чому, ознайомтеся з нашою [політикою конфіденційності]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Аналітика</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Скинути все до стандартних значень</value>
   </data>
@@ -1055,9 +1015,6 @@ Roblox ще не встановлено; це станеться, коли ви 
 Поки він увімкнений, він автоматично запускатиме Roblox після закриття Налаштувань і знову відкриватиме Налаштування після закриття Roblox, у циклі, доки ви не вимкнете його.
 
 Бажаєте увімкнути тестовий режим?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Усі переклади Prismstrap виконано на основі краудсорсингу за допомогою [Crowdin]({0}). Усі перелічені тут люди щедро пожертвували свій час і зусилля, щоб допомогти локалізувати Prismstrap. Щиро дякуємо усім!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Встановити</value>

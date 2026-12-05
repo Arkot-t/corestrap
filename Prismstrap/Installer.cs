@@ -6,16 +6,6 @@ namespace Prismstrap
 {
     internal class Installer
     {
-        /// <summary>
-        /// Should the release notes open when updating to this version?
-        /// </summary>
-        private const bool OpenReleaseNotes = false;
-        /// <summary>
-        /// Which version's release notes to open
-        /// Leave blank to use the current version
-        /// </summary>
-        private const string ForcedReleaseNotesVersion = "2.11.2";
-
         private static string DesktopShortcut => Path.Combine(Paths.Desktop, $"{App.ProjectName}.lnk");
 
         private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, $"{App.ProjectName}.lnk");
@@ -27,8 +17,6 @@ namespace Prismstrap
         public bool CreateDesktopShortcuts = true;
 
         public bool CreateStartMenuShortcuts = true;
-
-        public bool EnableAnalytics = true;
 
         public bool IsImplicitInstall = false;
 
@@ -100,14 +88,9 @@ namespace Prismstrap
             App.State.Load(false);
             App.FastFlags.Load(false);
 
-            App.Settings.Prop.EnableAnalytics = EnableAnalytics;
-
             App.Settings.Save();
 
             App.Logger.WriteLine(LOG_IDENT, "Installation finished");
-
-            if (!IsImplicitInstall)
-                App.SendStat("installAction", "install");
         }
 
         private bool ValidateLocation()
@@ -354,8 +337,6 @@ namespace Prismstrap
                     WindowStyle = ProcessWindowStyle.Hidden
                 });
             }
-
-            App.SendStat("installAction", "uninstall");
         }
 
         public static void HandleUpgrade()
@@ -365,7 +346,7 @@ namespace Prismstrap
             if (!File.Exists(Paths.Application) || Paths.Process == Paths.Application)
                 return;
 
-            // 2.0.0 downloads updates to <BaseFolder>/Updates so lol
+            // updates are downloaded to <BaseFolder>/Updates or the temp folder and launched from there
             bool isAutoUpgrade = App.LaunchSettings.UpgradeFlag.Active
                 || Paths.Process.StartsWith(Path.Combine(Paths.Base, "Updates"))
                 || Paths.Process.StartsWith(Path.Combine(Paths.LocalAppData, "Temp"))
@@ -415,8 +396,7 @@ namespace Prismstrap
                 }
             }
 
-            // prior to 2.8.0, auto-updating was handled with this... bruteforce method
-            // now it's handled with the system mutex you see above, but we need to keep this logic for <2.8.0 versions
+            // the executable may still be locked by the previous instance that is shutting down, so retry for a few seconds
             for (int i = 1; i <= 10; i++)
             {
                 try
@@ -447,233 +427,19 @@ namespace Prismstrap
                 uninstallKey.SetValueSafe("Publisher", App.ProjectOwner);
             }
 
-            // update migrations
+            // there are no data migrations yet; add them here (guarded by existingVer) when a release changes the stored format
 
-            if (existingVer is not null)
-            {
-                if (Utilities.CompareVersions(existingVer, "2.2.0") == VersionComparison.LessThan)
-                {
-                    string path = Path.Combine(Paths.Integrations, "rbxfpsunlocker");
+            App.Settings.Save();
+            App.FastFlags.Save();
+            App.State.Save();
 
-                    try
-                    {
-                        if (Directory.Exists(path))
-                            Directory.Delete(path, true);
-                    }
-                    catch (Exception ex)
-                    {
-                        App.Logger.WriteException(LOG_IDENT, ex);
-                    }
-                }
+            if (App.PlayerState.Loaded)
+                App.PlayerState.Save();
 
-                if (Utilities.CompareVersions(existingVer, "2.3.0") == VersionComparison.LessThan)
-                {
-                    string injectorLocation = Path.Combine(Paths.Modifications, "dxgi.dll");
-                    string configLocation = Path.Combine(Paths.Modifications, "ReShade.ini");
+            if (App.StudioState.Loaded)
+                App.StudioState.Save();
 
-                    if (File.Exists(injectorLocation))
-                        File.Delete(injectorLocation);
-
-                    if (File.Exists(configLocation))
-                        File.Delete(configLocation);
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.6.0") == VersionComparison.LessThan)
-                {
-                    if (App.Settings.Prop.UseDisableAppPatch)
-                    {
-                        try
-                        {
-                            File.Delete(Path.Combine(Paths.Modifications, "ExtraContent\\places\\Mobile.rbxl"));
-                        }
-                        catch (Exception ex)
-                        {
-                            App.Logger.WriteException(LOG_IDENT, ex);
-                        }
-
-                        App.Settings.Prop.EnableActivityTracking = true;
-                    }
-
-                    if (App.Settings.Prop.BootstrapperStyle == BootstrapperStyle.ClassicFluentDialog)
-                        App.Settings.Prop.BootstrapperStyle = BootstrapperStyle.FluentDialog;
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.8.0") == VersionComparison.LessThan)
-                {
-                    if (isAutoUpgrade)
-                    {
-                        if (App.LaunchSettings.Args.Length == 0)
-                            App.LaunchSettings.RobloxLaunchMode = LaunchMode.Player;
-
-                        string? query = App.LaunchSettings.Args.FirstOrDefault(x => x.Contains("roblox"));
-
-                        if (query is not null)
-                        {
-                            App.LaunchSettings.RobloxLaunchMode = LaunchMode.Player;
-                            App.LaunchSettings.RobloxLaunchArgs = query;
-                        }
-                    }
-
-                    string oldDesktopPath = Path.Combine(Paths.Desktop, "Play Roblox.lnk");
-                    string oldStartPath = Path.Combine(Paths.WindowsStartMenu, "Prismstrap");
-
-                    if (File.Exists(oldDesktopPath))
-                        File.Move(oldDesktopPath, DesktopShortcut, true);
-
-                    if (Directory.Exists(oldStartPath))
-                    {
-                        try
-                        {
-                            Directory.Delete(oldStartPath, true);
-                        }
-                        catch (Exception ex)
-                        {
-                            App.Logger.WriteException(LOG_IDENT, ex);
-                        }
-
-                        Shortcut.Create(Paths.Application, "", StartMenuShortcut);
-                    }
-
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Prismstrap", false);
-
-                    WindowsRegistry.RegisterPlayer();
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.8.2") == VersionComparison.LessThan)
-                {
-                    string robloxDirectory = Path.Combine(Paths.Base, "Roblox");
-
-                    if (Directory.Exists(robloxDirectory))
-                    {
-                        try
-                        {
-                            Directory.Delete(robloxDirectory, true);
-                        }
-                        catch (Exception ex)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Failed to delete the Roblox directory");
-                            App.Logger.WriteException(LOG_IDENT, ex);
-                        }
-                    }
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.11.0") == VersionComparison.LessThan)
-                {
-                    JsonManager<RobloxState> legacyRobloxState = new();
-
-                    if (legacyRobloxState.IsSaved)
-                    {
-                        if (legacyRobloxState.Load(false))
-                        {
-                            App.PlayerState.Prop.VersionGuid = legacyRobloxState.Prop.Player.VersionGuid;
-                            App.PlayerState.Prop.PackageHashes = legacyRobloxState.Prop.Player.PackageHashes;
-                            App.PlayerState.Prop.Size = legacyRobloxState.Prop.Player.Size;
-                            App.PlayerState.Prop.ModManifest = legacyRobloxState.Prop.ModManifest;
-
-                            App.StudioState.Prop.VersionGuid = legacyRobloxState.Prop.Studio.VersionGuid;
-                            App.StudioState.Prop.PackageHashes = legacyRobloxState.Prop.Studio.PackageHashes;
-                            App.StudioState.Prop.Size = legacyRobloxState.Prop.Studio.Size;
-                        }
-
-                        legacyRobloxState.Delete();
-                    }
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.11.3") == VersionComparison.LessThan)
-                {
-                    App.FastFlags.SetValue("FFlagDebugGraphicsPreferD3D11", null);
-                    App.FastFlags.SetValue("FFlagDebugGraphicsPreferD3D11FL10", null);
-                }
-
-                if (Utilities.CompareVersions(existingVer, "2.12.0") == VersionComparison.LessThan)
-                {
-                    // v2.12.0 --- the rename from Prismstrap to Prismstrap (oh man)
-
-                    // do an effective re-install; create new shortcuts and update the reg key
-                    var installer = new Installer();
-                    installer.InstallLocation = Paths.Base;
-                    installer.IsImplicitInstall = true;
-                    installer.DoInstall();
-
-                    if (App.Settings.Prop.BootstrapperTitle == "Prismstrap")
-                        App.Settings.Prop.BootstrapperTitle = App.ProjectName;
-
-                    // clean up old version remnants that'll get left behind with the old name
-                    var paths = new List<string>()
-                    {
-                        Paths.Application,
-                        DesktopShortcut,
-                        StartMenuShortcut
-                    };
-
-                    foreach (string path in paths)
-                    {
-                        string filename = Path.GetFileName(path);
-                        string oldFilename = filename.Replace(App.ProjectName, "Prismstrap");
-
-                        string oldPath = path.Replace(filename, oldFilename);
-
-                        try
-                        {
-                            File.Delete(oldPath);
-                        }
-                        catch
-                        {
-                        }
-                    }
-
-                    // TODO: translation?
-                    Frontend.ShowMessageBox(
-                        $"As of November 28th 2026, Prismstrap has been renamed to Prismstrap. Read [the news]({StaticContent.WebsiteBase}/newsletter/2026-11-28-prismstrap-is-now-prismstrap) to learn more about the change.",
-                        MessageBoxImage.Information);
-                }
-
-                App.Settings.Save();
-                App.FastFlags.Save();
-                App.State.Save();
-
-                if (App.PlayerState.Loaded)
-                    App.PlayerState.Save();
-
-                if (App.StudioState.Loaded)
-                    App.StudioState.Save();
-            }
-
-            // the hell is this for? when would it ever be null?
-            if (currentVer is null)
-                return;
-
-            App.SendStat("installAction", "upgrade");
-
-            if (isAutoUpgrade)
-            {
-#pragma warning disable CS0162 // Unreachable code detected
-                if (OpenReleaseNotes)
-                {
-                    string releaseNoteVersion;
-                    if (!string.IsNullOrEmpty(ForcedReleaseNotesVersion) && Version.TryParse(ForcedReleaseNotesVersion, out _))
-                    {
-                        if (!string.IsNullOrEmpty(existingVer))
-                        {
-                            // dont show release notes if existingVer is greater than or equal to ForcedReleaseNotesVersion
-                            VersionComparison compareResult = Utilities.CompareVersions(existingVer, ForcedReleaseNotesVersion);
-                            if (compareResult == VersionComparison.Equal || compareResult == VersionComparison.GreaterThan)
-                                return;
-                        }
-
-                        releaseNoteVersion = ForcedReleaseNotesVersion;
-                    }
-                    else
-                    {
-                        releaseNoteVersion = currentVer;
-                    }
-
-                    // TODO: this is obsolete now
-                    Utilities.ShellExecute($"https://github.com/{App.ProjectRepository}/wiki/Release-notes-for-Prismstrap-v{releaseNoteVersion}");
-                }
-#pragma warning restore CS0162 // Unreachable code detected
-            }
-            else
+            if (!isAutoUpgrade)
             {
                 Frontend.ShowMessageBox(
                     string.Format(Strings.InstallChecker_Updated, currentVer),

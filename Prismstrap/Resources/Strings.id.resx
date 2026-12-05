@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Menunggu untuk instansi lainnya...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Pratinjau gaya - Tekan tombol X di kanan atas untuk menutup</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Pratinjau gaya - Tekan Batal untuk menutup</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Jika tidak, maka laporkan error ini melalui [isu GitHub]({1}).</value>
   <data name="Common.Custom" xml:space="preserve">
     <value>Kustom</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Awal 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Akhir 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron Palsu (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klasik)</value>
   </data>
@@ -369,26 +356,8 @@ Jika tidak, maka laporkan error ini melalui [isu GitHub]({1}).</value>
     <value>Versi Prismstrap yang Anda luncurkan sepertinya berbeda dengan versi yang Anda pasang sekarang.
 Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Kontributor</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Kode</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Mereka adalah orang-orang yang telah memberikan kontribusi penting pada Prismstrap, membantu mewujudkannya sampai saat ini.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Ide fitur</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Ucapan spesial</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Bootstrapper alternatif untuk Roblox dengan fitur ekstra yang banyak.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Server Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>Repositori GitHub</value>
@@ -1065,15 +1034,6 @@ Tolong hapus Prismstrap.exe secara manual dari lokasi pemasangan atau coba untuk
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Atur opsi yang terkait dengan perilaku Prismstrap itu sendiri.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Aktifkan pengiriman analisa</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Ini anonim dan tidak digunakan untuk hal yang jahat, janji. Untuk wawasan tentang apa yang kami kumpulkan dan mengapa, lihat [kebijakan privasi]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitik</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Ubah semuanya ke bawaan</value>
   </data>
@@ -1090,9 +1050,6 @@ Tolong hapus Prismstrap.exe secara manual dari lokasi pemasangan atau coba untuk
 Saat diaktifkan, Roblox akan secara otomatis dijalankan setelah menutup Pengaturan, dan membuka Pengaturan kembali setelah menutup Roblox, dalam siklus hingga Anda menonaktifkannya.
 
 Apakah Anda ingin mengaktifkan mode uji coba?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Semua translasi Prismstrap bersumber dari banyak orang menggunakan [Crowdin]({0}). Semua yang ditulis disini adalah orang yang suka rela menawarkan waktu mereka dan upaya untuk membantu melokalkan Prismstrap. Terima kasih sebesar-besarnya untuk semuanya disini!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Pasang</value>
@@ -1361,9 +1318,6 @@ Beralih ke {1}.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Mematikan {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Komunitas Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Karena [Fast Flag allowlist update]({0}), sebagian dari kustom Fast Flags tidak akan berfungsi pada peluncur Roblox.</value>

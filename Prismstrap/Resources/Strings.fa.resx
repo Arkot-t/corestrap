@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>در حال انتظار برای سایر موارد...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>پیش نمایش سبک - بر روی دکمه ی X در سمت راست بالا برای بستن بزنید</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>پیش نمایش سبک -برروی دکمه لغو جهت بستن بزنید</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>دلخواه</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>اوایل ٢٠١۵</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>اواخر ٢٠١۵</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron دروغی (٢٠٢٣)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>بلاکسترپ (کلاسیک)</value>
   </data>
@@ -368,26 +355,8 @@
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
     <value>نسخه‌ای که از بلاکسترپ باز کرده‌اید با نسخه نصب شده متفاوت است. آیا می‌خواهید نسخه نصب شده خود را به‌روزرسانی کنید؟</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>مشارکت‌کنندگان</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>کد</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>این افراد کسانی هستند که مشارکت‌های قابل توجهی در بلاکسترپ داشته‌اند و کمک کرده‌اند تا به این چیزی که اکنون هست، تبدیل بشود.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>ایده های قابلیت</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>سپاس ویژه</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>یک بوت استرپر جایگزین برای روبلاکس با بسیاری ویژگی های جدید.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>سرور دیسکورد</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>مخزن گیت هاب</value>
@@ -1064,15 +1033,6 @@
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>پیکربندی تنظیماتی که به رفتار خود بلاکسترپ مربوط است.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>فعال سازی ارسال تجزیه و تحلیل ها</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>این کار ناشناس است و هیچ چیز بدی نیست، قول میدهیم. برای اطلاعات بیشتر در مورد آنچه که جمع‌آوری می کنیم و چرا، به [خط مشی رازداری]({0}) ما مراجعه کنید.</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>تجزیه و تحلیل ها</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>همه چیز را به حالت پیش فرض برگردانید</value>
   </data>
@@ -1089,9 +1049,6 @@
 در حالی که فعال است، پس از بستن تنظیمات، روبلاکس به صورت خودکار راه‌اندازی می شود و پس از بستن روبلاکس، در یک چرخه تا زمانی که آنرا غیرفعال نکنید، تنظیمات را دوباره باز می کند.
 
 آیا می خواهید حالت آزمایشی را فعال کنید؟</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>همه ترجمه‌های بلاکسترپ از طریق [Crowdin]({0}) جمع‌آوری می‌شوند. همه افرادی که در اینجا لیست شده اند افرادی هستند که سخاوتمندانه زمان و تلاش خود را برای همگانی سازی بلاکسترپ صرف کرده اند. یک تشکر گسترده از همه افراد در اینجا!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>نصب</value>
@@ -1360,9 +1317,6 @@
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>در حال خاموش‌سازی {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>جامعه روبلاکس</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>به دلیل [بروزرسانی لیست سفید فست فلگ ها]({0})، بیشتر فست فلگ های سفارشی دیگر روی روبلاکس پلیر هیچ تأثیری نخواهند داشت.</value>

@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Warte auf andere Instanzen...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Style Vorschau - Drücke auf das X oben rechts zum Schließen</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Style Vorschau - drücke auf "Abbrechen" zum Schließen</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Wenn nicht, melden sie diesen Fehler bitte über ein [GitHub-Issue]({1}) zusamme
   <data name="Common.Custom" xml:space="preserve">
     <value>Benutzerdefiniert</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Anfang 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Ende 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Fake Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klassisch)</value>
   </data>
@@ -369,26 +356,8 @@ Wenn nicht, melden sie diesen Fehler bitte über ein [GitHub-Issue]({1}) zusamme
     <value>Die ausgeführte Version von Prismstrap unterscheidet sich von der installierten Version.
 Möchtest du deine installierte Version aktualisieren?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Mitwirkende</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Code</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Dies sind die Personen, welche bedeutende Beiträge zu Prismstrap geleistet haben, um zu helfen, es zu dem zu machen was es ist.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Feature-Ideen</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Besonderer Dank</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Ein alternativer Bootstrapper für Roblox mit einer Menge zusätzlicher Funktionen.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord Server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub Repository</value>
@@ -1065,15 +1034,6 @@ Bitte lösche Prismstrap.exe manuell aus dem Installationsverzeichnis oder versu
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfiguriere Optionen, welche sich auf das Verhalten von Prismstrap auswirken.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Aktiviere das Senden von analytischen Daten</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Es ist anonym und nichts Böses, versprochen. Für mehr Klarheit über welche Daten wir sammeln und warum, schaue dir unsere [Datenschutzrichtlinien]({0}) an.</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analytische Daten</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Alles auf Standardwerte zurücksetzen</value>
   </data>
@@ -1090,9 +1050,6 @@ Bitte lösche Prismstrap.exe manuell aus dem Installationsverzeichnis oder versu
 Bei aktiviertem Testmodus werden die Einstellungen für dich nach dem Schließen von Roblox automatisch geöffnet. Ebenfalls führt das schließen der Einstellungen zum Starten von Roblox. Dieser Zyklus hält an, bis du den Testmodus deaktivierst.
 
 Möchtest du den Testmodus aktivieren?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Alle Übersetzungen von Prismstrap wurden über [Crowdin]({0}) erstellt. Alle hier aufgeführten Personen haben ihre Freizeit und Mühe dazu genutzt, um bei der Lokalisierung von Prismstrap mitzuwirken. Ein riesiges Dankeschön an alle hier!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Installieren</value>
@@ -1361,9 +1318,6 @@ Es wurde automatisch {1} ausgewählt.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>{product} wird beendet</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox Community</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Wegen des [Fast Flag allowlist update]({0}) von Roblox haben die meisten custom Fast Flags keinen Effekt im Roblox client.</value>

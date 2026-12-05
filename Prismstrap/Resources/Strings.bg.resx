@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Изчакване на други инстанции...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Преглед на стила - Натиснете бутона X в горния десен ъгъл, за да затворите</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Преглед на стила - Натиснете Отказ, за да се затвори</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>Персонализиран</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Early 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Late 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Fake Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Класическо)</value>
   </data>
@@ -368,26 +355,8 @@
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
     <value>Версията на Prismstrap, която стартирахте, е различна от версията, която е вече инсталирана. Искате ли да надстроите текущо инсталираната версия?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Сътрудници</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Програмиране</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Това са хората, които са направили забележителен принос за Prismstrap, като са помогнали да стане това, което е.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Идеи за функции</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Специални благодарности</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Алтернативен начален зареждащ модул за Roblox с множество допълнителни функции.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord сървър</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub хранилище</value>
@@ -1062,15 +1031,6 @@ Prismstrap е инсталиран в "{1}".</value>
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Конфигурирайте опции, свързани с поведението на Prismstrap.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Активирайте изпращането на аналитика</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Те са напълно анонимни. За информация върху какво събираме и защо. Вижте нашата [политика за поверителност]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Анализи</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Нулирайте всичко до настройките по подразбиране</value>
   </data>
@@ -1087,9 +1047,6 @@ Prismstrap е инсталиран в "{1}".</value>
 Докато е активиран, Roblox автоматично ще се стартира след затваряне на настройките, които ще се отворят отново след затваряне на Roblox в цикъл, докато не го деактивирате.
 
 Искате ли да активирате тестовия режим?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Всички преводи на Prismstrap са събрани от общността чрез [Crowdin]({0}). Всички, изброени тук, са хора, които щедро са отделили времето и усилията си, за да помогнат за локализирането на Prismstrap. Огромно благодаря на всички тук!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Инсталирай</value>
@@ -1357,9 +1314,6 @@ Prismstrap е инсталиран в "{1}".</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Спиране на {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Roblox Общност</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Поради [актуализацията на списъка с разрешени Fast Flags]({0}), повечето Fast Flags няма да имат ефект върху Roblox.</value>

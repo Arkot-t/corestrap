@@ -79,15 +79,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to All of Prismstrap&apos;s translations are crowdsourced through [Crowdin]({0}). Everyone listed here are people who generously volunteered their time and effort to help localise Prismstrap. A massive thank you to everyone here!.
-        /// </summary>
-        public static string About_Translators_Description {
-            get {
-                return ResourceManager.GetString("About.Translators.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Translators.
         /// </summary>
         public static string About_Translators_Title {
@@ -306,15 +297,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Style preview - Click the X button at the top right to close.
-        /// </summary>
-        public static string Bootstrapper_StylePreview_ImageCancel {
-            get {
-                return ResourceManager.GetString("Bootstrapper.StylePreview.ImageCancel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Style preview - Click Cancel to close.
         /// </summary>
         public static string Bootstrapper_StylePreview_TextCancel {
@@ -365,15 +347,6 @@ namespace Prismstrap.Resources {
         public static string Common_AddSingle {
             get {
                 return ResourceManager.GetString("Common.AddSingle", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Analytics.
-        /// </summary>
-        public static string Common_Analytics {
-            get {
-                return ResourceManager.GetString("Common.Analytics", resourceCulture);
             }
         }
         
@@ -1567,33 +1540,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Early 2015.
-        /// </summary>
-        public static string Enums_BootstrapperIcon_IconEarly2015 {
-            get {
-                return ResourceManager.GetString("Enums.BootstrapperIcon.IconEarly2015", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Late 2015.
-        /// </summary>
-        public static string Enums_BootstrapperIcon_IconLate2015 {
-            get {
-                return ResourceManager.GetString("Enums.BootstrapperIcon.IconLate2015", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fake Byfron (2023).
-        /// </summary>
-        public static string Enums_BootstrapperStyle_ByfronDialog {
-            get {
-                return ResourceManager.GetString("Enums.BootstrapperStyle.ByfronDialog", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Prismstrap (Classic).
         /// </summary>
         public static string Enums_BootstrapperStyle_ClassicFluentDialog {
@@ -2095,15 +2041,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox Community.
-        /// </summary>
-        public static string LaunchMenu_RobloxCommunity {
-            get {
-                return ResourceManager.GetString("LaunchMenu.RobloxCommunity", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to No log file will be written for this launch because Prismstrap is unable to write to the folder at &apos;{0}&apos;.
         /// </summary>
         public static string Logger_NoWriteMode {
@@ -2113,65 +2050,11 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Contributors.
-        /// </summary>
-        public static string Menu_About_Contributors {
-            get {
-                return ResourceManager.GetString("Menu.About.Contributors", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Code.
-        /// </summary>
-        public static string Menu_About_Contributors_Code {
-            get {
-                return ResourceManager.GetString("Menu.About.Contributors.Code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to These are the people who have made notable contributions to Prismstrap, helping make it what it is..
-        /// </summary>
-        public static string Menu_About_Contributors_Description {
-            get {
-                return ResourceManager.GetString("Menu.About.Contributors.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Feature Ideas.
-        /// </summary>
-        public static string Menu_About_Contributors_FeatureIdeas {
-            get {
-                return ResourceManager.GetString("Menu.About.Contributors.FeatureIdeas", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Special Thanks.
-        /// </summary>
-        public static string Menu_About_Contributors_SpecialThanks {
-            get {
-                return ResourceManager.GetString("Menu.About.Contributors.SpecialThanks", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to An alternative bootstrapper for Roblox with a bunch of extra features..
         /// </summary>
         public static string Menu_About_Description {
             get {
                 return ResourceManager.GetString("Menu.About.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Discord server.
-        /// </summary>
-        public static string Menu_About_DiscordServer {
-            get {
-                return ResourceManager.GetString("Menu.About.DiscordServer", resourceCulture);
             }
         }
         
@@ -2559,24 +2442,6 @@ namespace Prismstrap.Resources {
         public static string Menu_Behaviour_Title {
             get {
                 return ResourceManager.GetString("Menu.Behaviour.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to It&apos;s anonymous and nothing evil, promise. For insight on what we collect and why, see our [privacy policy]({0})..
-        /// </summary>
-        public static string Menu_Prismstrap_Analytics_Description {
-            get {
-                return ResourceManager.GetString("Menu.Prismstrap.Analytics.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enable sending of analytics.
-        /// </summary>
-        public static string Menu_Prismstrap_Analytics_Title {
-            get {
-                return ResourceManager.GetString("Menu.Prismstrap.Analytics.Title", resourceCulture);
             }
         }
         
@@ -3589,6 +3454,33 @@ namespace Prismstrap.Resources {
         public static string Uninstaller_Uninstall {
             get {
                 return ResourceManager.GetString("Uninstaller.Uninstall", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Credits.
+        /// </summary>
+        public static string Menu_About_Credits_Title {
+            get {
+                return ResourceManager.GetString("Menu.About.Credits.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap is an independent community project. It is a fork of an open-source Roblox launcher by [pizzaboxer and its contributors]({0}), used under the MIT license, and it relies on the libraries listed under Licenses. Prismstrap is not affiliated with, endorsed by, or sponsored by Roblox Corporation..
+        /// </summary>
+        public static string Menu_About_Credits_Description {
+            get {
+                return ResourceManager.GetString("Menu.About.Credits.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Most of Prismstrap's translations were written by community volunteers for the open-source project it was forked from. Everyone listed here generously gave their time and effort to localise it, and we are grateful. To fix or improve a translation, open an issue or pull request in the [repository]({0})..
+        /// </summary>
+        public static string About_Translators_Description {
+            get {
+                return ResourceManager.GetString("About.Translators.Description", resourceCulture);
             }
         }
     }

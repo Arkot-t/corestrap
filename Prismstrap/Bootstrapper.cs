@@ -371,9 +371,6 @@ namespace Prismstrap
                 App.Logger.WriteLine(LOG_IDENT, $"Got channel as {channel}");
 
                 Deployment.Channel = channel;
-
-                if (!Deployment.IsDefaultChannel)
-                    App.SendStat("robloxChannel", channel);
             }
             else
             {
@@ -604,7 +601,7 @@ namespace Prismstrap
                 logCreatedEvent.Set();
             };
 
-            // v2.2.0 - byfron will trip if we keep a process handle open for over a minute, so we're doing this now
+            // only the PID is needed, so no handle to the Roblox process is kept open (see POLICY.md, section 5)
             try
             {
                 using var process = Process.Start(startInfo)!;
@@ -1561,8 +1558,6 @@ namespace Prismstrap
 
                     if (ex.GetType() == typeof(ChecksumFailedException))
                     {
-                        App.SendStat("packageDownloadState", "httpFail");
-
                         Frontend.ShowConnectivityDialog(
                             Strings.Dialog_Connectivity_UnableToDownload,
                             String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, "[https://arkot-t.github.io/prismstrap/wiki/#cannot-download-roblox](https://arkot-t.github.io/prismstrap/wiki/#cannot-download-roblox)"),

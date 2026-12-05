@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Laukiama kitų serverių...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Stiliaus peržiūra. Spustelėkite mygtuką X viršuje dešinėje, kad užvertumėte</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Stiliaus peržiūra. Spustelėkite Atšaukti, kad užvertumėte</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Jei ne, praneškite apie šią išimtį per [„GitHub“ problemą]({1}) kartu 
   <data name="Common.Custom" xml:space="preserve">
     <value>Pasirinktinis</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>2015 m. pradžia</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>2015 m. pabaiga</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Netikras „Byfron“ (2023 m.)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>„Prismstrap“ (klasikinis)</value>
   </data>
@@ -369,26 +356,8 @@ Jei ne, praneškite apie šią išimtį per [„GitHub“ problemą]({1}) kartu 
     <value>Paleista „Prismstrap“ versija skiriasi nuo šiuo metu įdiegtos versijos.
 Ar norėtumėte atnaujinti šiuo metu įdiegtą versiją?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Bendradarbiai</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Programuotojai</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Tai – žmonės, kurie labai prisidėjo indėlį į „Prismstrap“ ir padėjo jai tapti tuo, kuo ji yra.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Funkcijų idėjos</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Ypatingai dėkojame</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Alternatyvus „Roblox“ pakopinė paleidyklę su daugybe papildomų funkcijų.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>„Discord“ serveris</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>„GitHub“ saugykla</value>
@@ -1065,15 +1034,6 @@ Rankiniu būdu ištrinkite Prismstrap.exe iš diegimo vietos arba bandykite iš 
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfigūruokite parinktis, susijusias su pačios „Prismstrap“ elgsena.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Įjungti analitikos siuntimą</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Tai – anonimiška ir nieko blogo, pažadame. Apie tai, ką ir kodėl renkame, žiūrėkite mūsų [privatumo politiką]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitika</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Iš naujo nustatyti viską į numatytąsias</value>
   </data>
@@ -1090,9 +1050,6 @@ Rankiniu būdu ištrinkite Prismstrap.exe iš diegimo vietos arba bandykite iš 
 Kai režimas įjungtas, jis automatiškai paleis „Roblox“ užvėrus nustatymus ir vėl atvers nustatymus užvėrus „Roblox“ cikle, tol, kol jį išjungsite.
 
 Ar norėtumėte įjungti bandymo režimą?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Visi „Prismstrap“ vertimai sutelktinti per [„Crowdin“]({0}). Visi čia išvardyti žmonės dosniai savanoriškai skyrė savo laiką ir pastangas, kad padėtų lokalizuoti „Prismstrap“. Didelis dėkui visiems esantiems čia!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Diegti</value>
@@ -1361,9 +1318,6 @@ Nustatomas numatytasis į „{1}“.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Išjungiama „{product}“</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>„Roblox“ bendruomenė</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Dėl [„Fast Flag“ leidžiamojo sąrašo naujinimo]({0}) dauguma pasirinktinių „Fast Flag“ gairelių neturės jokio poveikio „Roblox“ žaidimo leistuvei.</value>

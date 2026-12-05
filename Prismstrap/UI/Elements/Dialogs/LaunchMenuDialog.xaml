@@ -45,7 +45,7 @@
                                 <ColumnDefinition Width="*" />
                                 <ColumnDefinition Width="Auto" />
                             </Grid.ColumnDefinitions>
-                            <Image Grid.Column="0" Source="pack://application:,,,/Resources/RobloxPlayer.png" Width="36" RenderOptions.BitmapScalingMode="HighQuality" />
+                            <ui:SymbolIcon Grid.Column="0" Symbol="Games24" FontSize="32" VerticalAlignment="Center" />
                             <TextBlock Grid.Column="1" Margin="12 0 0 0" FontSize="17" VerticalAlignment="Center" Text="{x:Static resources:Strings.Common_RobloxPlayer}" />
                             <ui:Button Grid.Column="2" Icon="Play28" IconFilled="True" Appearance="Primary" Command="{Binding LaunchRobloxCommand, Mode=OneTime}">Launch</ui:Button>
                         </Grid>
@@ -58,7 +58,7 @@
                                 <ColumnDefinition Width="*" />
                                 <ColumnDefinition Width="Auto" />
                             </Grid.ColumnDefinitions>
-                            <Image Grid.Column="0" Source="pack://application:,,,/Resources/RobloxStudio.png" Width="36" RenderOptions.BitmapScalingMode="HighQuality" />
+                            <ui:SymbolIcon Grid.Column="0" Symbol="WrenchScrewdriver24" FontSize="32" VerticalAlignment="Center" />
                             <TextBlock Grid.Column="1" Margin="12 0 0 0" FontSize="17" VerticalAlignment="Center" Text="{x:Static resources:Strings.Common_RobloxStudio}" />
                             <ui:Button Grid.Column="2" Icon="Play28" IconFilled="True" Appearance="Primary" Command="{Binding LaunchRobloxStudioCommand, Mode=OneTime}">Launch</ui:Button>
                         </Grid>
@@ -83,10 +83,6 @@
                     </StackPanel>
                     <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
                         <TextBlock VerticalAlignment="Center" HorizontalAlignment="Right" FontSize="12">
-                            <Hyperlink Command="{Binding LaunchGroupCommand, Mode=OneTime}">
-                                <TextBlock Text="{x:Static resources:Strings.LaunchMenu_RobloxCommunity}" />
-                            </Hyperlink>
-                            <Span xml:space="preserve">   </Span>
                             <Hyperlink Command="{Binding LaunchHelpCommand, Mode=OneTime}">
                                 <TextBlock Text="{x:Static resources:Strings.Common_Help}" />
                             </Hyperlink>

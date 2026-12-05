@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>他のインスタンスを待機中...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>プレビュー中 - 右上の✕ボタンで閉じます</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>プレビュー中 - キャンセルで閉じます</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>カスタム</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>2015初期</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>2015後期</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>ﾆｾByfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (クラシック)</value>
   </data>
@@ -369,26 +356,8 @@
     <value>起動したPrismstrapのバージョンは、現在インストールされているバージョンと異なります。
 現在インストールされているバージョンを更新しますか？</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>貢献者</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>コード</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Prismstrapの開発に貢献し、今の姿を作り上げた人々です。</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>機能アイデア</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>スペシャルサンクス</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>便利機能の詰まったRoblox用カスタムランチャー</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discordサーバー</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHubリポジトリ</value>
@@ -1072,15 +1041,6 @@ Prismstrapが原因である可能性があります。詳細は[ヘルプ]({0})
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Prismstrapの動作に関する設定を変更できます。</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>使用状況と診断情報を送信</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>匿名かつ悪意のない用途で使用されます。収集する内容とその理由は、[プライバシーポリシー]({0})を確認してください。</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>使用状況と診断情報</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>すべてをデフォルトにリセットする</value>
   </data>
@@ -1097,9 +1057,6 @@ Prismstrapが原因である可能性があります。詳細は[ヘルプ]({0})
 オンの場合、Prismstrapの設定画面を閉じると自動的にRobloxが起動し、Robloxを終了すると再度設定画面が表示されます。オフにするまで繰り返されます。
 
 テストモードをオンにしますか？</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Prismstrapにおけるすべての翻訳は[Crowdin]({0})を通じたクラウドソーシングによって行われています。ここに掲載されている皆様は、Prismstrapをローカライズするために多大なる時間と努力を費やした人々です。翻訳者の皆様、本当にありがとうございます！</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>インストール</value>
@@ -1369,9 +1326,6 @@ Robloxのアプリファイルを使用している可能性のあるアプリ�
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>{product}を終了中</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Robloxコミュニティ</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>FastFlagが[ホワイトリスト制に変更]({0})されたため、Roblox PlayerではほとんどのFastFlagが動作しません。</value>

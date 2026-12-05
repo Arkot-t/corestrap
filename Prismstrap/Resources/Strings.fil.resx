@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Naghihintay ng ibang instances...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Style preview - Pindutin ang X button na nasa kanang itaas para masarado</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Style preview - Pindutin ang Kanselahin para masarado</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Kapag hindi, paki-report itong exception sa pamamagitan ng [GitHub issue]({1}) k
   <data name="Common.Custom" xml:space="preserve">
     <value>Custom</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Early 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Late 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Fake Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Classic)</value>
   </data>
@@ -368,26 +355,8 @@ Kapag hindi, paki-report itong exception sa pamamagitan ng [GitHub issue]({1}) k
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
     <value>Ang bersyon ng Prismstrap na iyong sinimulan ay magkaiba sa bersyon na iyong ininstall. Gusto mo ba i-upgrade ang kasalukuyang naka-install na bersyon?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Mga Kontribyutor</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Code</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ito ang mga tao na nagbigay ng mahalagang kontribusyon sa Prismstrap, na tumulong upang maging ganito ang Prismstrap.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Mga tampok na ideya</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Namumukod-tanging pasasalamat</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Isang alternatibong bootstrapper para sa Roblox na may maraming karagdagang feature.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>Github repository</value>
@@ -1062,15 +1031,6 @@ Pakialisin mismo ang Prismstrap.exe sa install location o subukan mong i-restart
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>I-configure ang mga option na nanuugnay sa pag-uugali ng Prismstrap mismo.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>I-enable ang pag-send ng analitiko</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Ito ay anonima lang at walang masama, promise. Para sa insight na anong kinokolekta namin at bakit, tignan mo ang aming [privacy policy]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitika</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>I-balik lahat sa default</value>
   </data>
@@ -1087,9 +1047,6 @@ Pakialisin mismo ang Prismstrap.exe sa install location o subukan mong i-restart
 Habang naka-enable, kusang bubukas ang Roblox pagkatapos isara ang mga settings, at bubuksan ulit ang mga settings pagkatapos isara ang Roblox, sa isang cycle hanggang sa i-disable mo ito.
 
 Gusto mo bang i-enable ang "Test Mode"?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Lahat ng translations para sa Prismstrap ay crowdsourced galing sa [Crowdin]({0}). Lahat nakalista dito ang mga tao na nakapagboluntaryo para sa oras at pagsisikap para tulungan i-localize at Prismstrap. Malaking pasasalamat sa iyong lahat!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>I-install</value>
@@ -1357,9 +1314,6 @@ Isarado muna ang kahit anong application na maaaring gamitin ang mga file ng Rob
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Shutting down {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Kommunidad ng Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Dahil sa [Fast Flag allowlist update]({0}), halos lahat ng mga custom Fast Flags ay walang epekto sa Roblox player.</value>

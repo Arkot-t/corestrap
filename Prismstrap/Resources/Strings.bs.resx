@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Čekanje za druge slučajeve...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Pregled stila - Pritisnite X dugme u gornjem desnom uglu da zatvorite</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Pregled stila - Pritisnite Otkaži da zatvorite</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -290,15 +286,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>Prilagođeno</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Rana 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Kasna 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Lažni Byfron (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Klasično)</value>
   </data>
@@ -360,26 +347,8 @@
     <value>Verzija Prismstrap-a koju ste pokrenuli razlikuje se od verzije koju trenutno imate instaliranu. 
 Želite li nadograditi svoju trenutnu instaliranu verziju?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Kontributori</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Kod</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ovo su ljudi koji su dali značajan doprinos Prismstrapu, pomažući da postane ono što jest.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Ideje za funkcionalnosti</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Posebne Pohvale</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Alternativni bootstrapper za Roblox sa mnoštvo dodatnih mogućnosti.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Discord server</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>GitHub repozitorij</value>
@@ -1033,15 +1002,6 @@ Molimo ručno izbrišite Prismstrap.exe sa lokacije za instalaciju ili pokušajt
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Konfiguiraj opcije povezane sa samim ponašanjem Prismstrapa.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Omogućite slanje analitike</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Anonimno je i ništa loše, obećavam. Za uvid u to šta prikupljamo i zašto, pogledajte našu [politiku privatnosti]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analitika</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Vrati sve na zadane postavke</value>
   </data>
@@ -1055,9 +1015,6 @@ Molimo ručno izbrišite Prismstrap.exe sa lokacije za instalaciju ili pokušajt
 Dok je omogućen, automatski će pokrenuti Roblox nakon zatvaranja postavki i ponovo otvoriti postavke nakon zatvaranja Robloxa, u ciklusu dok ga ne onemogućite.
 
 Želite li omogućiti testni način rada?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Svi Prismstrapovi prijevodi su nabavljeni preko [Crowdin]({0}). Svi koji su ovdje navedeni su ljudi koji su velikodušno uložili svoje vrijeme i trud kako bi pomogli lokalizaciju Prismstrapa. Veliko hvala svima ovdje!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instaliraj</value>

@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>جار انتظار الحالات الأخرى...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>معاينة الشكل - اضغط زر "X" في الأعلى يميناً للإغلاق</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>معاينة الشكل - اضغط زر "إلغاء" للإغلاق</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@
   <data name="Common.Custom" xml:space="preserve">
     <value>مخصص</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>أوائل عام 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>أواخر 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron مزيفة (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (كلاسيكية)</value>
   </data>
@@ -369,26 +356,8 @@
     <value>يختلف إصدار Prismstrap الذي قمت بتشغيله عن الإصدار الذي قمت بتثبيته حاليًا.
 هل ترغب في تحديث الإصدار المثبت حاليًا؟</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>المساهمين</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>الكود</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>هؤلاء هم الأشخاص الذين قدموا مساهمات ملحوظة في Prismstrap، مما ساعد في جعلها على ما هي عليه الآن.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>أفكار مستقبلية</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>شكر خاص</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>أداة تمهيد بديلة لـ Roblox مع مجموعة من الميزات الإضافية.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>سيرفر Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>مستودع GitHub</value>
@@ -1063,15 +1032,6 @@
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>تكوين الخيارات المتعلقة بسلوك Prismstrap.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>تمكين إرسال التحليلات</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>إنه مجهول وما فيه شر، أوعدكم! للحصول على نظرة ثاقبة حول ما نجمعه و لماذا, راجع [الPrivacy Policy]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>تحليلات</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>إعادة تعيين كل شيء إلى الإعدادات الأصلية</value>
   </data>
@@ -1088,9 +1048,6 @@
 خلال تمكينه، سيتم تشغيل Roblox تلقائيًا بعد إغلاق الإعدادات، وإعادة فتح الإعدادات بعد إغلاق Roblox، في دورة حتى تعطيله.
 
 هل ترغب في تمكين وضع الاختبار؟</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>جميع ترجمات Prismstrap مزدحمة من خلال [Crowdin]({0}). كل الأشخاص المذكورين هنا هم المتطوعين الذين تطوعوا بذلوا جهدهم ووقتهم للمساعدة في توطين Prismstrap. شكراً جزيلاً للجميع هنا!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>تثبيت</value>
@@ -1358,9 +1315,6 @@
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>إيقاف تشغيل {product}</value>
-  </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>مجتمع Roblox</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>بسبب [تحديث قائمة العلم السريع المسموح به]({0})، معظم الأعلام السريعة المخصصة لن يكون لها أي تأثير على Roblox.</value>

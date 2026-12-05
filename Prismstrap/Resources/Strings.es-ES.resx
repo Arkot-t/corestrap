@@ -163,10 +163,6 @@
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
     <value>Esperando a otras instancias...</value>
   </data>
-  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Vista previa de estilo - Presiona el botón X en la esquina superior derecha para cerrar</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
-  </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
     <value>Vista previa del estilo - Haz clic en Cancelar para cerrar</value>
     <comment>Text for style previews that use text button that says "Cancel"</comment>
@@ -299,15 +295,6 @@ Si no lo está, por favor reporte esta excepción mediante un [issue en GitHub](
   <data name="Common.Custom" xml:space="preserve">
     <value>Personalizado</value>
   </data>
-  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Inicio de 2015</value>
-  </data>
-  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
-    <value>Finales de 2015</value>
-  </data>
-  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Byfron Falso (2023)</value>
-  </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Prismstrap (Clásico)</value>
   </data>
@@ -369,26 +356,8 @@ Si no lo está, por favor reporte esta excepción mediante un [issue en GitHub](
     <value>La versión de Prismstrap que has iniciado es diferente a la versión que tienes instalada.
 ¿Quieres actualizar tu versión instalada?</value>
   </data>
-  <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Contribuidores</value>
-  </data>
-  <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Código</value>
-  </data>
-  <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Estas son las personas que han hecho notables contribuciones a Prismstrap, ayudando a convertirlo en lo que es.</value>
-  </data>
-  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Ideas de Características</value>
-  </data>
-  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Agradecimientos Especiales</value>
-  </data>
   <data name="Menu.About.Description" xml:space="preserve">
     <value>Un iniciador alternativo de Roblox con un montón de características adicionales.</value>
-  </data>
-  <data name="Menu.About.DiscordServer" xml:space="preserve">
-    <value>Servidor de Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
     <value>Repositorio de Github</value>
@@ -1065,15 +1034,6 @@ Elimine manualmente Prismstrap.exe de la ubicación de instalación o reinicie e
   <data name="Menu.Prismstrap.Description" xml:space="preserve">
     <value>Configurar opciones relacionadas con el propio comportamiento de Prismstrap.</value>
   </data>
-  <data name="Menu.Prismstrap.Analytics.Title" xml:space="preserve">
-    <value>Habilitar el envío de analíticas</value>
-  </data>
-  <data name="Menu.Prismstrap.Analytics.Description" xml:space="preserve">
-    <value>Son anónimas y nada malas, promesa. Para saber qué recopilamos y por qué, consulta nuestra [política de privacidad]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Analíticas</value>
-  </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Restablecer todo a los valores por defecto</value>
   </data>
@@ -1090,9 +1050,6 @@ Elimine manualmente Prismstrap.exe de la ubicación de instalación o reinicie e
 Mientras esté activado, se iniciará automáticamente Roblox después de cerrar la Configuración, y volverá a abrir la Configuración después de cerrar Roblox, en un ciclo hasta que lo desactives.
 
 ¿Quieres activar el modo de prueba?</value>
-  </data>
-  <data name="About.Translators.Description" xml:space="preserve">
-    <value>Todas las traducciones de Prismstrap se realizan mediante colaboración abierta a través de [Crowdin]({0}). Todos los que aparecen aquí son personas que generosamente ofrecieron su tiempo y esfuerzo para ayudar a localizar Prismstrap. ¡Un enorme agradecimiento a todos aquí!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instalar</value>
@@ -1362,9 +1319,6 @@ Revirtiendo al tema {1}.</value>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Apagando {product}</value>
   </data>
-  <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
-    <value>Comunidad de Roblox</value>
-  </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
     <value>Debido a la [actualización de la lista de Fast Flags permitidos]({0}), la mayoría de las Fast Flags personalizadas no tendrán efecto en el cliente de Roblox.</value>
   </data>
@@ -1394,5 +1348,14 @@ Revirtiendo al tema {1}.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (Versión 4 + Nueva interfaz de usuario)</value>
+  </data>
+  <data name="Menu.About.Credits.Title" xml:space="preserve">
+    <value>Créditos</value>
+  </data>
+  <data name="Menu.About.Credits.Description" xml:space="preserve">
+    <value>Prismstrap es un proyecto comunitario independiente. Es un fork de un lanzador de Roblox de código abierto creado por [pizzaboxer y sus colaboradores]({0}), usado bajo la licencia MIT, y depende de las bibliotecas indicadas en Licencias. Prismstrap no está afiliado, respaldado ni patrocinado por Roblox Corporation.</value>
+  </data>
+  <data name="About.Translators.Description" xml:space="preserve">
+    <value>La mayoría de las traducciones de Prismstrap fueron escritas por voluntarios de la comunidad para el proyecto de código abierto del que es un fork. Todas las personas listadas aquí dedicaron generosamente su tiempo y esfuerzo a localizarlo, y se lo agradecemos. Para corregir o mejorar una traducción, abre un issue o un pull request en el [repositorio]({0}).</value>
   </data>
 </root>
