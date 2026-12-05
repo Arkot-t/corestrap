@@ -44,6 +44,7 @@
   <li><a href="#roblox-crashes">Roblox crashes or does not start</a></li>
   <li><a href="#modding">Modding</a></li>
   <li><a href="#engine-settings">Engine settings (FastFlags)</a></li>
+  <li><a href="#maintenance">Updates, cleaning and importing</a></li>
   <li><a href="#activity-tracking">Activity tracking</a></li>
   <li><a href="#server-location-hints">Server location</a></li>
   <li><a href="#discord-rich-presence">Discord Rich Presence</a></li>
@@ -95,10 +96,17 @@
 </table>
 </div>
 <p>Everything else is ignored and written to the log: programs, libraries, scripts, meshes, place files and any other file type. A file must also really be what its extension says; a program renamed to <code>.png</code> is refused. The skybox location and formats follow Roblox's default sky; if Roblox does not read the format you used, the file has no effect.</p>
-<p>The emoji font presets download from this project's upstream font collection and are only used if the file matches its known checksum.</p>
+<p>Prismstrap ships no cursors, sounds or fonts of its own and downloads none: put your own files in the folders above (Settings → Mods → Open mods folder).</p>
 
 <h2 id="engine-settings">Engine settings (FastFlags)</h2>
-<p>FastFlags are settings Roblox's client reads from <code>ClientSettings\ClientAppSettings.json</code>. Since September 2025 Roblox ignores any flag that is not on its allowlist, with no further action. The list can change at any time, so a flag that works today may stop working tomorrow. Prismstrap does not try to work around the allowlist, and the editor's presets will be limited to allowlisted flags.</p>
+<p>FastFlags are settings Roblox's client reads from <code>ClientSettings\ClientAppSettings.json</code>. Since September 2025 Roblox ignores any flag that is not on its allowlist, with no further action. The list can change at any time, so a flag that works today may stop working tomorrow. Prismstrap does not try to work around the allowlist: it only writes flags that are on it (a snapshot of the list taken on 29 September 2025), the editor refuses any other name, and flags of that kind found in an older or imported file are removed, with a copy of the original kept next to it as <code>ClientAppSettings.removed-flags.json</code>. If Roblox changes its list, a new version of Prismstrap follows it.</p>
+<p>Presets: MSAA quality, texture quality, display scaling fix, and preferred graphics API (Direct3D 11, Vulkan or OpenGL). Leave the graphics API on Automatic unless you are fixing a problem: a choice your computer does not support can stop Roblox from starting.</p>
+
+<h2 id="maintenance">Updates, cleaning and importing</h2>
+<p><strong>Check for updates</strong> (Settings → Prismstrap) looks at this project's GitHub releases. While the version starts with 0, pre-releases are offered too. A download is only installed when its SHA-256 matches the checksum published with the release; otherwise nothing is changed and you are offered the download page.</p>
+<p><strong>Clean cache and logs</strong> removes only what Prismstrap created: its download cache, its older logs and its temporary files. It shows how much will go and asks first. Roblox itself, your settings, your mods and the installed versions are never touched.</p>
+<p><strong>Import settings</strong> reads, without changing anything there, the configuration of Bloxstrap, Corestrap or Fishstrap if one is installed, and brings over a closed list: update and confirmation options, Discord and activity options, theme, loading screen style, language, and allowlisted FastFlags. It never brings custom integrations (they start programs), cookie access, or anything Prismstrap does not have. Your current files are copied to <code>.before-import</code> first.</p>
+<p><strong>Loading screen theme</strong> (Settings → Appearance) lets the window shown while Roblox starts be light or dark independently of the menu.</p>
 
 <h2 id="activity-tracking">Activity tracking</h2>
 <p>When enabled, Prismstrap reads Roblox's own log files (read-only) to learn when you join or leave a game. Nothing is sent anywhere by this alone. Rich Presence, server location and the game history use it. It never reads Roblox's memory.</p>
