@@ -642,9 +642,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>ส่วนเสริม</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>จัดการและปรับใช้ไฟล์ม็อดกับตัวเกม Roblox</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>ดูข้อมูลเกี่ยวกับการจัดการและการสร้างม็อด</value>
     <comment>Title is Common.Help</comment>
@@ -678,12 +675,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>เคอเซอร์เมาส์</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>เอาพื้นหลังเก่าของห้องเเต่งตัวที่ใช้ในเเอป Roblox ก่อนปี 2020กลับมา</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>นำพื้นหลังห้องแต่งตัวเก่ากลับมา</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>ลองพยายามนำเสียงของตัวละครที่ถูกใช้ในปี 2014 กลับมา</value>

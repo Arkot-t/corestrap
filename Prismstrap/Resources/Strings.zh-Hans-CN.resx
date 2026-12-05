@@ -668,9 +668,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>附属功能</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>您可以在此处管理其模组的文件并将其应用到 Roblox 游戏客户端。</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>查阅关于如何管理和创建模组的指南。</value>
     <comment>Title is Common.Help</comment>
@@ -704,12 +701,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>鼠标指针</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>启用此选项将会恢复 2020 年之前 Roblox 应用程序中使用的旧版 虚拟形象 (Avatar) 编辑器背景。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>使用旧的 虚拟形象 (Avatar) 编辑器背景</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>启用此选项后；Prismstrap 将会试图大致还原 2014 年之前使用的 Roblox 人物音效。</value>

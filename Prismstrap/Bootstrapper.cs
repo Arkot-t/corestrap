@@ -61,6 +61,7 @@ namespace Prismstrap
         private double _taskbarProgressMaximum;
         private long _totalDownloadedBytes = 0;
         private bool _packageExtractionSuccess = true;
+        private int _modFilesIgnored = 0;
 
         private bool _mustUpgrade => App.LaunchSettings.ForceFlag.Active || App.State.Prop.ForceReinstall || String.IsNullOrEmpty(AppData.DistributionState.VersionGuid) || !File.Exists(AppData.ExecutablePath);
         private bool _noConnection = false;
@@ -302,6 +303,8 @@ namespace Prismstrap
                         Frontend.ShowBalloonTip(Strings.Bootstrapper_ExtractionFailed_Title, Strings.Bootstrapper_ExtractionFailed_Message, ToolTipIcon.Warning);
                     else if (!allModificationsApplied)
                         Frontend.ShowBalloonTip(Strings.Bootstrapper_ModificationsFailed_Title, Strings.Bootstrapper_ModificationsFailed_Message, ToolTipIcon.Warning);
+                    else if (_modFilesIgnored > 0)
+                        Frontend.ShowBalloonTip(Strings.Bootstrapper_ModificationsIgnored_Title, String.Format(Strings.Bootstrapper_ModificationsIgnored_Message, _modFilesIgnored), ToolTipIcon.Info);
                 }
 
                 StartRoblox();
@@ -1329,6 +1332,8 @@ namespace Prismstrap
                 Directory.Delete(modFontFamiliesFolder, true);
             }
 
+            int ignoredFiles = 0;
+
             foreach (string file in Directory.GetFiles(Paths.Modifications, "*.*", SearchOption.AllDirectories))
             {
                 if (_cancelTokenSource.IsCancellationRequested)
@@ -1337,21 +1342,19 @@ namespace Prismstrap
                 // get relative directory path
                 string relativeFile = file.Substring(Paths.Modifications.Length + 1);
 
-                // v1.7.0 - README has been moved to the preferences menu now
-                if (relativeFile == "README.txt")
-                {
-                    File.Delete(file);
-                    continue;
-                }
-
                 if (!App.Settings.Prop.UseFastFlagManager && String.Equals(relativeFile, "ClientSettings\\ClientAppSettings.json", StringComparison.OrdinalIgnoreCase))
                     continue;
 
-                if (relativeFile.EndsWith(".lock", StringComparison.OrdinalIgnoreCase))
-                    continue;
+                // closed whitelist (POLICY.md, section 4): anything that is not a cursor, sound, font, skybox or
+                // FastFlag file is never copied into the Roblox installation, and is not tracked as a mod
+                var verdict = ModAllowlist.Check(Paths.Modifications, relativeFile);
 
-                if (_launchMode == LaunchMode.Player && relativeFile.EndsWith(".mesh", StringComparison.OrdinalIgnoreCase))
+                if (!verdict.Allowed)
+                {
+                    ignoredFiles++;
+                    App.Logger.WriteLine(LOG_IDENT, $"Ignoring '{relativeFile}': {verdict.Reason}");
                     continue;
+                }
 
                 modFolderFiles.Add(relativeFile);
 
@@ -1379,6 +1382,12 @@ namespace Prismstrap
                     App.Logger.WriteException(LOG_IDENT, ex);
                     success = false;
                 }
+            }
+
+            if (ignoredFiles > 0)
+            {
+                App.Logger.WriteLine(LOG_IDENT, $"{ignoredFiles} file(s) in the modifications folder were ignored because they are not on the list of allowed mod files");
+                _modFilesIgnored = ignoredFiles;
             }
 
             // the manifest is primarily here to keep track of what files have been

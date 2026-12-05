@@ -643,9 +643,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>연동 기능</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Roblox 게임 클라이언트에 적용할 모드를 관리하세요.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>모드 관리 및 제작에 관한 정보를 확인하세요.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>마우스 커서</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>2020년 이전 Roblox 앱에서 사용된 아바타 에디터 배경을 되돌립니다.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>예전 아바타 에디터 배경 사용하기</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>2014년 이전에 사용되던 캐릭터 효과음을 되돌립니다.</value>

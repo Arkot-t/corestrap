@@ -643,9 +643,6 @@ Selectarea „Nu” va ignora acest avertisment și va continua instalarea.</val
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrații</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Gestionați și aplicați modificări la clientul jocului Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Vezi informații despre utilizarea și crearea de mod-uri.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Selectarea „Nu” va ignora acest avertisment și va continua instalarea.</val
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Cursorul mouse-ului</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Aduceți înapoi vechiul editorului de avatare folosit în aplicația Roblox înainte de 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Folosește vechiul editor de avatare</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>O încercare de adus înapoi aproximative sunetele caracterelor folosite înainte de 2014.</value>

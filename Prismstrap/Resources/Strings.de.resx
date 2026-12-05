@@ -643,9 +643,6 @@ Wenn du 'Nein' wählst, wird diese Warnung ignoriert und die Installation fortge
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrationen</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Verwalten und Anwenden von Datei-Mods für den Roblox-Spielclient.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Informiere dich über das Verwalten und Erstellen von Mods.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Wenn du 'Nein' wählst, wird diese Warnung ignoriert und die Installation fortge
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Mauszeiger</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Bringe den alten Avatar-Editor-Hintergrund zurück, der vor 2020 in der Roblox-App verwendet wurde.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Alten Avatar-Editor-Hintergrund verwenden</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Ein Versuch, die Charakter-Sounds von vor 2014 wiederherzustellen.</value>

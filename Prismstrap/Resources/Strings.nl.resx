@@ -643,9 +643,6 @@ Als je 'Nee' selecteert, wordt deze waarschuwing genegeerd en wordt de installat
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integraties</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Beheer en pas bestandsmods toe op de Roblox-spelclient.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Zie info over het beheren en maken van mods.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Als je 'Nee' selecteert, wordt deze waarschuwing genegeerd en wordt de installat
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Muisaanwijzer</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Breng de oude avatar-editorachtergrond terug die voor 2020 in de Roblox-app werd gebruikt.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Gebruik oude avatar-editor achtergrond</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Een poging om de karaktergeluiden van voor 2014 ongeveer terug te brengen.</value>

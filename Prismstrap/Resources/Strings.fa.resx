@@ -642,9 +642,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>ادغام‌ها</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>مدریریت و اعمال کردن فایل های مود به کلاینت بازی روبلاکس.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>اطلاعات درمورد ساخت و مدیریت کردن مودها ببینید.</value>
     <comment>Title is Common.Help</comment>
@@ -678,12 +675,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>نشانگر موس</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>برگرداندن پس زمینه ویرایشگر آواتار روبلاکس برای قبل از 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>استفاده از پس زمینه قدیمی ویرایشگر آواتار</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>تلاشی برای بازگرداندن تقریباً همه صداهای کارکتر که قبل از سال 2014 استفاده می‌شدند.</value>

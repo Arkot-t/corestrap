@@ -632,9 +632,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Інтеграції</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Керування та застосування файлових модів до клієнта Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Дивіться інформацію про керування та створення модифікацій.</value>
     <comment>Title is Common.Help</comment>
@@ -668,12 +665,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Курсор миші</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Повернути стару версію зміна аватару, який використовувався в Roblox до 2020 року.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Використовувати старий фон зміни аватару</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Це спроба того, щоб приблизно повернути звуки персонажів, які використовувалися до 2014 року.</value>

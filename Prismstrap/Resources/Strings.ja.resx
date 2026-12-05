@@ -645,9 +645,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>連携</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>RobloxクライアントのModを管理･適用することができます。</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Modの管理と作成の詳細情報を確認できます。</value>
     <comment>Title is Common.Help</comment>
@@ -681,12 +678,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>マウスカーソル</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>アバター編集画面の背景を2020年以前に使用されていたものに変更します。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>アバター編集画面の旧背景の使用</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>2014年以前に使用されていたキャラクター効果音を再現します。</value>

@@ -643,9 +643,6 @@ Wybranie opcji „Nie” spowoduje zignorowanie tego ostrzeżenia i kontynuowani
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Wtyczki</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Zarządzaj i stosuj modyfikacje plików w kliencie Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Zobacz informacje o zarządzaniu i tworzeniu modów.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Wybranie opcji „Nie” spowoduje zignorowanie tego ostrzeżenia i kontynuowani
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Kursor myszki</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Przywróć stare tło edytora awatarów, które było używane w aplikacji Roblox przed 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Użyj starego tła edytora awatarów</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Przywróć z powrotem klasyczne dźwięki postaci, które były używane przed rokiem 2014.</value>

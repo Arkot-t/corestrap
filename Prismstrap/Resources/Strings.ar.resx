@@ -641,9 +641,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>التكاملات</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>إدارة وتطبيق تعديلات الملفات على عميل لعبة Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>اطلع على معلومات حول إدارة وإنشاء التعديلات (المودات).</value>
     <comment>Title is Common.Help</comment>
@@ -677,12 +674,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>مؤشر الفأرة</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>أعد خلفية محرر الشخصية القديمة المستخدمة في تطبيق Roblox قبل عام 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>استخدم خلفية محرر الشخصية القديمة</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>إعادة أصوات الشخصيات المستخدمة قبل عام 2014 تقريبًا.</value>

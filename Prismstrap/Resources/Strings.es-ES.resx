@@ -643,9 +643,6 @@ Seleccionar "No" va a ignorar esta advertencia y continuara con la instalación.
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integraciones</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Gestiona y aplica modificadores de archivos al cliente del juego de Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Ver información acerca de manejar y crear modificaciones (mods).</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Seleccionar "No" va a ignorar esta advertencia y continuara con la instalación.
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Cursor de ratón</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Traer de vuelta el fondo del editor de avatar antiguo utilizado en la aplicación de Roblox antes de 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Usar fondo del editor de avatar antiguo</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Un intento de traer bruscamente los sonidos de personaje utilizados antes del 2014.</value>
@@ -1347,5 +1338,14 @@ Revirtiendo al tema {1}.</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
     <value>La mayoría de las traducciones de Prismstrap fueron escritas por voluntarios de la comunidad para el proyecto de código abierto del que es un fork. Todas las personas listadas aquí dedicaron generosamente su tiempo y esfuerzo a localizarlo, y se lo agradecemos. Para corregir o mejorar una traducción, abre un issue o un pull request en el [repositorio]({0}).</value>
+  </data>
+  <data name="Bootstrapper.ModificationsIgnored.Title" xml:space="preserve">
+    <value>Se ignoraron algunos archivos de mods</value>
+  </data>
+  <data name="Bootstrapper.ModificationsIgnored.Message" xml:space="preserve">
+    <value>No se aplicaron {0} archivo(s) de la carpeta Modifications. Solo se pueden modificar cursores, sonidos, fuentes, skyboxes y FastFlags. Consulta el registro para más detalles.</value>
+  </data>
+  <data name="Menu.Mods.Description" xml:space="preserve">
+    <value>Gestiona y aplica mods de archivos al cliente de Roblox. Solo se aplican cursores, sonidos, fuentes, skyboxes y FastFlags; cualquier otro archivo de la carpeta Modifications se ignora.</value>
   </data>
 </root>

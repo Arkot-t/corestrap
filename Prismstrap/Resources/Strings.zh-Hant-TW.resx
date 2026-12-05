@@ -661,9 +661,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>整合功能</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>管理並啟用 Roblox 用戶端模組。</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>查看關於如何管理和創造模組的資訊。</value>
     <comment>Title is Common.Help</comment>
@@ -697,12 +694,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>滑鼠游標</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>恢復2020年之前在 Roblox 應用程式中使用的舊版角色編輯器背景。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>使用舊的角色編輯器的背景</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>大致還原在2014年之前使用的角色音效。</value>

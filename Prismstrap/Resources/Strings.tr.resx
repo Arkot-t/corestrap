@@ -642,9 +642,6 @@ Aşağıdaki konuma değiştirilmesi önerilir:
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Entegrasyonlar</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Roblox oyun istemcisine dosya modlarını yönetin ve uygulayın.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Modları yönetme ve oluşturma hakkındaki bilgilere bakın.</value>
     <comment>Title is Common.Help</comment>
@@ -678,12 +675,6 @@ Aşağıdaki konuma değiştirilmesi önerilir:
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Fare imleci</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>2020'den önce Roblox uygulamasında kullanılan eski avatar düzenleyici arka planını geri getirin.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Eski avatar düzenleyici arka planını kullan</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>2014'ten önce kullanılan karakter seslerini kabaca geri getirme girişimi.</value>

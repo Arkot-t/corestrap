@@ -67,8 +67,6 @@ namespace Prismstrap.UI.ViewModels.Settings
 
         public ICommand OpenCompatSettingsCommand => new RelayCommand(OpenCompatSettings);
 
-        public ModPresetTask OldAvatarBackgroundTask { get; } = new("OldAvatarBackground", @"ExtraContent\places\Mobile.rbxl", "OldAvatarBackground.rbxl");
-
         public ModPresetTask OldCharacterSoundsTask { get; } = new("OldCharacterSounds", new()
         {
             { @"content\sounds\action_footsteps_plastic.mp3", "Sounds.OldWalk.mp3"  },

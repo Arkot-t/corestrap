@@ -643,9 +643,6 @@ Při výběru 'Ne' bude toto varování ignorováno a bude pokračovat v instala
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrace</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Spravujte a aplikujte souborové mody do klienta Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Podívejte se na informace o správě a vytváření modů.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Při výběru 'Ne' bude toto varování ignorováno a bude pokračovat v instala
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Kurzor myši</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Vrací staré pozadí avatar editoru používané v Roblox aplikaci před rokem 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Použít staré avatar editor pozadí</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Pokus o přibližné navrácení zvuků postav používaných před rokem 2014.</value>

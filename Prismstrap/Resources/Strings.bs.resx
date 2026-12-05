@@ -634,9 +634,6 @@ Odabirom 'Ne' će ignorisati ovo upozorenje i nastaviti instalaciju.</value>
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integracije</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Upravljajte i primijenite modifikacije fajlova na Roblox klijentu.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Pogledajte informacije o upravljanju i pravljenju modova.</value>
     <comment>Title is Common.Help</comment>
@@ -670,12 +667,6 @@ Odabirom 'Ne' će ignorisati ovo upozorenje i nastaviti instalaciju.</value>
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Kursor miša</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Vrati stari avatar uređivač korišten u Roblox aplikaciji prije 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Koristi pozadinu starog avatar urednika</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Pokušaj da se grubo vrate zvukovi karaktera koji su korišteni prije 2014.</value>

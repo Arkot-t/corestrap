@@ -643,9 +643,6 @@ Selecting 'No' will ignore this warning and continue installation.</value>
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrations</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Manage and apply file mods to the Roblox game client.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>See info about managing and creating mods.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Selecting 'No' will ignore this warning and continue installation.</value>
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Mouse cursor</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Bring back the old avatar editor background used in the Roblox app prior to 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Use old avatar editor background</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>An attempt to roughly bring back the character sounds used prior to 2014.</value>
@@ -1331,5 +1322,14 @@ Defaulting to {1}.</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
     <value>Most of Prismstrap's translations were written by community volunteers for the open-source project it was forked from. Everyone listed here generously gave their time and effort to localise it, and we are grateful. To fix or improve a translation, open an issue or pull request in the [repository]({0}).</value>
+  </data>
+  <data name="Bootstrapper.ModificationsIgnored.Title" xml:space="preserve">
+    <value>Some mod files were ignored</value>
+  </data>
+  <data name="Bootstrapper.ModificationsIgnored.Message" xml:space="preserve">
+    <value>{0} file(s) in the Modifications folder were not applied. Only cursors, sounds, fonts, skyboxes and FastFlags can be modded. See the log for details.</value>
+  </data>
+  <data name="Menu.Mods.Description" xml:space="preserve">
+    <value>Manage and apply file mods to the Roblox game client. Only cursors, sounds, fonts, skyboxes and FastFlags are applied; any other file in the Modifications folder is ignored.</value>
   </data>
 </root>

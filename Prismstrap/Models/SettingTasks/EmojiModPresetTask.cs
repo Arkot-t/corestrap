@@ -41,10 +41,15 @@ namespace Prismstrap.Models.SettingTasks
 
                     response.EnsureSuccessStatusCode();
 
+                    byte[] data = await response.Content.ReadAsByteArrayAsync();
+
+                    // only a file that matches the known checksum is ever written
+                    if (!MD5Hash.Stringify(App.MD5Provider.ComputeHash(data)).Equals(NewState.GetHash(), StringComparison.OrdinalIgnoreCase))
+                        throw new InvalidDataException("The downloaded emoji font does not match its expected checksum");
+
                     Directory.CreateDirectory(Path.GetDirectoryName(_filePath)!);
 
-                    await using var fileStream = new FileStream(_filePath, FileMode.Create);
-                    await response.Content.CopyToAsync(fileStream);
+                    await File.WriteAllBytesAsync(_filePath, data);
 
                     OriginalState = NewState;
                 }

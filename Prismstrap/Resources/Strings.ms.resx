@@ -632,9 +632,6 @@ Memilih 'Tidak' akan mengabaikan amaran ini dan pemasangan akan diteruskan.</val
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrasi</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Mengurus dan menerapkan fail mod dalam klien permainan Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Lihat info tentang menguruskan dan mencipta mod.</value>
     <comment>Title is Common.Help</comment>
@@ -668,12 +665,6 @@ Memilih 'Tidak' akan mengabaikan amaran ini dan pemasangan akan diteruskan.</val
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Kursor Tetikus</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Mengembalikan editor lama yang diguna pakai di Roblox pada era sebelum 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Gunakan latar belakang editor lama</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Salah satu cara untuk membawa balik bunyi karakter yang digunakan sebelum 2014.</value>

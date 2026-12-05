@@ -643,9 +643,6 @@ Kya aap sujhae gae sthaan mein parivartan karana chaahenge?
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrations</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Roblox game client par file mods prabandhit karen aur laagoo karen.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Mods ko prabandhit karane aur banaane ke baare mein jaanakaaree dekhen.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Kya aap sujhae gae sthaan mein parivartan karana chaahenge?
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Mouse cursor</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Purana Roblox app avatar editor background 2022 ke pahela vaapas laiye.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Purana avatar editor background istamal karo.</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>2014 se pehle istemal kee gayi character ke avaaze vapaas layia.</value>

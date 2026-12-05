@@ -635,9 +635,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrációk</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Kezelje és alkalmazza a Roblox játékkliens fájlmodokat.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Lásd a modok kezelésével és létrehozásával kapcsolatos információkat.</value>
     <comment>Title is Common.Help</comment>
@@ -671,12 +668,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Egér kurzor</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>A régi avatár szerkesztő háttér visszahozása, amelyet a Roblox alkalmazásban használtak 2020 előtt.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Régi avatár szerkesztő háttér használata</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Egy kísérlet arra, hogy nagyjából visszahozzuk a 2014 előtt használt karakterhangokat.</value>

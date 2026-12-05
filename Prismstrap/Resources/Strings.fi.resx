@@ -643,9 +643,6 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integraatiot</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Muuta ja asenna tiedostomodeja Roblox-peliklienttiin.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Katso tietoa modien hallitsemisesta ja tekemisestä.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Hiiren kursori</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Tuo takaisin vanha avatar-editorin tausta, joka oli Roblox-sovelluksessa ennen 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Käytä vanhaa avatar-editorin taustaa</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Yritys palauttaa vanhat hahmojen äänet, joita käytettiin ennen 2014.</value>

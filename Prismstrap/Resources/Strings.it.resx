@@ -643,9 +643,6 @@ Selezionando 'No' si ignorerà questo avvertimento procedendo con l'installazion
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrazioni</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Cambia e applica i file di mod al client di Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Vedi info sul maneggiamento e creazione di mod.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Selezionando 'No' si ignorerà questo avvertimento procedendo con l'installazion
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Cursore del mouse</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Riporta indietro il vecchio sfondo dell'editor di avatar usato su Roblox prima del 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Usa il vecchio sfondo dell'editore di avatar</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Un tentativo di riportare i vecchi suoni dei personaggi usati prima del 2014.</value>

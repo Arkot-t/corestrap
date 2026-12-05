@@ -3081,15 +3081,6 @@ namespace Prismstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Manage and apply file mods to the Roblox game client..
-        /// </summary>
-        public static string Menu_Mods_Description {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to See info about managing and creating mods..
         /// </summary>
         public static string Menu_Mods_Help_Description {
@@ -3212,24 +3203,6 @@ namespace Prismstrap.Resources {
         public static string Menu_Mods_Presets_MouseCursor_Title {
             get {
                 return ResourceManager.GetString("Menu.Mods.Presets.MouseCursor.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Bring back the old avatar editor background used in the Roblox app prior to 2020..
-        /// </summary>
-        public static string Menu_Mods_Presets_OldAvatarEditor_Description {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.OldAvatarEditor.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use old avatar editor background.
-        /// </summary>
-        public static string Menu_Mods_Presets_OldAvatarEditor_Title {
-            get {
-                return ResourceManager.GetString("Menu.Mods.Presets.OldAvatarEditor.Title", resourceCulture);
             }
         }
         
@@ -3454,6 +3427,33 @@ namespace Prismstrap.Resources {
         public static string About_Translators_Description {
             get {
                 return ResourceManager.GetString("About.Translators.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Some mod files were ignored.
+        /// </summary>
+        public static string Bootstrapper_ModificationsIgnored_Title {
+            get {
+                return ResourceManager.GetString("Bootstrapper.ModificationsIgnored.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} file(s) in the Modifications folder were not applied. Only cursors, sounds, fonts, skyboxes and FastFlags can be modded. See the log for details..
+        /// </summary>
+        public static string Bootstrapper_ModificationsIgnored_Message {
+            get {
+                return ResourceManager.GetString("Bootstrapper.ModificationsIgnored.Message", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Manage and apply file mods to the Roblox game client. Only cursors, sounds, fonts, skyboxes and FastFlags are applied; any other file in the Modifications folder is ignored..
+        /// </summary>
+        public static string Menu_Mods_Description {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Description", resourceCulture);
             }
         }
     }

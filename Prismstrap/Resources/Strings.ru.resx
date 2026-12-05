@@ -643,9 +643,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Интеграции</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Управляйте и применяйте файловые модификации для клиента Roblox.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>См. информацию об управлении и создании модов.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Курсор мыши</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Возвращает старый фон редактора аватаров, который использовался в приложении Roblox до 2020 года.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Использовать старый фон редактора аватара</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Попытка приблизительного вернуть звуки персонажей, использовавшихся до 2014 года.</value>

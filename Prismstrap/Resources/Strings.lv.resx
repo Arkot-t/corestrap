@@ -644,9 +644,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrācijas</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Pārvaldīt un pielietot failu modifikācijas Roblox spēles klientam.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Redzēt info par modifikāciju pārvaldīšanu un veidošanu.</value>
     <comment>Title is Common.Help</comment>
@@ -680,12 +677,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Peles kursors</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Ieviest veco avatāra redaktora fonu, kas tika izmantots Roblox aplikācijā pirms 2020.gada. </value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Izmantot vecā avatāra redaktora fonu</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Mēģinājums ieviest tēlu skaņas, kas tika izmantotas pirms 2014.gada.</value>

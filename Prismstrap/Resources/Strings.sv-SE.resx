@@ -643,9 +643,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrationer</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Hantera och tillämpa filmodifieringar på Roblox-spelklienten.</value>
-  </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
     <value>Visa information om att hantera och skapa moddar.</value>
     <comment>Title is Common.Help</comment>
@@ -679,12 +676,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Muspekare</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Få tillbaka den gamla avatarredigeringsbakgrunden som användes i Roblox-appen före 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Använd den gamla bakgrunden för avatarredigeraren</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
     <value>Ett försök att i stort sett återskapa de karaktärsljud som användes före 2014.</value>
