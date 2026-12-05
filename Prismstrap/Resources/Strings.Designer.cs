@@ -3618,5 +3618,32 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Prismstrap.Import.Failed", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Loading screen theme.
+        /// </summary>
+        public static string Menu_Appearance_LoadingTheme_Title {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.LoadingTheme.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light or dark look of the window shown while Roblox starts. By default it matches the menu..
+        /// </summary>
+        public static string Menu_Appearance_LoadingTheme_Description {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.LoadingTheme.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Same as the menu.
+        /// </summary>
+        public static string Menu_Appearance_LoadingTheme_SameAsMenu {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.LoadingTheme.SameAsMenu", resourceCulture);
+            }
+        }
     }
 }

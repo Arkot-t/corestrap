@@ -10,6 +10,7 @@ namespace Prismstrap.Models.Persistable
         public string BootstrapperTitle { get; set; } = App.ProjectName;
         public string BootstrapperIconCustomLocation { get; set; } = "";
         public Theme Theme { get; set; } = Theme.Default;
+        public LoadingTheme LoadingTheme { get; set; } = LoadingTheme.SameAsMenu; // the window shown while Roblox starts, apart from the menu's theme
         [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
         public bool DeveloperMode { get; set; } = false;
         public bool CheckForUpdates { get; set; } = true;

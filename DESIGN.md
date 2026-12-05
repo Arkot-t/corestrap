@@ -85,4 +85,7 @@ Under reduced motion the group is one 200 ms fade: no movement, no delays.
   fade on the launch menu) still run when it is off. Fixing it needs a runtime switch for storyboards that has to be
   tried on Windows first.
 - Progress percentages in the loading dialogs do not use tabular figures yet.
+- The loading screen's theme is applied to the whole application, as the menu theme always was, so while the loading
+  screen preview is open (it is modal) the Settings window behind it takes the same colours until it closes. Giving
+  each window its own theme dictionary would fix it and needs trying on Windows.
 - None of the WPF changes have been run on Windows; they compile, nothing more has been verified.

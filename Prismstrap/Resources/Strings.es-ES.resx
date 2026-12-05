@@ -1445,4 +1445,13 @@ Se dejan fuera ({0}) porque Prismstrap no los tiene, nunca los importa, o Roblox
 
 Tus archivos anteriores se conservaron junto a los originales con la terminación .before-import.</value>
   </data>
+  <data name="Menu.Appearance.LoadingTheme.Title" xml:space="preserve">
+    <value>Tema de la pantalla de carga</value>
+  </data>
+  <data name="Menu.Appearance.LoadingTheme.Description" xml:space="preserve">
+    <value>Aspecto claro u oscuro de la ventana que se muestra mientras Roblox arranca. Por defecto coincide con el menú.</value>
+  </data>
+  <data name="Menu.Appearance.LoadingTheme.SameAsMenu" xml:space="preserve">
+    <value>Igual que el menú</value>
+  </data>
 </root>

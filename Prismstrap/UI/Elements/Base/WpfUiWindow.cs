@@ -17,15 +17,22 @@ namespace Prismstrap.UI.Elements.Base
             ApplyTheme();
         }
 
+        // the loading dialogs themselves, and windows opened while a launch is running (a question or an error over the loading screen)
+        private bool IsLoadingFlow => this is IBootstrapperDialog || App.Bootstrapper is not null;
+
         public void ApplyTheme()
         {
             const int customThemeIndex = 2; // index for CustomTheme merged dictionary
 
-            _themeService.SetTheme(App.Settings.Prop.Theme.GetFinal() == Enums.Theme.Dark ? ThemeType.Dark : ThemeType.Light);
+            // the loading screen has its own theme setting, and so does anything shown on top of it while Roblox starts;
+            // every other window (menu, settings, installer) follows the menu theme
+            Enums.Theme theme = IsLoadingFlow ? App.Settings.Prop.LoadingTheme.GetFinal() : App.Settings.Prop.Theme.GetFinal();
+
+            _themeService.SetTheme(theme == Enums.Theme.Dark ? ThemeType.Dark : ThemeType.Light);
             _themeService.SetSystemAccent();
 
             // there doesn't seem to be a way to query the name for merged dictionaries
-            var dict = new ResourceDictionary { Source = new Uri($"pack://application:,,,/UI/Style/{Enum.GetName(App.Settings.Prop.Theme.GetFinal())}.xaml") };
+            var dict = new ResourceDictionary { Source = new Uri($"pack://application:,,,/UI/Style/{Enum.GetName(theme)}.xaml") };
             Application.Current.Resources.MergedDictionaries[customThemeIndex] = dict;
 
 #if QA_BUILD

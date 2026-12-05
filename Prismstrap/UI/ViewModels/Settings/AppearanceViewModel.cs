@@ -34,7 +34,11 @@ namespace Prismstrap.UI.ViewModels.Settings
             dialog.Message = Strings.Bootstrapper_StylePreview_TextCancel;
 
             dialog.CancelEnabled = true;
-            dialog.ShowBootstrapper();
+            dialog.ShowBootstrapper(); // modal
+
+            // the preview put the loading screen's theme on the whole application; give the menu its own back
+            if (Window.GetWindow(_page) is MainWindow window)
+                window.ApplyTheme();
         }
 
         private void BrowseCustomIconLocation()
@@ -71,6 +75,14 @@ namespace Prismstrap.UI.ViewModels.Settings
                 App.Settings.Prop.Theme = value;
                 ((MainWindow)Window.GetWindow(_page)!).ApplyTheme();
             }
+        }
+
+        public IEnumerable<LoadingTheme> LoadingThemes { get; } = Enum.GetValues(typeof(LoadingTheme)).Cast<LoadingTheme>();
+
+        public LoadingTheme LoadingTheme
+        {
+            get => App.Settings.Prop.LoadingTheme;
+            set => App.Settings.Prop.LoadingTheme = value; // takes effect the next time the loading screen opens
         }
 
         public static List<string> Languages => Locale.GetLanguages();
