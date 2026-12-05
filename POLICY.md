@@ -32,6 +32,10 @@ These are Roblox's statements, not ours. Read the originals; we do not speak for
 - **FastFlag allowlist** ([DevForum, 29 Sep 2025](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569)).
   Only flags on Roblox's allowlist are recognised by the client when set locally; any other flag is ignored, with no
   further action taken for trying. The list can change at any time. Roblox Studio is not restricted.
+  Prismstrap keeps a snapshot of that list in `Prismstrap/Models/FastFlagAllowlist.cs` (taken 2025-09-29, 18 flags). The
+  settings code refuses to write any other flag, removes them from an imported or older configuration (keeping a copy of
+  the original file), and the policy guard fails the build if the code names a flag that is not in the snapshot. When
+  Roblox publishes a change, update the snapshot and its date in the same pull request.
 
 ## 3. Zones
 

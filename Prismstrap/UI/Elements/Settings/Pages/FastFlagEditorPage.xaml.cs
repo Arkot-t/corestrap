@@ -221,6 +221,27 @@ namespace Prismstrap.UI.Elements.Settings.Pages
                     return;
             }
 
+            // one summary instead of one message box per flag
+            var (allowedList, notAllowed) = FastFlagAllowlist.Filter(list);
+
+            if (notAllowed.Count > 0)
+            {
+                string shown = String.Join("\n", notAllowed.Take(15));
+
+                if (notAllowed.Count > 15)
+                    shown += "\n...";
+
+                Frontend.ShowMessageBox(
+                    String.Format(Strings.Menu_FastFlagEditor_ImportSkipped, notAllowed.Count, shown),
+                    MessageBoxImage.Information
+                );
+
+                list = allowedList;
+            }
+
+            if (list.Count == 0)
+                return;
+
             var conflictingFlags = App.FastFlags.Prop.Where(x => list.ContainsKey(x.Key)).Select(x => x.Key);
             bool overwriteConflicting = false;
 
@@ -269,7 +290,10 @@ namespace Prismstrap.UI.Elements.Settings.Pages
             string lowerValue = value.ToLowerInvariant();
             string errorMessage = "";
 
-            if (!_validPrefixes.Any(name.StartsWith))
+            // closed list: only what Roblox's allowlist accepts can be added
+            if (!FastFlagAllowlist.IsAllowed(name))
+                errorMessage = Strings.Menu_FastFlagEditor_NotAllowlisted;
+            else if (!_validPrefixes.Any(name.StartsWith))
                 errorMessage = Strings.Menu_FastFlagEditor_InvalidPrefix;
             else if (!name.All(x => char.IsLetterOrDigit(x) || x == '_'))
                 errorMessage = Strings.Menu_FastFlagEditor_InvalidCharacter;

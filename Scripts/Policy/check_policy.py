@@ -225,10 +225,33 @@ def check_branding(root):
     return problems
 
 
+FLAG_NAME = re.compile(r'"((?:FFlag|DFFlag|SFFlag|FInt|DFInt|FString|DFString|FLog|DFLog)[A-Za-z0-9_]+)"')
+
+
+def check_fast_flags(root):
+    """Every FastFlag the code writes by name must be on Roblox's allowlist (Prismstrap/Models/FastFlagAllowlist.cs)."""
+    problems = []
+    allowlist_path = os.path.join(root, "Prismstrap", "Models", "FastFlagAllowlist.cs")
+    if not os.path.isfile(allowlist_path):
+        return problems
+    allowed = set(FLAG_NAME.findall(read_text(allowlist_path)))
+    for path in iter_files(root, ".cs"):
+        path_rel = rel(path)
+        if path_rel.endswith("Models/FastFlagAllowlist.cs") or "/Prismstrap.Tests/" in "/" + path_rel:
+            continue
+        for number, line in enumerate(strip_comments(read_text(path)).splitlines(), 1):
+            for name in FLAG_NAME.findall(line):
+                if name not in allowed:
+                    problems.append(f"{path_rel}:{number}: FastFlag '{name}' is not on Roblox's allowlist "
+                                    "(Prismstrap/Models/FastFlagAllowlist.cs) - the client would ignore it")
+    return problems
+
+
 def run(root, allowed):
     problems, found_native = check_native_methods(root, allowed)
     problems += check_sources(root)
     problems += check_branding(root)
+    problems += check_fast_flags(root)
     return problems, found_native
 
 

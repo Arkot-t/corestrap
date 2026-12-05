@@ -41,6 +41,20 @@ namespace Prismstrap.UI.ViewModels.Settings
             set => App.FastFlags.SetPreset("Rendering.DisableScaling", value ? "True" : null);
         }
 
+        public IReadOnlyDictionary<GraphicsApi, string> GraphicsApis => FastFlagManager.GraphicsApis;
+
+        public GraphicsApi SelectedGraphicsApi
+        {
+            get => App.FastFlags.GetPresetEnum(GraphicsApis, "Rendering.GraphicsApi", "True");
+            set
+            {
+                if (value == GraphicsApi.Default)
+                    App.FastFlags.SetPreset("Rendering.GraphicsApi", null);
+                else
+                    App.FastFlags.SetPresetEnum("Rendering.GraphicsApi", GraphicsApis[value], "True");
+            }
+        }
+
         public IReadOnlyDictionary<TextureQuality, string?> TextureQualities => FastFlagManager.TextureQualityLevels;
 
         public TextureQuality SelectedTextureQuality

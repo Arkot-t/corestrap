@@ -24,7 +24,25 @@ namespace Prismstrap
 
             { "Rendering.TextureQuality.OverrideEnabled", "DFFlagTextureQualityOverrideEnabled" },
             { "Rendering.TextureQuality.Level", "DFIntTextureQualityOverride" },
+
+            { "Rendering.GraphicsApi.Direct3D11", "FFlagDebugGraphicsPreferD3D11" },
+            { "Rendering.GraphicsApi.Vulkan", "FFlagDebugGraphicsPreferVulkan" },
+            { "Rendering.GraphicsApi.OpenGL", "FFlagDebugGraphicsPreferOpenGL" },
         };
+
+        // the value each graphics API preset names; Default sets none of them
+        public static IReadOnlyDictionary<GraphicsApi, string> GraphicsApis => new Dictionary<GraphicsApi, string>
+        {
+            { GraphicsApi.Default, "None" },
+            { GraphicsApi.Direct3D11, "Direct3D11" },
+            { GraphicsApi.Vulkan, "Vulkan" },
+            { GraphicsApi.OpenGL, "OpenGL" },
+        };
+
+        /// <summary>
+        /// Names that were found in the saved file but are not on Roblox's allowlist, and were therefore removed when it was loaded.
+        /// </summary>
+        public IReadOnlyList<string> RemovedFlags { get; private set; } = Array.Empty<string>();
 
         public static IReadOnlyDictionary<MSAAMode, string?> MSAAModes => new Dictionary<MSAAMode, string?>
         {
@@ -49,6 +67,14 @@ namespace Prismstrap
         {
             const string LOG_IDENT = "FastFlagManager::SetValue";
 
+            // closed list (POLICY.md, section 3): a flag Roblox does not allow would be ignored by the client,
+            // so it is never written at all. Removing a flag is always fine.
+            if (value is not null && !FastFlagAllowlist.IsAllowed(key))
+            {
+                App.Logger.WriteLine(LOG_IDENT, $"Refused '{key}': it is not on Roblox's FastFlag allowlist");
+                return;
+            }
+
             if (value is null)
             {
                 if (Prop.ContainsKey(key))
@@ -60,7 +86,7 @@ namespace Prismstrap
             {
                 if (Prop.ContainsKey(key))
                 {
-                    if (key == Prop[key].ToString())
+                    if (value.ToString() == Prop[key].ToString())
                         return;
 
                     App.Logger.WriteLine(LOG_IDENT, $"Changing of '{key}' from '{Prop[key]}' to '{value}' is pending");
@@ -144,6 +170,8 @@ namespace Prismstrap
         {
             bool result = base.Load(alertFailure);
 
+            RemoveDisallowedFlags();
+
             // clone the dictionary
             OriginalProp = new(Prop);
 
@@ -151,6 +179,36 @@ namespace Prismstrap
                 SetPreset("Rendering.ManualFullscreen", "False");
 
             return result;
+        }
+
+        // A configuration written by another bootstrapper, or by an older version, can contain flags that Roblox ignores.
+        // They are taken out of the working copy and the file, and the original is kept next to it, so nothing is lost.
+        private void RemoveDisallowedFlags()
+        {
+            const string LOG_IDENT = "FastFlagManager::RemoveDisallowedFlags";
+
+            var (allowed, rejected) = FastFlagAllowlist.Filter(Prop);
+
+            if (rejected.Count == 0)
+                return;
+
+            App.Logger.WriteLine(LOG_IDENT, $"Removing {rejected.Count} flag(s) that are not on Roblox's allowlist");
+
+            try
+            {
+                if (File.Exists(FileLocation))
+                    File.Copy(FileLocation, Path.ChangeExtension(FileLocation, ".removed-flags.json"), true);
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteException(LOG_IDENT, ex);
+            }
+
+            Prop = allowed;
+            RemovedFlags = rejected;
+
+            if (File.Exists(FileLocation))
+                Save();
         }
     }
 }

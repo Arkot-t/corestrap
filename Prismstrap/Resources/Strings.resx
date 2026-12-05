@@ -1246,7 +1246,7 @@ Defaulting to {1}.</value>
     <value>Shutting down {product}</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>Due to the [Fast Flag allowlist update]({0}), most custom Fast Flags will have no effect on the Roblox player.</value>
+    <value>Prismstrap only accepts the Fast Flags on Roblox's [official allowlist]({0}). Any other flag is ignored by the Roblox client, so it is not added.</value>
   </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Launch Roblox</value>
@@ -1289,5 +1289,24 @@ Defaulting to {1}.</value>
   </data>
   <data name="Menu.Mods.Description" xml:space="preserve">
     <value>Manage and apply file mods to the Roblox game client. Only cursors, sounds, fonts, skyboxes and FastFlags are applied; any other file in the Modifications folder is ignored.</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.GraphicsApi.Title" xml:space="preserve">
+    <value>Graphics API</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.GraphicsApi.Description" xml:space="preserve">
+    <value>Which graphics API Roblox should prefer. Leave it on Automatic unless you are fixing a problem: a choice your computer does not support can stop the game from starting.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.NotAllowlisted" xml:space="preserve">
+    <value>'{0}' is not on Roblox's list of allowed Fast Flags. The client would ignore it, so Prismstrap does not add it.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ImportSkipped" xml:space="preserve">
+    <value>{0} flag(s) were left out because they are not on Roblox's allowlist:
+
+{1}</value>
+  </data>
+  <data name="Menu.FastFlags.RemovedNotice" xml:space="preserve">
+    <value>{0} flag(s) in your configuration are not on Roblox's allowlist, so the client ignored them and Prismstrap removed them.
+
+A copy of the original file was kept as ClientAppSettings.removed-flags.json in the ClientSettings folder of your Modifications folder.</value>
   </data>
 </root>

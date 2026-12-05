@@ -17,6 +17,7 @@
   <ItemGroup>
     <!-- the code under test has no dependency on the WPF application, so it is compiled in directly -->
     <Compile Include="..\Prismstrap\Models\ModAllowlist.cs" Link="ModAllowlist.cs" />
+    <Compile Include="..\Prismstrap\Models\FastFlagAllowlist.cs" Link="FastFlagAllowlist.cs" />
   </ItemGroup>
 
   <ItemGroup>

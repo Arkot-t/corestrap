@@ -3330,5 +3330,50 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Mods.Description", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Graphics API.
+        /// </summary>
+        public static string Menu_FastFlags_Presets_GraphicsApi_Title {
+            get {
+                return ResourceManager.GetString("Menu.FastFlags.Presets.GraphicsApi.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Which graphics API Roblox should prefer. Leave it on Automatic unless you are fixing a problem: a choice your computer does not support can stop the game from starting..
+        /// </summary>
+        public static string Menu_FastFlags_Presets_GraphicsApi_Description {
+            get {
+                return ResourceManager.GetString("Menu.FastFlags.Presets.GraphicsApi.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' is not on Roblox's list of allowed Fast Flags. The client would ignore it, so Prismstrap does not add it..
+        /// </summary>
+        public static string Menu_FastFlagEditor_NotAllowlisted {
+            get {
+                return ResourceManager.GetString("Menu.FastFlagEditor.NotAllowlisted", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} flag(s) were left out because they are not on Roblox's allowlist:  {1}.
+        /// </summary>
+        public static string Menu_FastFlagEditor_ImportSkipped {
+            get {
+                return ResourceManager.GetString("Menu.FastFlagEditor.ImportSkipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} flag(s) in your configuration are not on Roblox's allowlist, so the client ignored them and Prismstrap removed them.  A copy of the original file was kept as ClientAppSettings.removed-flags.json in the ClientSettings folder of your Modifications folder..
+        /// </summary>
+        public static string Menu_FastFlags_RemovedNotice {
+            get {
+                return ResourceManager.GetString("Menu.FastFlags.RemovedNotice", resourceCulture);
+            }
+        }
     }
 }

@@ -1259,7 +1259,7 @@ Revirtiendo al tema {1}.</value>
     <value>Apagando {product}</value>
   </data>
   <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>Debido a la [actualización de la lista de Fast Flags permitidos]({0}), la mayoría de las Fast Flags personalizadas no tendrán efecto en el cliente de Roblox.</value>
+    <value>Prismstrap solo acepta las Fast Flags de la [lista oficial permitida]({0}) de Roblox. El cliente de Roblox ignora cualquier otra, así que no se añade.</value>
   </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Iniciar Roblox</value>
@@ -1323,5 +1323,24 @@ Revirtiendo al tema {1}.</value>
   </data>
   <data name="Menu.Prismstrap.Newsfeed.Title" xml:space="preserve">
     <value>Mostrar noticias</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.GraphicsApi.Title" xml:space="preserve">
+    <value>API gráfica</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.GraphicsApi.Description" xml:space="preserve">
+    <value>Qué API gráfica debe preferir Roblox. Déjala en Automático salvo que estés resolviendo un problema: una opción que tu equipo no admita puede impedir que el juego arranque.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.NotAllowlisted" xml:space="preserve">
+    <value>'{0}' no está en la lista de Fast Flags permitidas por Roblox. El cliente la ignoraría, así que Prismstrap no la añade.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ImportSkipped" xml:space="preserve">
+    <value>Se omitieron {0} flag(s) porque no están en la lista permitida de Roblox:
+
+{1}</value>
+  </data>
+  <data name="Menu.FastFlags.RemovedNotice" xml:space="preserve">
+    <value>{0} flag(s) de tu configuración no están en la lista permitida de Roblox, así que el cliente las ignoraba y Prismstrap las quitó.
+
+Se conservó una copia del archivo original como ClientAppSettings.removed-flags.json, dentro de la carpeta ClientSettings de tu carpeta de modificaciones.</value>
   </data>
 </root>
