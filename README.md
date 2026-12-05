@@ -36,12 +36,29 @@ Prismstrap exists to make Roblox more comfortable: appearance, convenience, and 
 The full rules, and how a CI check enforces them, are in [POLICY.md](POLICY.md). Roblox does not officially support
 third-party launchers and can change its position at any time; use Prismstrap at your own risk.
 
+### What is in 0.1.0
+
+- **Spanish by default**, with the other translations inherited from the original project (language can be changed in
+  Settings > Appearance).
+- **Engine settings limited to Roblox's allowlist.** Only the FastFlags on Roblox's
+  [official allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569)
+  can be set; the editor refuses anything else, and flags found in an imported or older file are removed (a copy is
+  kept). Presets: MSAA, texture quality, display scaling and preferred graphics API.
+- **Clean cache and logs**: removes only Prismstrap's own download cache, old logs and temporary files, after showing
+  what will go.
+- **Updates you can check**: "Check for updates" in Settings, and every update is verified against its published
+  SHA-256 before it is installed. While the version is 0.x, pre-releases count as updates.
+- **Import settings** from Bloxstrap, Corestrap or Fishstrap: a closed list of safe options and allowlisted FastFlags.
+  Nothing in their folders is changed.
+- **Separate loading screen theme**, apart from the menu theme.
+
 ### Known gaps in 0.1.0
 
-- The inherited FastFlag editor can still write any flag name. Roblox ignores flags that are not on its
-  [allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569), but Prismstrap
-  does not yet restrict the editor to it. Allowlist-based presets are the next planned change.
-- The updater downloads the release executable from this repository over HTTPS without a separate checksum check yet.
+- Only builds that compile and pass the unit tests are published: the Windows interface has not been tried by hand on a
+  real machine by the maintainer yet, so expect rough edges. Please report them in [Issues](https://github.com/Arkot-t/prismstrap/issues).
+- Releases are not code-signed (see Install).
+- The old-cursor, old-sound and emoji-font presets were removed because they shipped or downloaded other people's
+  files. You can still use your own cursors, sounds and fonts through the Modifications folder.
 
 ## Install
 
