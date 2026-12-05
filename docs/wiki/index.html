@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14131c" media="(prefers-color-scheme: dark)">
 <title>Prismstrap help</title>
 <meta name="description" content="Help pages for Prismstrap, a community launcher for Roblox.">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -10,16 +13,17 @@
 <link rel="alternate" type="application/rss+xml" title="Prismstrap news" href="../newsletter/rss.xml">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <a class="brand" href="../"><picture><source srcset="../assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-light.svg" alt="" width="34" height="34"></picture><span>Prismstrap</span></a>
-  <nav>
-    <a href="../wiki/">Help</a>
+  <nav aria-label="Main">
+    <a href="../wiki/" aria-current="page">Help</a>
     <a href="../newsletter/">News</a>
     <a href="https://github.com/Arkot-t/prismstrap/releases/latest">Download</a>
     <a href="https://github.com/Arkot-t/prismstrap">GitHub</a>
   </nav>
 </header>
-<main>
+<main id="main">
 <h1>Help</h1>
 <p class="lead">Answers for the options and problems you are most likely to meet.</p>
 
@@ -66,6 +70,7 @@
 
 <h2 id="modding">Modding</h2>
 <p>Prismstrap applies mods from a <strong>closed list</strong>. Put files in the <code>Modifications</code> folder using the same layout as the Roblox installation (Settings → Mods → Open Mods Folder):</p>
+<div class="table-wrap" role="region" aria-label="Moddable locations" tabindex="0">
 <table>
   <thead><tr><th>What</th><th>Folder</th><th>File types</th></tr></thead>
   <tbody>
@@ -77,6 +82,7 @@
     <tr><td>FastFlags</td><td><code>ClientSettings\ClientAppSettings.json</code></td><td>this one file</td></tr>
   </tbody>
 </table>
+</div>
 <p>Everything else is ignored and written to the log: programs, libraries, scripts, meshes, place files and any other file type. A file must also really be what its extension says; a program renamed to <code>.png</code> is refused. The skybox location and formats follow Roblox's default sky; if Roblox does not read the format you used, the file has no effect.</p>
 <p>The emoji font presets download from this project's upstream font collection and are only used if the file matches its known checksum.</p>
 
@@ -111,7 +117,7 @@
 </main>
 <footer>
   <p>Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.<br>
-  <em>Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation.</em></p>
+  <em lang="es">Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation.</em></p>
   <p>Roblox and its logos are trademarks of Roblox Corporation. Prismstrap is MIT licensed.
   <a href="https://github.com/Arkot-t/prismstrap">Source code</a> · <a href="https://github.com/Arkot-t/prismstrap/blob/main/POLICY.md">Policy</a></p>
 </footer>

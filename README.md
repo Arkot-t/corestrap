@@ -67,7 +67,7 @@ pins the .NET 6 SDK. Run the policy guard locally with `python3 -I Scripts/Polic
 
 ## Contributing
 
-Open an issue before a large change. Pull requests must pass the **Policy check** workflow; changes to `POLICY.md` and
+Open an issue before a large change. Interface, site and logo changes follow [DESIGN.md](DESIGN.md). Pull requests must pass the **Policy check** workflow; changes to `POLICY.md` and
 `Scripts/Policy/` need code-owner review. To propose a feature that needs an exception, follow section 7 of the policy.
 
 ## Credits
@@ -76,6 +76,9 @@ Prismstrap is a fork of [selvoxel/corestrap](https://github.com/selvoxel/corestr
 Roblox launcher created by **pizzaboxer** and its contributors. Their work is used under the MIT license, and the
 original copyright notice is kept in [LICENSE](LICENSE). Translations in `Prismstrap/Resources` were written by that
 project's community translators, who are credited in the app's *About → Translators* page.
+
+Interface and site conventions in [DESIGN.md](DESIGN.md) draw on the public design guidance in
+[emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT, © 2026 Emil Kowalski).
 
 Libraries: WPF UI, Markdig, AvalonEdit, SharpZipLib, DiscordRPC, ShellLink, XamlAnimatedGif, and others; see the app's
 *About → Licenses* page.
