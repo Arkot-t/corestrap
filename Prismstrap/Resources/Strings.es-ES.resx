@@ -1343,4 +1343,27 @@ Revirtiendo al tema {1}.</value>
 
 Se conservó una copia del archivo original como ClientAppSettings.removed-flags.json, dentro de la carpeta ClientSettings de tu carpeta de modificaciones.</value>
   </data>
+  <data name="Menu.Prismstrap.CleanCache.Title" xml:space="preserve">
+    <value>Limpiar caché y registros</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Description" xml:space="preserve">
+    <value>Elimina la caché de descargas de Prismstrap, los registros antiguos y los archivos temporales. No toca Roblox, tus ajustes, tus mods ni las versiones instaladas.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Button" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Confirm" xml:space="preserve">
+    <value>Se eliminarán {0} archivo(s), {1} en total: la caché de descargas, los registros antiguos y los archivos temporales. Roblox, tus ajustes, tus mods y las versiones instaladas se quedan como están.
+
+¿Continuar?</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Nothing" xml:space="preserve">
+    <value>No hay nada que limpiar.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Done" xml:space="preserve">
+    <value>Listo. Se liberaron {0}.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.DoneWithFailures" xml:space="preserve">
+    <value>Se liberaron {0}. {1} archivo(s) están en uso y se dejaron en su sitio; cierra Roblox e inténtalo de nuevo.</value>
+  </data>
 </root>

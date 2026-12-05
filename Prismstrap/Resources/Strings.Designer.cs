@@ -3375,5 +3375,68 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.FastFlags.RemovedNotice", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Clean cache and logs.
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Title {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Removes Prismstrap's own download cache, old logs and temporary files. Roblox, your settings, your mods and the installed versions are not touched..
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Description {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Clean.
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Button {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This will delete {0} file(s), {1} in total: the download cache, old logs and temporary files. Roblox itself, your settings, your mods and the installed versions stay as they are.  Continue?.
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Confirm {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Confirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There is nothing to clean..
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Nothing {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Nothing", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Done. Freed {0}..
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_Done {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Freed {0}. {1} file(s) are in use and were left in place; close Roblox and try again..
+        /// </summary>
+        public static string Menu_Prismstrap_CleanCache_DoneWithFailures {
+            get {
+                return ResourceManager.GetString("Menu.Prismstrap.CleanCache.DoneWithFailures", resourceCulture);
+            }
+        }
     }
 }

@@ -28,6 +28,12 @@
             <ui:ToggleSwitch IsChecked="{Binding NewsfeedEnabled, Mode=TwoWay}" />
         </controls:OptionControl>
 
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Prismstrap_CleanCache_Title}"
+            Description="{x:Static resources:Strings.Menu_Prismstrap_CleanCache_Description}">
+            <ui:Button MinWidth="100" Icon="Delete16" Content="{x:Static resources:Strings.Menu_Prismstrap_CleanCache_Button}" Command="{Binding CleanCacheCommand}" />
+        </controls:OptionControl>
+
         <ui:CardExpander Margin="0,8,0,0" IsExpanded="True">
             <ui:CardExpander.Header>
                 <Grid>

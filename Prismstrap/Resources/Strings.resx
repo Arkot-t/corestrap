@@ -1309,4 +1309,27 @@ Defaulting to {1}.</value>
 
 A copy of the original file was kept as ClientAppSettings.removed-flags.json in the ClientSettings folder of your Modifications folder.</value>
   </data>
+  <data name="Menu.Prismstrap.CleanCache.Title" xml:space="preserve">
+    <value>Clean cache and logs</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Description" xml:space="preserve">
+    <value>Removes Prismstrap's own download cache, old logs and temporary files. Roblox, your settings, your mods and the installed versions are not touched.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Button" xml:space="preserve">
+    <value>Clean</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Confirm" xml:space="preserve">
+    <value>This will delete {0} file(s), {1} in total: the download cache, old logs and temporary files. Roblox itself, your settings, your mods and the installed versions stay as they are.
+
+Continue?</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Nothing" xml:space="preserve">
+    <value>There is nothing to clean.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.Done" xml:space="preserve">
+    <value>Done. Freed {0}.</value>
+  </data>
+  <data name="Menu.Prismstrap.CleanCache.DoneWithFailures" xml:space="preserve">
+    <value>Freed {0}. {1} file(s) are in use and were left in place; close Roblox and try again.</value>
+  </data>
 </root>

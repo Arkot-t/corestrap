@@ -20,6 +20,62 @@ namespace Prismstrap.UI.ViewModels.Settings
             set => App.Settings.Prop.ShowNewsfeed = value;
         }
 
+        private AsyncRelayCommand? _cleanCacheCommand;
+
+        public ICommand CleanCacheCommand => _cleanCacheCommand ??= new AsyncRelayCommand(CleanCacheAsync);
+
+        // only folders Prismstrap created itself: its download cache, its logs and its temporary files.
+        // Roblox's own folders, the installed versions, settings and mods are never listed here.
+        private static IEnumerable<string> CleanTargets() => new[] { Paths.Downloads, Paths.Logs, Paths.Temp };
+
+        private static CleanReport Sum(Func<string, Func<string, bool>?, CleanReport> action)
+        {
+            // the log being written right now stays
+            bool KeepCurrentLog(string path) => String.Equals(path, App.Logger.FileLocation, StringComparison.OrdinalIgnoreCase);
+
+            var total = default(CleanReport);
+
+            foreach (string directory in CleanTargets())
+                total += action(directory, KeepCurrentLog);
+
+            return total;
+        }
+
+        private async Task CleanCacheAsync()
+        {
+            const string LOG_IDENT = "PrismstrapViewModel::CleanCache";
+
+            var found = await Task.Run(() => Sum(CacheCleaner.Measure));
+
+            if (found.Files == 0)
+            {
+                Frontend.ShowMessageBox(Strings.Menu_Prismstrap_CleanCache_Nothing, MessageBoxImage.Information);
+                return;
+            }
+
+            var answer = Frontend.ShowMessageBox(
+                String.Format(Strings.Menu_Prismstrap_CleanCache_Confirm, found.Files, CacheCleaner.FormatSize(found.Bytes)),
+                MessageBoxImage.Question,
+                MessageBoxButton.YesNo
+            );
+
+            if (answer != MessageBoxResult.Yes)
+                return;
+
+            var done = await Task.Run(() => Sum(CacheCleaner.Clean));
+
+            App.Logger.WriteLine(LOG_IDENT, $"Removed {done.Files} file(s), {done.Bytes} byte(s); {done.Failed} could not be removed");
+
+            string freed = CacheCleaner.FormatSize(done.Bytes);
+
+            Frontend.ShowMessageBox(
+                done.Failed == 0
+                    ? String.Format(Strings.Menu_Prismstrap_CleanCache_Done, freed)
+                    : String.Format(Strings.Menu_Prismstrap_CleanCache_DoneWithFailures, freed, done.Failed),
+                MessageBoxImage.Information
+            );
+        }
+
         public bool ShouldExportConfig { get; set; } = true;
 
         public bool ShouldExportLogs { get; set; } = true;
