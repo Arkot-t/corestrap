@@ -1,0 +1,18 @@
+name: Policy check
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  policy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v6
+
+    - name: Prove the guard detects violations
+      run: python3 -I Scripts/Policy/check_policy.py --self-test
+
+    - name: Check native-method allowlist and forbidden APIs
+      run: python3 -I Scripts/Policy/check_policy.py

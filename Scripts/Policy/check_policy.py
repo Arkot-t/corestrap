@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""
+Policy guard for Prismstrap (see POLICY.md).
+
+Fails (exit code 1) when the code base:
+  1. lists a Win32 API in <project>/NativeMethods.txt that is not in
+     Scripts/Policy/allowed_native_methods.txt;
+  2. uses an API that is on the forbidden list (process memory, injection, hooks,
+     input synthesis, other applications' windows, cookie access, ...);
+  3. declares raw P/Invoke (DllImport / LibraryImport) - native calls must go through the
+     reviewed CsWin32 allowlist - or COM interop outside the reviewed files.
+
+Standard library only. Run it with:  python3 -I Scripts/Policy/check_policy.py
+Prove the guard itself works:        python3 -I Scripts/Policy/check_policy.py --self-test
+Scan another checkout (to evaluate code before porting it): --root /path/to/checkout
+"""
+
+import os
+import re
+import sys
+import tempfile
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ALLOWED_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "allowed_native_methods.txt")
+
+# Directories never scanned (third-party code and build output).
+SKIP_DIRS = {".git", "bin", "obj", "wpfui", "node_modules"}
+
+# COM interop is allowed only in these reviewed files (paths relative to the repository root, '/' separated).
+COMIMPORT_ALLOWED_SUFFIXES = ("UI/Utility/TaskbarProgress.cs",)
+
+# (regex, why). These match source text in *.cs files.
+FORBIDDEN = [
+    # --- other processes: memory, threads, injection, debugging -------------------------------
+    (r"\b(WriteProcessMemory|ReadProcessMemory|VirtualAllocEx|VirtualProtectEx|VirtualQueryEx)\b",
+     "reads or writes another process's memory"),
+    (r"\b(CreateRemoteThread|NtCreateThreadEx|QueueUserAPC|RtlCreateUserThread|SetThreadContext|GetThreadContext)\b",
+     "injects or hijacks threads in another process"),
+    (r"\b(OpenProcess|OpenThread|DuplicateHandle|NtOpenProcess)\b",
+     "opens a handle to another process"),
+    (r"\b(SuspendThread|ResumeThread|NtSuspendProcess|NtResumeProcess|DebugActiveProcess|DebugBreakProcess)\b",
+     "suspends or debugs another process"),
+    (r"\b(LoadLibrary[AW]?|LoadLibraryEx[AW]?|GetProcAddress|LdrLoadDll)\b",
+     "loads native code dynamically (injection primitive)"),
+    (r"\b(NtQuerySystemInformation|NtQueryInformationProcess|CreateToolhelp32Snapshot|Module32First|Module32Next|MiniDumpWriteDump)\b",
+     "inspects other processes' internals"),
+    (r"\b(SetPriorityClass|SetProcessAffinityMask|SetProcessWorkingSetSize(Ex)?|EmptyWorkingSet|SetProcessInformation)\b",
+     "changes another process's priority, affinity or memory working set"),
+    (r"\.(PriorityClass|ProcessorAffinity|MinWorkingSet|MaxWorkingSet|MainModule|PriorityBoostEnabled)\b",
+     "changes or inspects another process through System.Diagnostics.Process"),
+    (r"\b(ProcessModule|ProcessThread)\b",
+     "enumerates modules/threads of another process"),
+    # --- other applications' windows, hooks, input --------------------------------------------
+    (r"\b(SetWinEventHook|SetWindowsHookEx[AW]?|UnhookWindowsHookEx|UnhookWinEvent)\b",
+     "installs hooks"),
+    (r"\b(SendMessage[AW]?|PostMessage[AW]?|SendNotifyMessage[AW]?|SetWindowPos|MoveWindow|SetWindowText[AW]?|GetWindowText[AW]?|"
+     r"EnumWindows|EnumChildWindows|FindWindow(Ex)?[AW]?|GetWindowThreadProcessId|AttachThreadInput|SetWindowDisplayAffinity)\b",
+     "manipulates or inspects windows of other applications"),
+    (r"\b(SendInput|keybd_event|mouse_event|SetCursorPos|GetAsyncKeyState|GetKeyboardState|BlockInput|RegisterRawInputDevices)\b",
+     "synthesises or captures input (macros, keyloggers)"),
+    # --- credentials ---------------------------------------------------------------------------
+    (r"ROBLOSECURITY|RobloxCookies|\.ROBLOSECURITY",
+     "touches the Roblox session cookie"),
+    (r"\bProtectedData\b",
+     "decrypts DPAPI-protected data (cookie stores)"),
+    # --- raw native interop must go through the CsWin32 allowlist ------------------------------
+    (r"\[\s*(DllImport|LibraryImport)\b",
+     "raw P/Invoke; use the CsWin32 allowlist instead (add it to allowed_native_methods.txt via review)"),
+]
+
+COMIMPORT = re.compile(r"\[\s*ComImport\b")
+
+
+def rel(path):
+    return os.path.relpath(path, ROOT).replace(os.sep, "/")
+
+
+def iter_files(root, suffix):
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        for name in filenames:
+            if name.endswith(suffix):
+                yield os.path.join(dirpath, name)
+
+
+def read_text(path):
+    with open(path, "r", encoding="utf-8-sig", errors="replace") as handle:
+        return handle.read()
+
+
+def load_allowed():
+    allowed = set()
+    for line in read_text(ALLOWED_FILE).splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            allowed.add(line)
+    return allowed
+
+
+def check_native_methods(root, allowed):
+    problems = []
+    found_any = False
+    for path in iter_files(root, "NativeMethods.txt"):
+        found_any = True
+        for number, line in enumerate(read_text(path).splitlines(), 1):
+            entry = line.strip()
+            if not entry or entry.startswith("//") or entry.startswith("#"):
+                continue
+            if entry not in allowed:
+                problems.append(f"{rel(path)}:{number}: '{entry}' is not in Scripts/Policy/allowed_native_methods.txt")
+    return problems, found_any
+
+
+def strip_comments(text):
+    """Blank out comments so that words in prose do not trigger the scan, keeping line numbers intact.
+
+    String literals are kept on purpose (the cookie name lives in a string) and are skipped over, so a
+    '//' inside a URL is not mistaken for a comment."""
+    out = []
+    i, n = 0, len(text)
+    while i < n:
+        ch = text[i]
+        two = text[i:i + 2]
+        if two == "//":
+            while i < n and text[i] != "\n":
+                out.append(" ")
+                i += 1
+        elif two == "/*":
+            while i < n and text[i:i + 2] != "*/":
+                out.append("\n" if text[i] == "\n" else " ")
+                i += 1
+            out.append("  ")
+            i += 2
+        elif ch == '"' or (ch in "@$" and text[i + 1:i + 2] in ('"', "@", "$") and '"' in text[i:i + 3]):
+            # string literal: regular, verbatim (@"...") or interpolated ($"...")
+            j = i
+            verbatim = False
+            while j < n and text[j] != '"':
+                if text[j] == "@":
+                    verbatim = True
+                j += 1
+            out.append(text[i:j + 1])
+            i = j + 1
+            while i < n:
+                c = text[i]
+                if verbatim:
+                    if c == '"' and text[i + 1:i + 2] == '"':
+                        out.append('""')
+                        i += 2
+                        continue
+                    if c == '"':
+                        break
+                else:
+                    if c == "\\":
+                        out.append(text[i:i + 2])
+                        i += 2
+                        continue
+                    if c == '"' or c == "\n":
+                        break
+                out.append(c)
+                i += 1
+            if i < n:
+                out.append(text[i])
+                i += 1
+        else:
+            out.append(ch)
+            i += 1
+    return "".join(out)
+
+
+def check_sources(root):
+    problems = []
+    compiled = [(re.compile(rx), why) for rx, why in FORBIDDEN]
+    for path in iter_files(root, ".cs"):
+        clean = strip_comments(read_text(path))
+        path_rel = rel(path)
+        for number, line in enumerate(clean.splitlines(), 1):
+            for rx, why in compiled:
+                match = rx.search(line)
+                if match:
+                    problems.append(f"{path_rel}:{number}: '{match.group(0)}' - {why}")
+            if COMIMPORT.search(line) and not path_rel.endswith(COMIMPORT_ALLOWED_SUFFIXES):
+                problems.append(f"{path_rel}:{number}: 'ComImport' outside the reviewed files - COM interop needs review")
+    return problems
+
+
+def run(root, allowed):
+    problems, found_native = check_native_methods(root, allowed)
+    problems += check_sources(root)
+    return problems, found_native
+
+
+def self_test():
+    """Create a throw-away tree with violations and confirm the guard reports them."""
+    with tempfile.TemporaryDirectory() as tmp:
+        os.makedirs(os.path.join(tmp, "Proj"))
+        with open(os.path.join(tmp, "Proj", "NativeMethods.txt"), "w") as handle:
+            handle.write("SetForegroundWindow\nWriteProcessMemory\n")
+        with open(os.path.join(tmp, "Proj", "Bad.cs"), "w") as handle:
+            handle.write(
+                "class Bad {\n"
+                "  // OpenProcess in a comment must be ignored\n"
+                "  void F(System.Diagnostics.Process p) { p.PriorityClass = 0; var c = \".ROBLOSECURITY\"; }\n"
+                "  [DllImport(\"kernel32\")] static extern int X();\n"
+                "}\n"
+            )
+        problems, _ = run(tmp, load_allowed())
+        text = "\n".join(problems)
+        expected = ["'WriteProcessMemory' is not in", "'.PriorityClass'", "ROBLOSECURITY", "DllImport"]
+        missing = [e for e in expected if e not in text]
+        if missing or "OpenProcess" in text:
+            print("SELF-TEST FAILED. Missing detections: %s. Output was:\n%s" % (missing, text))
+            return 1
+        print("self-test ok: %d violations detected in the sample tree, comments ignored" % len(problems))
+        return 0
+
+
+def main():
+    if "--self-test" in sys.argv:
+        return self_test()
+
+    root = ROOT
+    if "--root" in sys.argv:
+        root = os.path.abspath(sys.argv[sys.argv.index("--root") + 1])
+
+    allowed = load_allowed()
+    problems, found_native = run(root, allowed)
+
+    if not found_native:
+        problems.append("No NativeMethods.txt found - the guard cannot verify the CsWin32 allowlist")
+
+    if problems:
+        print("Policy check FAILED (see POLICY.md):\n")
+        for problem in problems:
+            print("  - " + problem)
+        print("\n%d violation(s)." % len(problems))
+        return 1
+
+    print("Policy check passed: native-method allowlist respected, no forbidden APIs found.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

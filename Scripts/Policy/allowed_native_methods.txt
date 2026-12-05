@@ -1,0 +1,14 @@
+# Win32 APIs that this project may generate through CsWin32 (see <project>/NativeMethods.txt).
+#
+# Every entry here must act ONLY on this application's own windows, shell or files.
+# Nothing here may touch another process: no memory, threads, modules, handles, priority,
+# affinity, working set, input injection or the windows of other applications.
+# See POLICY.md. Adding a line to this file is a policy change and needs maintainer review.
+#
+# One API name per line. Lines starting with '#' are comments.
+
+SetForegroundWindow
+FlashWindow
+GetWindowLong
+SetWindowLong
+SHObjectProperties
