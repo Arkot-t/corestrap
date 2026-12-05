@@ -1,0 +1,494 @@
+/*
+ * Prismstrap site styles.
+ *
+ * Motion, state and edge-case rules follow the public design guidance in
+ * https://github.com/emilkowalski/skills (MIT, (c) 2026 Emil Kowalski) and the Apple design talks it summarises:
+ * strong ease-out curves, press feedback, hover only for real pointers, exact transition properties, reduced-motion /
+ * reduced-transparency / increased-contrast handling, size-specific tracking, no layout shift, system fonts.
+ * Nothing here animates on a recurring action. The only entrance is the home page's first paint (see "Entrance").
+ * Design rules and their reasons: DESIGN.md in the repository root.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* page */
+  --w: 760px;
+  --bg: #ffffff;
+  --fg: #1b1b24;
+  --muted: #5c5c6b;
+  --accent: #5b3df5;
+  --accent-strong: #4a2de0;
+  --on-accent: #ffffff;
+  --card: #f4f3fb;
+  --border: #dcd9ef;
+  --edge: rgba(27, 27, 36, 0.18);
+  --danger: #c2264b;
+
+  /* the six facets of the mark, clockwise from the top-right */
+  --f1: #55d6ff;
+  --f2: #2f9dff;
+  --f3: #4a63ff;
+  --f4: #6b3dff;
+  --f5: #a847ff;
+  --f6: #ff6fa0;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14131c;
+    --fg: #ececf4;
+    --muted: #a3a2b5;
+    --accent: #9d8bff;
+    --accent-strong: #b6a9ff;
+    --on-accent: #14131c;
+    --card: #1e1c2b;
+    --border: #34314a;
+    --edge: rgba(0, 0, 0, 0.55);
+    --danger: #ff8aa3;
+
+    --f1: #7adfff;
+    --f2: #5db3ff;
+    --f3: #7285ff;
+    --f4: #8c68ff;
+    --f5: #bb6fff;
+    --f6: #ff8fb5;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root { --border: #6b6880; --muted: #3d3d4a; }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root { --border: #9a97b8; --muted: #d6d5e6; }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  /* the scrollbar's width is reserved on every page, so moving between a short and a long page does not shift the layout */
+  scrollbar-gutter: stable;
+  scroll-padding-top: 84px; /* anchors and keyboard focus land below the sticky header */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+@media (max-width: 560px) { html { scroll-padding-top: 12px; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 var(--font-sans);
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body.docs { --w: 1040px; }
+
+/* ---------- links and focus ---------- */
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  a:hover { color: var(--accent-strong); }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -64px; /* off-screen until it receives keyboard focus; deliberately not animated */
+  z-index: 20;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 8px;
+  font-weight: 600;
+}
+.skip:focus { top: 12px; }
+
+/* ---------- header: a translucent layer, content scrolls under it ---------- */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  align-items: center;
+  padding-block: 8px;
+  /* same left edge as <main>, whatever the page width */
+  padding-inline: max(20px, calc((100% - var(--w)) / 2 + 20px));
+  background: var(--bg);
+}
+@supports (backdrop-filter: blur(1px)) and (background: color-mix(in srgb, red 50%, transparent)) {
+  header {
+    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    backdrop-filter: blur(16px) saturate(180%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  header { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (max-width: 560px) {
+  header { position: static; } /* two rows of chrome would eat a small screen */
+}
+
+/* the hairline under the header fades in as the page starts to scroll under it (no JS) */
+header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 1px;
+  background: var(--border);
+}
+@supports (animation-timeline: scroll()) {
+  header::after {
+    opacity: 0;
+    animation: edge linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 48px;
+  }
+  @keyframes edge { to { opacity: 1; } }
+}
+
+header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  text-decoration: none;
+}
+header .brand img { display: block; flex-shrink: 0; }
+
+header nav { display: flex; gap: 4px; flex-wrap: wrap; margin-left: auto; }
+@media (max-width: 560px) { header nav { margin-left: 0; } }
+header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* touch target */
+  padding: 0 8px;
+  text-decoration: none;
+}
+header nav a[aria-current="page"] { color: var(--fg); text-decoration: underline; } /* not bold: bold is wider and would nudge its neighbours */
+@media (hover: hover) and (pointer: fine) {
+  header nav a:hover { text-decoration: underline; }
+}
+@media (max-width: 400px) { header nav a { padding: 0 4px; } }
+
+/* ---------- layout ---------- */
+
+main { max-width: var(--w); margin: 0 auto; padding: 0 20px; }
+
+/* ---------- text ---------- */
+
+/* tracking is size-specific: large text tightens, body stays at 0, small text opens up a little */
+h1, h2, h3 { text-wrap: balance; }
+h1 { font-size: clamp(1.85rem, 1.2rem + 2.4vw, 2.4rem); line-height: 1.15; letter-spacing: -0.02em; margin: 28px 0 8px; }
+h2 {
+  font-size: 1.35rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin: 40px 0 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  transition: border-color 200ms ease;
+}
+h3 { font-size: 1.05rem; line-height: 1.35; letter-spacing: -0.01em; margin: 0 0 4px; }
+/* where a help link lands: the rule above the section picks up the accent */
+h2:target { border-top-color: var(--accent); }
+
+p, li { max-width: 65ch; }
+p { text-wrap: pretty; }
+li::marker { font-variant-numeric: tabular-nums; }
+small, .small { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+.lead { font-size: 1.15rem; line-height: 1.5; color: var(--muted); }
+
+code, kbd {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  font-variant-ligatures: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  overflow-wrap: anywhere; /* long paths and host names must never push the page sideways */
+}
+
+/* ---------- components ---------- */
+
+/* shown only where the app cannot run: small screens and touch-only devices; the site itself works everywhere */
+.device-note {
+  display: none;
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--f2);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+@media (max-width: 700px), (hover: none) and (pointer: coarse) {
+  .device-note { display: block; }
+}
+
+.notice {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 24px 0;
+}
+.notice p { margin: 4px 0; }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 10px 18px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  /* exact properties only; never `transition: all` */
+  transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease;
+}
+.button.secondary { background: transparent; color: var(--fg); border-color: var(--border); }
+@media (hover: hover) and (pointer: fine) {
+  .button:hover { background: var(--accent-strong); color: var(--on-accent); }
+  .button.secondary:hover { background: var(--card); color: var(--fg); border-color: var(--accent); }
+}
+.button:active { transform: scale(0.97); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; max-width: none; }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 3px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--f2); flex-shrink: 0; }
+
+/* cards: a grid that reflows from 1 to 4 columns without breakpoints */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 12px; margin: 16px 0; }
+.cards.compact { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.card p { margin: 0; color: var(--muted); }
+.card svg { display: block; margin-bottom: 10px; color: var(--accent); }
+a.card {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms var(--ease-out), border-color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  a.card:hover { border-color: var(--accent); color: var(--fg); }
+}
+a.card:active { transform: scale(0.98); }
+
+.never { list-style: none; padding: 0; margin: 12px 0; }
+.never li { position: relative; padding-left: 30px; margin: 10px 0; }
+.never li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 18px;
+  height: 18px;
+  background: var(--danger);
+  --x: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E");
+  -webkit-mask: var(--x) center / contain no-repeat;
+  mask: var(--x) center / contain no-repeat;
+}
+
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 2px 0 2px 46px;
+  margin: 14px 0;
+  min-height: 32px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 32px;
+  padding: 24px 0 8px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 1.3rem + 4vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 16px 0 12px;
+}
+.hero .lead { font-size: clamp(1.05rem, 1rem + 0.4vw, 1.25rem); max-width: 52ch; margin: 0; }
+.hero .fine { margin: 14px 0 0; color: var(--muted); }
+.fine span { white-space: nowrap; }
+.mark {
+  display: block;
+  width: clamp(150px, 24vw, 220px);
+  height: auto;
+  aspect-ratio: 1;
+  /* a soft glow in the mark's own blue that follows its shape; static, so it never clips at a box edge */
+  filter: drop-shadow(0 10px 32px color-mix(in srgb, var(--f2) 40%, transparent));
+}
+@media (prefers-contrast: more) { .mark { filter: none; } }
+.mark polygon:nth-child(1) { fill: var(--f1); --dx: 5px;  --dy: -8.7px; --fd: 0ms; }
+.mark polygon:nth-child(2) { fill: var(--f2); --dx: 10px; --dy: 0px;    --fd: 40ms; }
+.mark polygon:nth-child(3) { fill: var(--f3); --dx: 5px;  --dy: 8.7px;  --fd: 70ms; }
+.mark polygon:nth-child(4) { fill: var(--f4); --dx: -5px; --dy: 8.7px;  --fd: 90ms; }
+.mark polygon:nth-child(5) { fill: var(--f5); --dx: -10px; --dy: 0px;   --fd: 105ms; }
+.mark polygon:nth-child(6) { fill: var(--f6); --dx: -5px; --dy: -8.7px; --fd: 115ms; }
+@media (max-width: 640px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero .mark { order: -1; width: 96px; }
+}
+
+/* ---------- tables ---------- */
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 12px 0;
+  /* edge shadows that only show on a side that still has hidden content, so a clipped table reads as scrollable */
+  background:
+    linear-gradient(to right, var(--bg) 30%, transparent) 0 0 / 28px 100% no-repeat local,
+    linear-gradient(to left, var(--bg) 30%, transparent) 100% 0 / 28px 100% no-repeat local,
+    linear-gradient(to right, var(--edge), transparent) 0 0 / 12px 100% no-repeat scroll,
+    linear-gradient(to left, var(--edge), transparent) 100% 0 / 12px 100% no-repeat scroll;
+}
+.table-wrap:focus-visible { outline-offset: -2px; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 32rem; /* below this the wrapper scrolls instead of squeezing the columns */
+  font-variant-numeric: tabular-nums;
+}
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--card); }
+
+/* ---------- help page: contents list, a sticky sidebar on wide screens ---------- */
+
+.toc { margin: 16px 0 8px; }
+.toc::before { content: "On this page"; display: block; margin-bottom: 6px; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.toc ol { columns: 2; column-gap: 32px; margin: 0; padding-left: 28px; }
+.toc li { break-inside: avoid; margin: 2px 0; }
+@media (max-width: 560px) { .toc ol { columns: 1; } }
+
+@media (min-width: 1060px) {
+  body.docs main { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 56px; }
+  body.docs main > * { grid-column: 2; }
+  body.docs main > .toc {
+    grid-column: 1;
+    grid-row: 1 / span 99;
+    position: sticky;
+    top: 88px;
+    align-self: start;
+    max-height: calc(100vh - 112px);
+    overflow: auto;
+    margin-top: 36px;
+  }
+  body.docs .toc ol { columns: 1; padding-left: 30px; }
+  body.docs .toc li { font-size: 0.92rem; line-height: 1.4; margin: 6px 0; }
+}
+
+/* ---------- footer ---------- */
+
+footer {
+  width: min(calc(100% - 40px), calc(var(--w) - 40px));
+  max-width: none;
+  margin: 56px auto 0;
+  padding: 20px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+}
+footer .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+footer .foot .brand { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--fg); font-weight: 700; letter-spacing: -0.01em; text-decoration: none; }
+footer .foot nav { display: flex; flex-wrap: wrap; gap: 0 4px; }
+footer .foot nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+footer p { margin: 8px 0; }
+
+/* ---------- entrance (home page, first paint only) ----------
+ * Cast: the mark leads (its facets converge, uneven 0-115 ms steps); the title, lead text and buttons follow
+ * with shorter, smaller moves; the pill and the notice only fade. Transform + opacity only, so nothing shifts,
+ * and nothing waits: every control is clickable from the first frame.
+ * Reduced motion: one short fade, no movement, no delays.
+ */
+@keyframes enter-fade { from { opacity: 0; } }
+@keyframes enter-rise { from { opacity: 0; transform: translateY(var(--y, 8px)); } }
+@keyframes facet-in   { from { opacity: 0; transform: translate(var(--dx), var(--dy)); } }
+
+.enter { animation: enter-fade 200ms ease-out backwards; }
+@media (prefers-reduced-motion: no-preference) {
+  .enter { animation: enter-rise 520ms var(--ease-out) var(--d, 0ms) backwards; }
+  .enter.fade { animation: enter-fade 400ms ease-out var(--d, 0ms) backwards; }
+  .mark polygon { animation: facet-in 560ms var(--ease-out) var(--fd, 0ms) backwards; }
+}

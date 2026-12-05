@@ -1,0 +1,109 @@
+name: CI (Release)
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    permissions:
+      contents: write # only used to create a pre-release when a version tag is pushed
+
+    steps:
+    - uses: actions/checkout@v6
+      with:
+        submodules: true
+
+    - uses: actions/setup-dotnet@v5
+      with:
+        dotnet-version: '6.0.x'
+
+    - name: Policy guard
+      run: python Scripts\Policy\check_policy.py
+
+    - name: Tag matches the project version
+      if: startsWith(github.ref, 'refs/tags/v')
+      shell: pwsh
+      env:
+        TAG: ${{ github.ref_name }}
+      run: |
+        # the updater compares the tag with the program's own version, so a mismatch would offer the same update forever
+        $version = ([xml](Get-Content .\Prismstrap\Prismstrap.csproj)).Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1
+        if ("v$version" -ne $env:TAG) { throw "Tag $env:TAG does not match <Version> $version in Prismstrap.csproj" }
+
+    - name: Restore dependencies
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build -c Release --no-restore
+
+    - name: Test
+      run: dotnet test Prismstrap.Tests\Prismstrap.Tests.csproj -c Release --no-build
+
+    - name: Publish
+      run: dotnet publish -p:PublishSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -r win-x64 -c Release --self-contained false .\Prismstrap\Prismstrap.csproj
+
+    - name: Upload Artifact
+      uses: actions/upload-artifact@v7
+      with:
+        name: Prismstrap (Release) (${{ github.sha }})
+        path: .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\*
+
+    # Releases are unsigned: Windows SmartScreen will warn on first run (documented in the README).
+    # The updater needs exactly one Prismstrap-vX.Y.Z.exe in a release and verifies it against the published SHA-256,
+    # so the checksum is uploaded next to it (GitHub also records a digest for every asset).
+    # While the version is 0.x the release is marked as a pre-release, which the updater includes for 0.x installs.
+    - name: Create pre-release
+      if: startsWith(github.ref, 'refs/tags/v')
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        TAG: ${{ github.ref_name }}
+      run: |
+        $asset = "Prismstrap-$env:TAG.exe"
+        Copy-Item .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\Prismstrap.exe $asset
+        $hash = (Get-FileHash -Algorithm SHA256 $asset).Hash.ToLowerInvariant()
+        "$hash  $asset" | Set-Content -Encoding ascii "$asset.sha256"
+
+        $notes = @"
+        ## Pre-release / Versión preliminar
+
+        **EN** - This is an early pre-release of Prismstrap. It has been built and unit-tested automatically, but it has had little testing on real Windows machines, so expect rough edges. It is **not code-signed**: Windows SmartScreen will warn the first time you run it ("More info" > "Run anyway"). Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation. It does not touch anti-cheat, inject code, or give any gameplay advantage; see POLICY.md.
+
+        **ES** - Esta es una versión preliminar temprana de Prismstrap. Se compiló y probó automáticamente, pero se ha probado poco en equipos Windows reales, así que puede tener fallos. **No está firmada digitalmente**: Windows SmartScreen avisará la primera vez ("Más información" > "Ejecutar de todos modos"). Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation. No toca el anti-trampas, no inyecta código ni da ventaja en el juego; consulta POLICY.md.
+
+        **SHA-256** ``$asset``: ``$hash``
+        "@
+        $notes = ($notes -split "`n" | ForEach-Object { $_.TrimStart() }) -join "`n"
+        Set-Content -Encoding utf8 notes.md $notes
+
+        # a release for this tag may already exist (created by hand on GitHub's Releases page): then the files are added to it
+        gh release view $env:TAG --json tagName *> $null
+        $exists = ($LASTEXITCODE -eq 0)
+        $isZero = $env:TAG -match '^v0\.'
+
+        if ($exists) {
+          gh release upload $env:TAG $asset "$asset.sha256" --clobber
+          if ($LASTEXITCODE -ne 0) { throw "gh release upload failed" }
+
+          if ($isZero) { gh release edit $env:TAG --prerelease } else { gh release edit $env:TAG --prerelease=false --latest }
+          if ($LASTEXITCODE -ne 0) { throw "gh release edit failed" }
+
+          # keep any notes that were written by hand; add ours only when the description is empty
+          $body = gh release view $env:TAG --json body --jq .body
+          if ([string]::IsNullOrWhiteSpace($body)) {
+            gh release edit $env:TAG --notes-file notes.md
+            if ($LASTEXITCODE -ne 0) { throw "gh release edit (notes) failed" }
+          }
+        }
+        elseif ($isZero) {
+          # 0.x versions are pre-releases; from 1.0 on the release becomes the "latest" one
+          gh release create $env:TAG $asset "$asset.sha256" --prerelease --title "Prismstrap $env:TAG (pre-release)" --notes-file notes.md --generate-notes
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
+        }
+        else {
+          gh release create $env:TAG $asset "$asset.sha256" --latest --title "Prismstrap $env:TAG" --notes-file notes.md --generate-notes
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
+        }
