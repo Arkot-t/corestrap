@@ -10,6 +10,8 @@ jobs:
 
     permissions:
       contents: write # only used to create a pre-release when a version tag is pushed
+      id-token: write # lets the attestation step get a short-lived signing certificate; used only on version tags
+      attestations: write # stores the signed build provenance of the release file
 
     steps:
     - uses: actions/checkout@v6
@@ -22,6 +24,16 @@ jobs:
 
     - name: Policy guard
       run: python Scripts\Policy\check_policy.py
+
+    # window files name icons and texts that are only looked up when the window opens, so a typo would crash at runtime
+    - name: XAML references
+      run: python Scripts\Checks\check_xaml.py
+
+    - name: Invite page tests
+      run: node Scripts\Checks\join.test.js
+
+    - name: Winget manifest generator tests
+      run: python Scripts\Packaging\test_make_winget.py
 
     - name: Tag matches the project version
       if: startsWith(github.ref, 'refs/tags/v')
@@ -51,6 +63,48 @@ jobs:
         name: Prismstrap (Release) (${{ github.sha }})
         path: .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\*
 
+    - name: Prepare release files
+      if: startsWith(github.ref, 'refs/tags/v')
+      shell: pwsh
+      env:
+        TAG: ${{ github.ref_name }}
+      run: |
+        $asset = "Prismstrap-$env:TAG.exe"
+        Copy-Item .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\Prismstrap.exe $asset
+        $hash = (Get-FileHash -Algorithm SHA256 $asset).Hash.ToLowerInvariant()
+        "$hash  $asset" | Set-Content -Encoding ascii "$asset.sha256"
+
+    # A signed statement that this exact file was built by this workflow from this commit (SLSA build provenance).
+    # Anyone can check a download with: gh attestation verify Prismstrap-vX.Y.Z.exe --repo Arkot-t/prismstrap
+    # It does not replace code signing (Windows SmartScreen still warns), and a failure here must not block the release.
+    - name: Attest build provenance
+      id: attest
+      if: startsWith(github.ref, 'refs/tags/v')
+      continue-on-error: true
+      uses: actions/attest@v4
+      with:
+        subject-path: Prismstrap-${{ github.ref_name }}.exe
+
+    - name: Winget manifest
+      id: winget
+      if: startsWith(github.ref, 'refs/tags/v')
+      continue-on-error: true # experimental: a problem here must not block the release
+      shell: pwsh
+      env:
+        TAG: ${{ github.ref_name }}
+      run: |
+        # experimental and never submitted automatically: it is uploaded as a build artifact for the maintainer to review
+        $version = $env:TAG.TrimStart('v')
+        python Scripts\Packaging\make_winget.py --version $version --sha256-file "Prismstrap-$env:TAG.exe.sha256" --out winget
+        if ($LASTEXITCODE -ne 0) { throw "winget manifest generation failed" }
+
+    - name: Upload winget manifest
+      if: startsWith(github.ref, 'refs/tags/v') && steps.winget.outcome == 'success'
+      uses: actions/upload-artifact@v7
+      with:
+        name: winget-manifest-${{ github.ref_name }}
+        path: winget
+
     # Releases are unsigned: Windows SmartScreen will warn on first run (documented in the README).
     # The updater needs exactly one Prismstrap-vX.Y.Z.exe in a release and verifies it against the published SHA-256,
     # so the checksum is uploaded next to it (GitHub also records a digest for every asset).
@@ -63,9 +117,9 @@ jobs:
         TAG: ${{ github.ref_name }}
       run: |
         $asset = "Prismstrap-$env:TAG.exe"
-        Copy-Item .\Prismstrap\bin\Release\net6.0-windows\win-x64\publish\Prismstrap.exe $asset
-        $hash = (Get-FileHash -Algorithm SHA256 $asset).Hash.ToLowerInvariant()
-        "$hash  $asset" | Set-Content -Encoding ascii "$asset.sha256"
+        $hash = ((Get-Content "$asset.sha256" -Raw).Trim() -split '\s+')[0]
+        $attested = ("${{ steps.attest.outcome }}" -eq "success")
+        $verify = if ($attested) { "``gh attestation verify $asset --repo Arkot-t/prismstrap``" } else { "(not available for this build)" }
 
         $notes = @"
         ## Pre-release / Versión preliminar
@@ -75,6 +129,10 @@ jobs:
         **ES** - Esta es una versión preliminar temprana de Prismstrap. Se compiló y probó automáticamente, pero se ha probado poco en equipos Windows reales, así que puede tener fallos. **No está firmada digitalmente**: Windows SmartScreen avisará la primera vez ("Más información" > "Ejecutar de todos modos"). Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation. No toca el anti-trampas, no inyecta código ni da ventaja en el juego; consulta POLICY.md.
 
         **SHA-256** ``$asset``: ``$hash``
+
+        **EN** - Build provenance (who built this file, from which commit): $verify
+
+        **ES** - Procedencia de la compilación (quién compiló este archivo y desde qué commit): $verify
         "@
         $notes = ($notes -split "`n" | ForEach-Object { $_.TrimStart() }) -join "`n"
         Set-Content -Encoding utf8 notes.md $notes

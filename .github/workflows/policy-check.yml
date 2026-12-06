@@ -17,6 +17,12 @@ jobs:
     - name: Check native-method allowlist and forbidden APIs
       run: python3 -I Scripts/Policy/check_policy.py
 
+    - name: Test the invite page (no network code, strict checks)
+      run: node Scripts/Checks/join.test.js
+
+    - name: Test the winget manifest generator
+      run: python3 -I Scripts/Packaging/test_make_winget.py
+
   mod-allowlist-tests:
     runs-on: ubuntu-latest
 
