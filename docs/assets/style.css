@@ -285,6 +285,7 @@ code, kbd {
   /* exact properties only; never `transition: all` */
   transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease;
 }
+button.button { font: inherit; font-weight: 600; cursor: pointer; }
 .button.secondary { background: transparent; color: var(--fg); border-color: var(--border); }
 @media (hover: hover) and (pointer: fine) {
   .button:hover { background: var(--accent-strong); color: var(--on-accent); }

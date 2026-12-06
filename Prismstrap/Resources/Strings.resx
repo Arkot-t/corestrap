@@ -1797,4 +1797,7 @@ Files that already exist in your mods folder are left as they are. The pack is a
   <data name="Menu.Mods.Packs.Error.Read" xml:space="preserve">
     <value>The pack could not be read: {0}</value>
   </data>
+  <data name="ContextMenu.CopyWebInvite" xml:space="preserve">
+    <value>Copy web invite link</value>
+  </data>
 </root>

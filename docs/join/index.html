@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14131c" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<!-- this page runs one script of its own and loads nothing from anywhere else -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Join a game - Prismstrap</title>
+<meta name="description" content="Open a Roblox invite that was shared from Prismstrap.">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="../"><picture><source srcset="../assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-light.svg" alt="" width="34" height="34"></picture><span>Prismstrap</span></a>
+  <nav aria-label="Main">
+    <a href="../wiki/">Help</a>
+    <a href="../newsletter/">News</a>
+    <a href="https://github.com/Arkot-t/prismstrap/releases/latest">Download</a>
+    <a href="https://github.com/Arkot-t/prismstrap">GitHub</a>
+  </nav>
+</header>
+<main id="main">
+<aside class="device-note" role="note"><strong data-es="Solo computadoras con Windows.">Windows computers only.</strong> <span data-es="Este enlace abre Roblox en el equipo que estás usando. Si estás en un teléfono o una tableta, abre el mismo enlace en la aplicación de Roblox.">This link opens Roblox on the computer you are using. If you are on a phone or tablet, open the same link in the Roblox app instead.</span></aside>
+<h1 data-es="Unirse a un juego">Join a game</h1>
+<p class="lead" id="join-lead" data-es="Esta página abre una invitación que alguien compartió desde Prismstrap.">This page opens an invite that someone shared from Prismstrap.</p>
+
+<div class="notice" id="join-card" hidden>
+  <p id="join-details"></p>
+  <div class="actions">
+    <a class="button" id="join-open" href="#">Open in Roblox</a>
+    <button class="button secondary" id="join-copy" type="button">Copy link</button>
+  </div>
+  <p class="small" id="join-status" role="status"></p>
+</div>
+
+<div class="notice" id="join-error" role="alert" hidden>
+  <p id="join-error-text"></p>
+</div>
+
+<noscript><div class="notice"><p>This page needs JavaScript to check the invite before it offers to open anything. Without it, nothing is opened.<br><em lang="es">Esta página necesita JavaScript para comprobar la invitación antes de ofrecer abrir nada. Sin él, no se abre nada.</em></p></div></noscript>
+
+<h2 data-es="Qué hace esta página">What this page does</h2>
+<ul>
+  <li data-es="Lee de la dirección el número del juego y, si lo hay, el código del servidor, los comprueba y construye un enlace roblox:// normal. No se usa nada más de la dirección.">It reads the game number and, if there is one, the server code from the address, checks them, and builds a normal <code>roblox://</code> link. Nothing else from the address is used.</li>
+  <li data-es="La invitación está en la parte de la dirección que va después del #, que tu navegador nunca envía a este sitio. Este sitio no ve quién invita a quién.">The invite is in the part of the address after the <code>#</code>, which your browser never sends to this site. This site does not see who invited whom.</li>
+  <li data-es="Nunca abre nada por sí sola, nunca pide una contraseña y no se conecta a ningún servidor. Tú pulsas el botón.">It never opens anything by itself, never asks for a password, and has no connection to any server. You press the button.</li>
+  <li data-es="Roblox decide si puedes entrar: los servidores privados, los límites de edad y los baneos funcionan exactamente como siempre.">Roblox decides whether you can join: private servers, age limits and bans work exactly as they always do.</li>
+</ul>
+<p data-es="Prismstrap no hace falta para abrir el enlace, y no añade nada al juego: solo ayuda a los amigos a compartir la dirección de un servidor.">Prismstrap is not required to open the link, and it adds nothing to the game: it only helps friends share a server address. <a href="../wiki/">Read more in the help pages</a>.</p>
+</main>
+<footer>
+  <p>Prismstrap is an independent community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.<br>
+  <em lang="es">Prismstrap es un proyecto comunitario independiente y no está afiliado, respaldado ni patrocinado por Roblox Corporation.</em></p>
+  <p>Roblox and its logos are trademarks of Roblox Corporation. Prismstrap is MIT licensed.</p>
+</footer>
+<script src="join.js"></script>
+</body>
+</html>

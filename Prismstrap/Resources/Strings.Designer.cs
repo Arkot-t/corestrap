@@ -4752,5 +4752,14 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Mods.Packs.Error.Read", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Copy web invite link.
+        /// </summary>
+        public static string ContextMenu_CopyWebInvite {
+            get {
+                return ResourceManager.GetString("ContextMenu.CopyWebInvite", resourceCulture);
+            }
+        }
     }
 }

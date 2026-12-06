@@ -1831,4 +1831,7 @@ Los archivos que ya existen en tu carpeta de mods se dejan como están. El paque
   <data name="Menu.Mods.Packs.Error.Read" xml:space="preserve">
     <value>No se pudo leer el paquete: {0}</value>
   </data>
+  <data name="ContextMenu.CopyWebInvite" xml:space="preserve">
+    <value>Copiar enlace de invitación web</value>
+  </data>
 </root>
