@@ -73,6 +73,10 @@ namespace Prismstrap.UI.Elements.ContextMenu
                 if (_activityWatcher.Data.ServerType == ServerType.Public)
                     InviteDeeplinkMenuItem.Visibility = Visibility.Visible;
 
+                // offered only when there is a valid link to hand over
+                if (_activityWatcher.Data.GetWebInviteLink() is not null)
+                    WebInviteMenuItem.Visibility = Visibility.Visible;
+
                 ServerDetailsMenuItem.Visibility = Visibility.Visible;
             });
         }
@@ -81,6 +85,7 @@ namespace Prismstrap.UI.Elements.ContextMenu
         {
             Dispatcher.Invoke(() => {
                 InviteDeeplinkMenuItem.Visibility = Visibility.Collapsed;
+                WebInviteMenuItem.Visibility = Visibility.Collapsed;
                 ServerDetailsMenuItem.Visibility = Visibility.Collapsed;
 
                 _serverInformationWindow?.Close();
@@ -105,6 +110,14 @@ namespace Prismstrap.UI.Elements.ContextMenu
         private void RichPresenceMenuItem_Click(object sender, RoutedEventArgs e) => _watcher.RichPresence?.SetVisibility(((MenuItem)sender).IsChecked);
 
         private void InviteDeeplinkMenuItem_Click(object sender, RoutedEventArgs e) => Clipboard.SetDataObject(_activityWatcher?.Data.GetInviteDeeplink());
+
+        private void WebInviteMenuItem_Click(object sender, RoutedEventArgs e)
+        {
+            string? link = _activityWatcher?.Data.GetWebInviteLink();
+
+            if (link is not null)
+                Clipboard.SetDataObject(link);
+        }
 
         private void ServerDetailsMenuItem_Click(object sender, RoutedEventArgs e) => ShowServerInformationWindow();
 

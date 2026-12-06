@@ -97,6 +97,13 @@ namespace Prismstrap.Models.Entities
             return deeplink;
         }
 
+        /// <summary>
+        /// A link to the project's invite page for this server, or null when there is nothing to share: only a public server is
+        /// shared this way, and only when every value in it is valid (see <see cref="InviteLink"/>).
+        /// </summary>
+        public string? GetWebInviteLink() =>
+            ServerType == ServerType.Public ? InviteLink.BuildWebLink(StaticContent.WebsiteBase, PlaceId, JobId, RPCLaunchData) : null;
+
         public async Task<string?> QueryServerLocation()
         {
             const string LOG_IDENT = "ActivityData::QueryServerLocation";

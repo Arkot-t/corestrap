@@ -5,5 +5,12 @@
     <link>https://arkot-t.github.io/prismstrap/newsletter/</link>
     <description>Release notes and announcements for Prismstrap.</description>
     <language>en</language>
+    <item>
+      <title>Prismstrap 0.1.0, the first pre-release</title>
+      <link>https://arkot-t.github.io/prismstrap/newsletter/#v0-1-0</link>
+      <guid isPermaLink="true">https://arkot-t.github.io/prismstrap/newsletter/#v0-1-0</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The first pre-release: closed lists for engine settings and mods, profiles, customization packs, a diagnosis page, a network and privacy page, web invite links, accessibility options and checkable downloads.</description>
+    </item>
   </channel>
 </rss>

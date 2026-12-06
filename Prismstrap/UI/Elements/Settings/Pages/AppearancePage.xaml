@@ -38,6 +38,26 @@
         </controls:OptionControl>
 
         <controls:OptionControl
+            Header="{x:Static resources:Strings.Menu_Appearance_Motion_Title}"
+            Description="{x:Static resources:Strings.Menu_Appearance_Motion_Description}">
+            <ComboBox Width="200" Padding="10,5,10,5" ItemsSource="{Binding MotionPreferences, Mode=OneTime}" Text="{Binding Motion, Mode=TwoWay}"
+                      AutomationProperties.Name="{x:Static resources:Strings.Menu_Appearance_Motion_Title}">
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Path=., Converter={StaticResource EnumNameConverter}}" />
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
+        </controls:OptionControl>
+
+        <controls:OptionControl
+            Header="{x:Static resources:Strings.Menu_Appearance_Scale_Title}"
+            Description="{x:Static resources:Strings.Menu_Appearance_Scale_Description}">
+            <ComboBox Width="200" Padding="10,5,10,5" ItemsSource="{Binding UiScales, Mode=OneTime}" SelectedItem="{Binding SelectedUiScale, Mode=TwoWay}"
+                      AutomationProperties.Name="{x:Static resources:Strings.Menu_Appearance_Scale_Title}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl
             Header="{x:Static resources:Strings.Menu_Appearance_Language_Title}"
             Description="{x:Static resources:Strings.Menu_Appearance_Language_Description}">
             <ComboBox Width="200" Padding="10,5,10,5" ItemsSource="{Binding Languages, Mode=OneTime}" Text="{Binding SelectedLanguage, Mode=TwoWay}" />

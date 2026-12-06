@@ -3645,5 +3645,1184 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Appearance.LoadingTheme.SameAsMenu", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Profiles.
+        /// </summary>
+        public static string Menu_Profiles_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save sets of FastFlag settings and switch between them. A game can have its own profile: when Roblox starts for that game, Prismstrap uses it, and for any other game it goes back to your own settings..
+        /// </summary>
+        public static string Menu_Profiles_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The FastFlag manager is turned off on the FastFlags page, so profiles have no effect until you turn it on..
+        /// </summary>
+        public static string Menu_Profiles_FlagManagerOff {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.FlagManagerOff", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save current settings as a profile.
+        /// </summary>
+        public static string Menu_Profiles_Save_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Takes the FastFlags as they are now. Saving under a name that exists replaces that profile..
+        /// </summary>
+        public static string Menu_Profiles_Save_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save.
+        /// </summary>
+        public static string Menu_Profiles_Save_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Profile.
+        /// </summary>
+        public static string Menu_Profiles_Select_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Select.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} settings · {1} games.
+        /// </summary>
+        public static string Menu_Profiles_Summary {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Summary", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use this profile.
+        /// </summary>
+        public static string Menu_Profiles_Actions_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Actions.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Apply puts its settings on the FastFlags page; press Save to keep them. Export writes a file you can share..
+        /// </summary>
+        public static string Menu_Profiles_Actions_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Actions.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Apply.
+        /// </summary>
+        public static string Menu_Profiles_Apply_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Apply.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Export.
+        /// </summary>
+        public static string Menu_Profiles_Export_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Export.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Delete.
+        /// </summary>
+        public static string Menu_Profiles_Delete_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Delete.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Games for this profile.
+        /// </summary>
+        public static string Menu_Profiles_Games_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Games.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Type the number from a game's address (roblox.com/games/NUMBER/name). A game belongs to one profile at most..
+        /// </summary>
+        public static string Menu_Profiles_Games_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Games.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Add game.
+        /// </summary>
+        public static string Menu_Profiles_AddGame_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.AddGame.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove.
+        /// </summary>
+        public static string Menu_Profiles_RemoveGame_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.RemoveGame.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import a profile.
+        /// </summary>
+        public static string Menu_Profiles_Import_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reads a profile file somebody shared. Only the FastFlags Roblox allows are taken, and games are never imported..
+        /// </summary>
+        public static string Menu_Profiles_Import_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import.
+        /// </summary>
+        public static string Menu_Profiles_Import_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap profile.
+        /// </summary>
+        public static string Menu_Profiles_FileFilter {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.FileFilter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Imported.
+        /// </summary>
+        public static string Menu_Profiles_ImportedName {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportedName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The name must have 1 to {0} characters and cannot contain / \ : * ? " &lt; &gt; |..
+        /// </summary>
+        public static string Menu_Profiles_InvalidName {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.InvalidName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You can keep up to {0} profiles. Delete one first..
+        /// </summary>
+        public static string Menu_Profiles_LimitReached {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.LimitReached", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Type only the number from the game's address..
+        /// </summary>
+        public static string Menu_Profiles_InvalidGame {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.InvalidGame", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A profile can have up to {0} games..
+        /// </summary>
+        public static string Menu_Profiles_TooManyGames {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.TooManyGames", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That profile or game no longer exists..
+        /// </summary>
+        public static string Menu_Profiles_NotFound {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.NotFound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The file could not be written: {0}.
+        /// </summary>
+        public static string Menu_Profiles_SaveFailed {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.SaveFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A profile named '{0}' already exists. Replace it?.
+        /// </summary>
+        public static string Menu_Profiles_Replace {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Replace", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The settings of '{0}' are now on the FastFlags page. Press Save to keep them..
+        /// </summary>
+        public static string Menu_Profiles_Applied {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Applied", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Delete the profile '{0}'?.
+        /// </summary>
+        public static string Menu_Profiles_DeleteConfirm {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.DeleteConfirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That file is not a Prismstrap profile, or it is too large..
+        /// </summary>
+        public static string Menu_Profiles_ImportFailed {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to   {0} setting(s) were left out because Roblox does not allow them or their value is not valid: {1}..
+        /// </summary>
+        public static string Menu_Profiles_ImportSkipped {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportSkipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Imported the profile '{0}' with {1} setting(s).{2}.
+        /// </summary>
+        public static string Menu_Profiles_ImportDone {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportDone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Diagnosis.
+        /// </summary>
+        public static string Menu_Doctor_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Checks the things that most often stop Roblox from starting, and builds a report you can paste into a bug report. Nothing is sent anywhere, and the report has no cookies, passwords or personal data..
+        /// </summary>
+        public static string Menu_Doctor_Description {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Run diagnosis.
+        /// </summary>
+        public static string Menu_Doctor_Run_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Run.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The basic checks run when you open this page. The button also tests the connection to Roblox's servers..
+        /// </summary>
+        public static string Menu_Doctor_Run_Note {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Run.Note", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Copy report.
+        /// </summary>
+        public static string Menu_Doctor_Copy_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Copy.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The report was copied. Paste it where you are asking for help..
+        /// </summary>
+        public static string Menu_Doctor_Copy_Done {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Copy.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reinstall Roblox.
+        /// </summary>
+        public static string Menu_Doctor_Repair_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Downloads Roblox again the next time you start it. Your settings, profiles and mods are kept. Use it if Roblox crashes or its files are damaged..
+        /// </summary>
+        public static string Menu_Doctor_Repair_Description {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reinstall.
+        /// </summary>
+        public static string Menu_Doctor_Repair_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox will be downloaded again the next time you start it..
+        /// </summary>
+        public static string Menu_Doctor_Repair_Done {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Open logs folder.
+        /// </summary>
+        public static string Menu_Doctor_Logs_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Logs.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Everything looks fine..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Ok {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Ok", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There are warnings to read..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Something may stop Roblox from working..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to OK.
+        /// </summary>
+        public static string Menu_Doctor_Status_Ok {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Ok", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Info.
+        /// </summary>
+        public static string Menu_Doctor_Status_Info {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Info", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Warning.
+        /// </summary>
+        public static string Menu_Doctor_Status_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Problem.
+        /// </summary>
+        public static string Menu_Doctor_Status_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Operating system.
+        /// </summary>
+        public static string Menu_Doctor_Check_Os_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Os.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 64-bit Windows.
+        /// </summary>
+        public static string Menu_Doctor_Check_Architecture_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Architecture.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .NET runtime.
+        /// </summary>
+        public static string Menu_Doctor_Check_Runtime_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Runtime.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to WebView2 runtime.
+        /// </summary>
+        public static string Menu_Doctor_Check_WebView2_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.WebView2.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Free disk space.
+        /// </summary>
+        public static string Menu_Doctor_Check_Disk_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Disk.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox installation.
+        /// </summary>
+        public static string Menu_Doctor_Check_Roblox_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Roblox.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Graphics adapter.
+        /// </summary>
+        public static string Menu_Doctor_Check_Graphics_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Graphics.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox servers.
+        /// </summary>
+        public static string Menu_Doctor_Check_Connection_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Connection.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox does not officially support Windows Server. It may not start, or may draw nothing. This is not a Prismstrap problem..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Os_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Os.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox needs Windows 10 or later..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Os_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Os.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap and Roblox need a 64-bit Windows..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Architecture_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Architecture.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Install the Microsoft Edge WebView2 Runtime. Some Roblox windows need it..
+        /// </summary>
+        public static string Menu_Doctor_Hint_WebView2_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.WebView2.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Free some space: Roblox needs several GB to install and to update..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Disk_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Disk.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There is almost no space left. Roblox cannot install or update until you free some..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Disk_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Disk.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox is downloaded the first time you start it..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Roblox_Info {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Roblox.Info", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No hardware graphics adapter was found. Roblox may not start, or may be very slow. Update the graphics drivers or use a PC with a graphics card..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Graphics_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Graphics.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap could not reach Roblox's servers. Check your internet, firewall and antivirus. status.roblox.com shows whether Roblox itself is down..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Connection_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Connection.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Network and privacy.
+        /// </summary>
+        public static string Menu_Privacy_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Every server Prismstrap connects to, and why. Nothing else is contacted, and nothing is sent for statistics or analytics. Roblox itself connects to Roblox as usual..
+        /// </summary>
+        public static string Menu_Privacy_Description {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Required.
+        /// </summary>
+        public static string Menu_Privacy_Required {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Required", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Stays on this computer.
+        /// </summary>
+        public static string Menu_Privacy_LocalOnly {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.LocalOnly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The list lives in the code (Models/NetworkInventory.cs), and the project's checks fail if a server is added without being listed here..
+        /// </summary>
+        public static string Menu_Privacy_Footer {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Footer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox downloads.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxDownloads_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxDownloads.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Downloads Roblox's game files from Roblox's own servers and checks them against Roblox's checksums..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxDownloads_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxDownloads.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox version.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxVersion_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxVersion.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Asks Roblox which version is the current one..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxVersion_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxVersion.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Game name and icon.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxGameInfo_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxGameInfo.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gets the name and icon of the game you are in, and your avatar if you chose to show it, from Roblox's public web pages. Used for Discord presence and game history. No login is sent..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxGameInfo_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxGameInfo.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap updates.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Updates_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Updates.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Looks for new versions on this project's GitHub page when it starts, or when you press the button, and downloads them only after checking their SHA-256..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Updates_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Updates.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Server location.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_ServerLocation_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.ServerLocation.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sends a game server's address to a third-party service (ipinfo.io) to show which city it is in. Off by default..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_ServerLocation_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.ServerLocation.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to News.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Newsfeed_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Newsfeed.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reads this project's news from its website. Off by default..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Newsfeed_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Newsfeed.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Discord presence.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Discord_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Discord.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shows what you are playing in the Discord app on this computer. It does not use the internet..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Discord_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Discord.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Motion.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Title {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reduced motion removes the sliding between pages. "Same as Windows" follows Windows' "Show animations" setting..
+        /// </summary>
+        public static string Menu_Appearance_Motion_Description {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Same as Windows.
+        /// </summary>
+        public static string Menu_Appearance_Motion_System {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.System", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reduced.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Reduced {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Reduced", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Full.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Full {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Full", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Interface size.
+        /// </summary>
+        public static string Menu_Appearance_Scale_Title {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Scale.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Makes the settings and dialogs larger. It applies to windows you open from now on. The loading screen does not change. Windows' high contrast mode is followed automatically..
+        /// </summary>
+        public static string Menu_Appearance_Scale_Description {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Scale.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Customization packs.
+        /// </summary>
+        public static string Menu_Mods_Packs_Title {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import a .zip with cursors, sounds, fonts or skyboxes. Every file goes through the same closed list as any other mod, nothing is ever overwritten, and the whole pack can be removed in one click..
+        /// </summary>
+        public static string Menu_Mods_Packs_Description {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import pack....
+        /// </summary>
+        public static string Menu_Mods_Packs_Import {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Import", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Customization pack (.zip).
+        /// </summary>
+        public static string Menu_Mods_Packs_FileFilter {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.FileFilter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Installed packs.
+        /// </summary>
+        public static string Menu_Mods_Packs_Installed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Installed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No packs installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_InstalledNone {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.InstalledNone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove pack.
+        /// </summary>
+        public static string Menu_Mods_Packs_Remove {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Remove", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to cursors.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Cursor {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Cursor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to sounds.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Sound {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Sound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to fonts.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Font {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Font", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to font families.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_FontFamily {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.FontFamily", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to skyboxes.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Skybox {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Skybox", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Install the pack "{0}"?  Files that can be installed: {1} ({2}). {3} Files that already exist in your mods folder are left as they are. The pack is applied the next time Roblox starts..
+        /// </summary>
+        public static string Menu_Mods_Packs_Confirm {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Confirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Files that will be ignored: {0}{1}.
+        /// </summary>
+        public static string Menu_Mods_Packs_ConfirmIgnored {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.ConfirmIgnored", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack "{0}" was installed: {1} files.{2}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Done {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to  {0} files already existed and were left untouched..
+        /// </summary>
+        public static string Menu_Mods_Packs_DoneSkipped {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.DoneSkipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove the pack "{0}"? Files you have changed since are kept..
+        /// </summary>
+        public static string Menu_Mods_Packs_RemoveConfirm {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.RemoveConfirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Removed {0} files.{1}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Removed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Removed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to  {0} files that you had changed were kept..
+        /// </summary>
+        public static string Menu_Mods_Packs_RemovedKept {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.RemovedKept", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That file is not a valid .zip..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NotZip {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NotZip", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack has more than {0} files..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooManyFiles {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooManyFiles", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack is too large (the limit is {0} MB once unpacked)..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooLarge {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooLarge", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack has no files that can be installed. Only cursors, sounds, fonts and skyboxes are accepted; FastFlags have their own page..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NothingAllowed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NothingAllowed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A pack called "{0}" is already installed. Remove it first..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_AlreadyInstalled {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.AlreadyInstalled", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You can have at most {0} packs installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooManyPacks {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooManyPacks", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Every file in the pack already exists in your mods folder, so nothing was installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NothingInstalled {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NothingInstalled", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack's name is not valid..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_InvalidName {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.InvalidName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack could not be read: {0}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_Read {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.Read", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Copy web invite link.
+        /// </summary>
+        public static string ContextMenu_CopyWebInvite {
+            get {
+                return ResourceManager.GetString("ContextMenu.CopyWebInvite", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Session summary.
+        /// </summary>
+        public static string Menu_Integrations_SessionSummary_Title {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.SessionSummary.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shows a note with how long you played when you leave a game. It only uses the join and leave times that are already kept on this computer; nothing is sent anywhere. Takes effect the next time Roblox starts..
+        /// </summary>
+        public static string Menu_Integrations_SessionSummary_Description {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.SessionSummary.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Session finished.
+        /// </summary>
+        public static string SessionSummary_Title {
+            get {
+                return ResourceManager.GetString("SessionSummary.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You played {0} for {1}..
+        /// </summary>
+        public static string SessionSummary_Text {
+            get {
+                return ResourceManager.GetString("SessionSummary.Text", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to a game.
+        /// </summary>
+        public static string SessionSummary_UnknownGame {
+            get {
+                return ResourceManager.GetString("SessionSummary.UnknownGame", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} min.
+        /// </summary>
+        public static string SessionSummary_Duration_Minutes {
+            get {
+                return ResourceManager.GetString("SessionSummary.Duration.Minutes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} h {1} min.
+        /// </summary>
+        public static string SessionSummary_Duration_HoursMinutes {
+            get {
+                return ResourceManager.GetString("SessionSummary.Duration.HoursMinutes", resourceCulture);
+            }
+        }
     }
 }

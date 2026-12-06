@@ -22,8 +22,20 @@
     <Compile Include="..\Prismstrap\Models\CacheCleaner.cs" Link="CacheCleaner.cs" />
     <Compile Include="..\Prismstrap\Models\UpdateChecker.cs" Link="UpdateChecker.cs" />
     <Compile Include="..\Prismstrap\Models\SettingsImporter.cs" Link="SettingsImporter.cs" />
+    <Compile Include="..\Prismstrap\Models\SettingsProfiles.cs" Link="SettingsProfiles.cs" />
+    <Compile Include="..\Prismstrap\Models\Diagnostics.cs" Link="Diagnostics.cs" />
+    <Compile Include="..\Prismstrap\Models\NetworkInventory.cs" Link="NetworkInventory.cs" />
+    <Compile Include="..\Prismstrap\Models\Accessibility.cs" Link="Accessibility.cs" />
+    <Compile Include="..\Prismstrap\Models\ModPacks.cs" Link="ModPacks.cs" />
+    <Compile Include="..\Prismstrap\Models\InviteLink.cs" Link="InviteLink.cs" />
+    <Compile Include="..\Prismstrap\Models\SessionSummary.cs" Link="SessionSummary.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GithubRelease.cs" Link="GithubRelease.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GitHubReleaseAsset.cs" Link="GitHubReleaseAsset.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the vectors that the invite page's own test (Scripts/Checks/join.test.js) also reads -->
+    <None Include="..\Scripts\Checks\invite-vectors.json" Link="invite-vectors.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

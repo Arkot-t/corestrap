@@ -38,6 +38,9 @@ namespace Prismstrap.UI
             if (_activityWatcher is not null && App.Settings.Prop.ShowServerDetails)
                 _activityWatcher.OnGameJoin += OnGameJoin;
 
+            if (_activityWatcher is not null && App.Settings.Prop.ShowSessionSummary)
+                _activityWatcher.OnGameLeave += OnGameLeave;
+
             _menuContainer = new(_watcher);
             _menuContainer.Show();
         }
@@ -87,6 +90,25 @@ namespace Prismstrap.UI
                 10,
                 (_, _) => _menuContainer.ShowServerInformationWindow()
             );
+        }
+
+        // the visit that just ended is the newest entry of the history; a note only ever uses times that are already kept here
+        public void OnGameLeave(object? sender, EventArgs e)
+        {
+            var visit = _activityWatcher?.History.FirstOrDefault();
+
+            if (visit is null || !SessionSummary.ShouldNotify(visit.TimeJoined, visit.TimeLeft))
+                return;
+
+            var (hours, minutes) = SessionSummary.Split(SessionSummary.Duration(visit.TimeJoined, visit.TimeLeft)!.Value);
+
+            string duration = hours > 0
+                ? String.Format(Strings.SessionSummary_Duration_HoursMinutes, hours, minutes)
+                : String.Format(Strings.SessionSummary_Duration_Minutes, minutes);
+
+            string game = visit.UniverseDetails?.Data?.Name ?? Strings.SessionSummary_UnknownGame;
+
+            ShowAlert(Strings.SessionSummary_Title, String.Format(Strings.SessionSummary_Text, game, duration), 8, null);
         }
         #endregion
 

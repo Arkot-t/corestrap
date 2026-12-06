@@ -1420,4 +1420,405 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Appearance.LoadingTheme.SameAsMenu" xml:space="preserve">
     <value>Same as the menu</value>
   </data>
+  <data name="Menu.Profiles.Title" xml:space="preserve">
+    <value>Profiles</value>
+  </data>
+  <data name="Menu.Profiles.Description" xml:space="preserve">
+    <value>Save sets of FastFlag settings and switch between them. A game can have its own profile: when Roblox starts for that game, Prismstrap uses it, and for any other game it goes back to your own settings.</value>
+  </data>
+  <data name="Menu.Profiles.FlagManagerOff" xml:space="preserve">
+    <value>The FastFlag manager is turned off on the FastFlags page, so profiles have no effect until you turn it on.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Title" xml:space="preserve">
+    <value>Save current settings as a profile</value>
+  </data>
+  <data name="Menu.Profiles.Save.Description" xml:space="preserve">
+    <value>Takes the FastFlags as they are now. Saving under a name that exists replaces that profile.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Button" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Menu.Profiles.Select.Title" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Menu.Profiles.Summary" xml:space="preserve">
+    <value>{0} settings · {1} games</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Title" xml:space="preserve">
+    <value>Use this profile</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Description" xml:space="preserve">
+    <value>Apply puts its settings on the FastFlags page; press Save to keep them. Export writes a file you can share.</value>
+  </data>
+  <data name="Menu.Profiles.Apply.Button" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Menu.Profiles.Export.Button" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Menu.Profiles.Delete.Button" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Menu.Profiles.Games.Title" xml:space="preserve">
+    <value>Games for this profile</value>
+  </data>
+  <data name="Menu.Profiles.Games.Description" xml:space="preserve">
+    <value>Type the number from a game's address (roblox.com/games/NUMBER/name). A game belongs to one profile at most.</value>
+  </data>
+  <data name="Menu.Profiles.AddGame.Button" xml:space="preserve">
+    <value>Add game</value>
+  </data>
+  <data name="Menu.Profiles.RemoveGame.Button" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Menu.Profiles.Import.Title" xml:space="preserve">
+    <value>Import a profile</value>
+  </data>
+  <data name="Menu.Profiles.Import.Description" xml:space="preserve">
+    <value>Reads a profile file somebody shared. Only the FastFlags Roblox allows are taken, and games are never imported.</value>
+  </data>
+  <data name="Menu.Profiles.Import.Button" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Menu.Profiles.FileFilter" xml:space="preserve">
+    <value>Prismstrap profile</value>
+  </data>
+  <data name="Menu.Profiles.ImportedName" xml:space="preserve">
+    <value>Imported</value>
+  </data>
+  <data name="Menu.Profiles.InvalidName" xml:space="preserve">
+    <value>The name must have 1 to {0} characters and cannot contain / \ : * ? " &lt; &gt; |.</value>
+  </data>
+  <data name="Menu.Profiles.LimitReached" xml:space="preserve">
+    <value>You can keep up to {0} profiles. Delete one first.</value>
+  </data>
+  <data name="Menu.Profiles.InvalidGame" xml:space="preserve">
+    <value>Type only the number from the game's address.</value>
+  </data>
+  <data name="Menu.Profiles.TooManyGames" xml:space="preserve">
+    <value>A profile can have up to {0} games.</value>
+  </data>
+  <data name="Menu.Profiles.NotFound" xml:space="preserve">
+    <value>That profile or game no longer exists.</value>
+  </data>
+  <data name="Menu.Profiles.SaveFailed" xml:space="preserve">
+    <value>The file could not be written: {0}</value>
+  </data>
+  <data name="Menu.Profiles.Replace" xml:space="preserve">
+    <value>A profile named '{0}' already exists. Replace it?</value>
+  </data>
+  <data name="Menu.Profiles.Applied" xml:space="preserve">
+    <value>The settings of '{0}' are now on the FastFlags page. Press Save to keep them.</value>
+  </data>
+  <data name="Menu.Profiles.DeleteConfirm" xml:space="preserve">
+    <value>Delete the profile '{0}'?</value>
+  </data>
+  <data name="Menu.Profiles.ImportFailed" xml:space="preserve">
+    <value>That file is not a Prismstrap profile, or it is too large.</value>
+  </data>
+  <data name="Menu.Profiles.ImportSkipped" xml:space="preserve">
+    <value>
+
+{0} setting(s) were left out because Roblox does not allow them or their value is not valid: {1}.</value>
+  </data>
+  <data name="Menu.Profiles.ImportDone" xml:space="preserve">
+    <value>Imported the profile '{0}' with {1} setting(s).{2}</value>
+  </data>
+  <data name="Menu.Doctor.Title" xml:space="preserve">
+    <value>Diagnosis</value>
+  </data>
+  <data name="Menu.Doctor.Description" xml:space="preserve">
+    <value>Checks the things that most often stop Roblox from starting, and builds a report you can paste into a bug report. Nothing is sent anywhere, and the report has no cookies, passwords or personal data.</value>
+  </data>
+  <data name="Menu.Doctor.Run.Button" xml:space="preserve">
+    <value>Run diagnosis</value>
+  </data>
+  <data name="Menu.Doctor.Run.Note" xml:space="preserve">
+    <value>The basic checks run when you open this page. The button also tests the connection to Roblox's servers.</value>
+  </data>
+  <data name="Menu.Doctor.Copy.Button" xml:space="preserve">
+    <value>Copy report</value>
+  </data>
+  <data name="Menu.Doctor.Copy.Done" xml:space="preserve">
+    <value>The report was copied. Paste it where you are asking for help.</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Title" xml:space="preserve">
+    <value>Reinstall Roblox</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Description" xml:space="preserve">
+    <value>Downloads Roblox again the next time you start it. Your settings, profiles and mods are kept. Use it if Roblox crashes or its files are damaged.</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Button" xml:space="preserve">
+    <value>Reinstall</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Done" xml:space="preserve">
+    <value>Roblox will be downloaded again the next time you start it.</value>
+  </data>
+  <data name="Menu.Doctor.Logs.Button" xml:space="preserve">
+    <value>Open logs folder</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Ok" xml:space="preserve">
+    <value>Everything looks fine.</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Warning" xml:space="preserve">
+    <value>There are warnings to read.</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Problem" xml:space="preserve">
+    <value>Something may stop Roblox from working.</value>
+  </data>
+  <data name="Menu.Doctor.Status.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Menu.Doctor.Status.Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Menu.Doctor.Status.Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Menu.Doctor.Status.Problem" xml:space="preserve">
+    <value>Problem</value>
+  </data>
+  <data name="Menu.Doctor.Check.Os.Title" xml:space="preserve">
+    <value>Operating system</value>
+  </data>
+  <data name="Menu.Doctor.Check.Architecture.Title" xml:space="preserve">
+    <value>64-bit Windows</value>
+  </data>
+  <data name="Menu.Doctor.Check.Runtime.Title" xml:space="preserve">
+    <value>.NET runtime</value>
+  </data>
+  <data name="Menu.Doctor.Check.WebView2.Title" xml:space="preserve">
+    <value>WebView2 runtime</value>
+  </data>
+  <data name="Menu.Doctor.Check.Disk.Title" xml:space="preserve">
+    <value>Free disk space</value>
+  </data>
+  <data name="Menu.Doctor.Check.Roblox.Title" xml:space="preserve">
+    <value>Roblox installation</value>
+  </data>
+  <data name="Menu.Doctor.Check.Graphics.Title" xml:space="preserve">
+    <value>Graphics adapter</value>
+  </data>
+  <data name="Menu.Doctor.Check.Connection.Title" xml:space="preserve">
+    <value>Roblox servers</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Os.Warning" xml:space="preserve">
+    <value>Roblox does not officially support Windows Server. It may not start, or may draw nothing. This is not a Prismstrap problem.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Os.Problem" xml:space="preserve">
+    <value>Roblox needs Windows 10 or later.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Architecture.Problem" xml:space="preserve">
+    <value>Prismstrap and Roblox need a 64-bit Windows.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.WebView2.Warning" xml:space="preserve">
+    <value>Install the Microsoft Edge WebView2 Runtime. Some Roblox windows need it.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Disk.Warning" xml:space="preserve">
+    <value>Free some space: Roblox needs several GB to install and to update.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Disk.Problem" xml:space="preserve">
+    <value>There is almost no space left. Roblox cannot install or update until you free some.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Roblox.Info" xml:space="preserve">
+    <value>Roblox is downloaded the first time you start it.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Graphics.Warning" xml:space="preserve">
+    <value>No hardware graphics adapter was found. Roblox may not start, or may be very slow. Update the graphics drivers or use a PC with a graphics card.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Connection.Problem" xml:space="preserve">
+    <value>Prismstrap could not reach Roblox's servers. Check your internet, firewall and antivirus. status.roblox.com shows whether Roblox itself is down.</value>
+  </data>
+  <data name="Menu.Privacy.Title" xml:space="preserve">
+    <value>Network and privacy</value>
+  </data>
+  <data name="Menu.Privacy.Description" xml:space="preserve">
+    <value>Every server Prismstrap connects to, and why. Nothing else is contacted, and nothing is sent for statistics or analytics. Roblox itself connects to Roblox as usual.</value>
+  </data>
+  <data name="Menu.Privacy.Required" xml:space="preserve">
+    <value>Required</value>
+  </data>
+  <data name="Menu.Privacy.LocalOnly" xml:space="preserve">
+    <value>Stays on this computer</value>
+  </data>
+  <data name="Menu.Privacy.Footer" xml:space="preserve">
+    <value>The list lives in the code (Models/NetworkInventory.cs), and the project's checks fail if a server is added without being listed here.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Title" xml:space="preserve">
+    <value>Roblox downloads</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Purpose" xml:space="preserve">
+    <value>Downloads Roblox's game files from Roblox's own servers and checks them against Roblox's checksums.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Title" xml:space="preserve">
+    <value>Roblox version</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Purpose" xml:space="preserve">
+    <value>Asks Roblox which version is the current one.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Title" xml:space="preserve">
+    <value>Game name and icon</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Purpose" xml:space="preserve">
+    <value>Gets the name and icon of the game you are in, and your avatar if you chose to show it, from Roblox's public web pages. Used for Discord presence and game history. No login is sent.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Title" xml:space="preserve">
+    <value>Prismstrap updates</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Purpose" xml:space="preserve">
+    <value>Looks for new versions on this project's GitHub page when it starts, or when you press the button, and downloads them only after checking their SHA-256.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Title" xml:space="preserve">
+    <value>Server location</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Purpose" xml:space="preserve">
+    <value>Sends a game server's address to a third-party service (ipinfo.io) to show which city it is in. Off by default.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Title" xml:space="preserve">
+    <value>News</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Purpose" xml:space="preserve">
+    <value>Reads this project's news from its website. Off by default.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Title" xml:space="preserve">
+    <value>Discord presence</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Purpose" xml:space="preserve">
+    <value>Shows what you are playing in the Discord app on this computer. It does not use the internet.</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Title" xml:space="preserve">
+    <value>Motion</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Description" xml:space="preserve">
+    <value>Reduced motion removes the sliding between pages. "Same as Windows" follows Windows' "Show animations" setting.</value>
+  </data>
+  <data name="Menu.Appearance.Motion.System" xml:space="preserve">
+    <value>Same as Windows</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Reduced" xml:space="preserve">
+    <value>Reduced</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Full" xml:space="preserve">
+    <value>Full</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Title" xml:space="preserve">
+    <value>Interface size</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Description" xml:space="preserve">
+    <value>Makes the settings and dialogs larger. It applies to windows you open from now on. The loading screen does not change. Windows' high contrast mode is followed automatically.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Title" xml:space="preserve">
+    <value>Customization packs</value>
+  </data>
+  <data name="Menu.Mods.Packs.Description" xml:space="preserve">
+    <value>Import a .zip with cursors, sounds, fonts or skyboxes. Every file goes through the same closed list as any other mod, nothing is ever overwritten, and the whole pack can be removed in one click.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Import" xml:space="preserve">
+    <value>Import pack...</value>
+  </data>
+  <data name="Menu.Mods.Packs.FileFilter" xml:space="preserve">
+    <value>Customization pack (.zip)</value>
+  </data>
+  <data name="Menu.Mods.Packs.Installed" xml:space="preserve">
+    <value>Installed packs</value>
+  </data>
+  <data name="Menu.Mods.Packs.InstalledNone" xml:space="preserve">
+    <value>No packs installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Remove" xml:space="preserve">
+    <value>Remove pack</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Cursor" xml:space="preserve">
+    <value>cursors</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Sound" xml:space="preserve">
+    <value>sounds</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Font" xml:space="preserve">
+    <value>fonts</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.FontFamily" xml:space="preserve">
+    <value>font families</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Skybox" xml:space="preserve">
+    <value>skyboxes</value>
+  </data>
+  <data name="Menu.Mods.Packs.Confirm" xml:space="preserve">
+    <value>Install the pack "{0}"?
+
+Files that can be installed: {1} ({2}).
+{3}
+Files that already exist in your mods folder are left as they are. The pack is applied the next time Roblox starts.</value>
+  </data>
+  <data name="Menu.Mods.Packs.ConfirmIgnored" xml:space="preserve">
+    <value>Files that will be ignored: {0}{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.Done" xml:space="preserve">
+    <value>The pack "{0}" was installed: {1} files.{2}</value>
+  </data>
+  <data name="Menu.Mods.Packs.DoneSkipped" xml:space="preserve">
+    <value>
+{0} files already existed and were left untouched.</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemoveConfirm" xml:space="preserve">
+    <value>Remove the pack "{0}"? Files you have changed since are kept.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Removed" xml:space="preserve">
+    <value>Removed {0} files.{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemovedKept" xml:space="preserve">
+    <value>
+{0} files that you had changed were kept.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NotZip" xml:space="preserve">
+    <value>That file is not a valid .zip.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyFiles" xml:space="preserve">
+    <value>The pack has more than {0} files.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooLarge" xml:space="preserve">
+    <value>The pack is too large (the limit is {0} MB once unpacked).</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingAllowed" xml:space="preserve">
+    <value>The pack has no files that can be installed. Only cursors, sounds, fonts and skyboxes are accepted; FastFlags have their own page.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.AlreadyInstalled" xml:space="preserve">
+    <value>A pack called "{0}" is already installed. Remove it first.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyPacks" xml:space="preserve">
+    <value>You can have at most {0} packs installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingInstalled" xml:space="preserve">
+    <value>Every file in the pack already exists in your mods folder, so nothing was installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.InvalidName" xml:space="preserve">
+    <value>The pack's name is not valid.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.Read" xml:space="preserve">
+    <value>The pack could not be read: {0}</value>
+  </data>
+  <data name="ContextMenu.CopyWebInvite" xml:space="preserve">
+    <value>Copy web invite link</value>
+  </data>
+  <data name="Menu.Integrations.SessionSummary.Title" xml:space="preserve">
+    <value>Session summary</value>
+  </data>
+  <data name="Menu.Integrations.SessionSummary.Description" xml:space="preserve">
+    <value>Shows a note with how long you played when you leave a game. It only uses the join and leave times that are already kept on this computer; nothing is sent anywhere. Takes effect the next time Roblox starts.</value>
+  </data>
+  <data name="SessionSummary.Title" xml:space="preserve">
+    <value>Session finished</value>
+  </data>
+  <data name="SessionSummary.Text" xml:space="preserve">
+    <value>You played {0} for {1}.</value>
+  </data>
+  <data name="SessionSummary.UnknownGame" xml:space="preserve">
+    <value>a game</value>
+  </data>
+  <data name="SessionSummary.Duration.Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="SessionSummary.Duration.HoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
 </root>

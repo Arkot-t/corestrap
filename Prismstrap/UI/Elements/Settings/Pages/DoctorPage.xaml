@@ -1,0 +1,62 @@
+<ui:UiPage x:Class="Prismstrap.UI.Elements.Settings.Pages.DoctorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      xmlns:controls="clr-namespace:Prismstrap.UI.Elements.Controls"
+      xmlns:models="clr-namespace:Prismstrap.UI.ViewModels.Settings"
+      xmlns:resources="clr-namespace:Prismstrap.Resources"
+      d:DataContext="{d:DesignInstance Type=models:DoctorViewModel}"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="800"
+      Title="DoctorPage"
+      Loaded="Page_Loaded"
+      Scrollable="True">
+
+    <StackPanel Margin="0,0,14,14">
+        <TextBlock Margin="0,0,0,8" TextWrapping="Wrap" Text="{x:Static resources:Strings.Menu_Doctor_Description}" FontSize="14" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+
+        <controls:OptionControl 
+            Header="{Binding Summary}"
+            Description="{x:Static resources:Strings.Menu_Doctor_Run_Note}">
+            <StackPanel Orientation="Horizontal">
+                <ui:Button MinWidth="100" Margin="0,0,8,0" Icon="Stethoscope20" Content="{x:Static resources:Strings.Menu_Doctor_Run_Button}" Command="{Binding RunCommand}" />
+                <ui:Button MinWidth="100" Icon="Copy16" Content="{x:Static resources:Strings.Menu_Doctor_Copy_Button}" Command="{Binding CopyReportCommand}" />
+            </StackPanel>
+        </controls:OptionControl>
+
+        <ItemsControl Margin="0,4,0,8" ItemsSource="{Binding Checks}" Focusable="False">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="0,0,0,6" Padding="12,8" CornerRadius="4" Background="{DynamicResource ControlFillColorDefaultBrush}">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="28" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Grid.Column="0" FontSize="16" VerticalAlignment="Top" Text="{Binding Glyph}" Foreground="{Binding StatusBrush}" AutomationProperties.Name="{Binding StatusText}" />
+                            <StackPanel Grid.Column="1">
+                                <TextBlock FontSize="14" FontWeight="SemiBold" Text="{Binding Title}" />
+                                <TextBlock FontSize="12" TextWrapping="Wrap" Text="{Binding Detail}" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+                                <TextBlock FontSize="12" TextWrapping="Wrap" Margin="0,4,0,0" Text="{Binding Hint}" Visibility="{Binding HintVisibility}" />
+                            </StackPanel>
+                            <TextBlock Grid.Column="2" FontSize="12" Margin="12,0,0,0" VerticalAlignment="Top" Text="{Binding StatusText}" Foreground="{Binding StatusBrush}" />
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Doctor_Repair_Title}"
+            Description="{x:Static resources:Strings.Menu_Doctor_Repair_Description}">
+            <ui:Button MinWidth="100" Icon="ArrowRepeatAll16" Content="{x:Static resources:Strings.Menu_Doctor_Repair_Button}" Command="{Binding RepairCommand}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl Header="{x:Static resources:Strings.Menu_Doctor_Logs_Button}">
+            <ui:Button MinWidth="100" Icon="FolderOpen16" Content="{x:Static resources:Strings.Menu_Doctor_Logs_Button}" Command="{Binding OpenLogsCommand}" />
+        </controls:OptionControl>
+    </StackPanel>
+</ui:UiPage>

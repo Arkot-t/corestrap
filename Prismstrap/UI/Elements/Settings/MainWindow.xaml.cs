@@ -16,6 +16,11 @@ namespace Prismstrap.UI.Elements.Settings
     {
         private Models.Persistable.WindowState _state => App.State.Prop.SettingsWindow;
 
+        // the size is remembered as it is at 100%, so that changing the interface size does not make the window grow every time
+        private readonly double _openedScale;
+
+        protected override bool ScaleWindowSize => false;
+
         public MainWindow(bool showAlreadyRunningWarning)
         {
             var viewModel = new MainWindowViewModel();
@@ -28,6 +33,11 @@ namespace Prismstrap.UI.Elements.Settings
             InitializeComponent();
 
             App.Logger.WriteLine("MainWindow", "Initializing settings window");
+
+            if (ReduceMotion)
+                RootNavigation.TransitionType = Wpf.Ui.Animations.TransitionType.None;
+
+            _openedScale = UiScaleFactor;
 
             if (showAlreadyRunningWarning)
                 ShowAlreadyRunningSnackbar();
@@ -55,6 +65,9 @@ namespace Prismstrap.UI.Elements.Settings
                 this.Left = _state.Left;
                 this.Top = _state.Top;
             }
+
+            if (_openedScale > 1.0)
+                GrowWindow(_openedScale);
         }
 
         private async void ShowAlreadyRunningSnackbar()
@@ -89,8 +102,8 @@ namespace Prismstrap.UI.Elements.Settings
                     e.Cancel = true;
             }
             
-            _state.Width = this.Width;
-            _state.Height = this.Height;
+            _state.Width = this.Width / _openedScale;
+            _state.Height = this.Height / _openedScale;
 
             _state.Top = this.Top;
             _state.Left = this.Left;

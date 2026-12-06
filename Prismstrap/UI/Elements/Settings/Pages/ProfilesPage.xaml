@@ -1,0 +1,85 @@
+<ui:UiPage x:Class="Prismstrap.UI.Elements.Settings.Pages.ProfilesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      xmlns:controls="clr-namespace:Prismstrap.UI.Elements.Controls"
+      xmlns:models="clr-namespace:Prismstrap.UI.ViewModels.Settings"
+      xmlns:resources="clr-namespace:Prismstrap.Resources"
+      d:DataContext="{d:DesignInstance Type=models:ProfilesViewModel}"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="800"
+      Title="ProfilesPage"
+      Scrollable="True">
+
+    <StackPanel Margin="0,0,14,14">
+        <TextBlock Margin="0,0,0,8" TextWrapping="Wrap" Text="{x:Static resources:Strings.Menu_Profiles_Description}" FontSize="14" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+
+        <!-- profiles only change the FastFlags file, so they do nothing while the FastFlag manager is off -->
+        <TextBlock Margin="0,0,0,8" TextWrapping="Wrap" Text="{x:Static resources:Strings.Menu_Profiles_FlagManagerOff}" Foreground="{DynamicResource TextFillColorPrimaryBrush}">
+            <TextBlock.Style>
+                <Style TargetType="TextBlock">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding FlagManagerEnabled}" Value="False">
+                            <Setter Property="Visibility" Value="Visible" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </TextBlock.Style>
+        </TextBlock>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Profiles_Save_Title}"
+            Description="{x:Static resources:Strings.Menu_Profiles_Save_Description}">
+            <StackPanel Orientation="Horizontal">
+                <TextBox MinWidth="180" MaxLength="40" Margin="0,0,8,0" VerticalContentAlignment="Center"
+                         AutomationProperties.Name="{x:Static resources:Strings.Menu_Profiles_Save_Title}"
+                         Text="{Binding NewProfileName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                <ui:Button MinWidth="100" Icon="Save20" Content="{x:Static resources:Strings.Menu_Profiles_Save_Button}" Command="{Binding SaveCurrentCommand}" />
+            </StackPanel>
+        </controls:OptionControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Profiles_Select_Title}"
+            Description="{Binding Summary}">
+            <ComboBox MinWidth="200" ItemsSource="{Binding ProfileNames}" SelectedItem="{Binding SelectedProfile, Mode=TwoWay}"
+                      AutomationProperties.Name="{x:Static resources:Strings.Menu_Profiles_Select_Title}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Profiles_Actions_Title}"
+            Description="{x:Static resources:Strings.Menu_Profiles_Actions_Description}">
+            <StackPanel Orientation="Horizontal">
+                <ui:Button MinWidth="90" Margin="0,0,8,0" IsEnabled="{Binding HasSelection}" Icon="Checkmark16" Content="{x:Static resources:Strings.Menu_Profiles_Apply_Button}" Command="{Binding ApplyCommand}" />
+                <ui:Button MinWidth="90" Margin="0,0,8,0" IsEnabled="{Binding HasSelection}" Icon="ArrowUpload16" Content="{x:Static resources:Strings.Menu_Profiles_Export_Button}" Command="{Binding ExportCommand}" />
+                <ui:Button MinWidth="90" IsEnabled="{Binding HasSelection}" Icon="Delete16" Content="{x:Static resources:Strings.Menu_Profiles_Delete_Button}" Command="{Binding DeleteCommand}" />
+            </StackPanel>
+        </controls:OptionControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Profiles_Games_Title}"
+            Description="{x:Static resources:Strings.Menu_Profiles_Games_Description}">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                    <TextBox MinWidth="140" MaxLength="19" Margin="0,0,8,0" VerticalContentAlignment="Center" IsEnabled="{Binding HasSelection}"
+                             AutomationProperties.Name="{x:Static resources:Strings.Menu_Profiles_Games_Title}"
+                             Text="{Binding NewGameText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                    <ui:Button MinWidth="100" IsEnabled="{Binding HasSelection}" Icon="Add16" Content="{x:Static resources:Strings.Menu_Profiles_AddGame_Button}" Command="{Binding AddGameCommand}" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <ComboBox MinWidth="140" Margin="0,0,8,0" IsEnabled="{Binding HasSelection}" ItemsSource="{Binding Games}" SelectedItem="{Binding SelectedGame, Mode=TwoWay}"
+                              AutomationProperties.Name="{x:Static resources:Strings.Menu_Profiles_Games_Title}" />
+                    <ui:Button MinWidth="100" IsEnabled="{Binding HasSelection}" Icon="Dismiss16" Content="{x:Static resources:Strings.Menu_Profiles_RemoveGame_Button}" Command="{Binding RemoveGameCommand}" />
+                </StackPanel>
+            </StackPanel>
+        </controls:OptionControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Profiles_Import_Title}"
+            Description="{x:Static resources:Strings.Menu_Profiles_Import_Description}">
+            <ui:Button MinWidth="100" Icon="ArrowDownload16" Content="{x:Static resources:Strings.Menu_Profiles_Import_Button}" Command="{Binding ImportCommand}" />
+        </controls:OptionControl>
+    </StackPanel>
+</ui:UiPage>

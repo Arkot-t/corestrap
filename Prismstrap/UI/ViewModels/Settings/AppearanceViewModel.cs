@@ -85,6 +85,26 @@ namespace Prismstrap.UI.ViewModels.Settings
             set => App.Settings.Prop.LoadingTheme = value; // takes effect the next time the loading screen opens
         }
 
+        public IEnumerable<MotionPreference> MotionPreferences { get; } = Enum.GetValues(typeof(MotionPreference)).Cast<MotionPreference>();
+
+        public MotionPreference Motion
+        {
+            get => App.Settings.Prop.Motion;
+            set => App.Settings.Prop.Motion = value; // takes effect the next time the settings window opens
+        }
+
+        public IEnumerable<string> UiScales { get; } = Models.AccessibilityLogic.ScaleSteps.Select(step => $"{step}%").ToList();
+
+        public string SelectedUiScale
+        {
+            get => $"{Models.AccessibilityLogic.NormalizeScale(App.Settings.Prop.UiScalePercent)}%";
+            set
+            {
+                if (int.TryParse(value.TrimEnd('%'), out int percent))
+                    App.Settings.Prop.UiScalePercent = Models.AccessibilityLogic.NormalizeScale(percent); // applies to windows opened from now on
+            }
+        }
+
         public static List<string> Languages => Locale.GetLanguages();
 
         public string SelectedLanguage 

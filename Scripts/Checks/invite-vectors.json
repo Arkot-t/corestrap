@@ -1,0 +1,78 @@
+{
+  "comment": "Shared by Prismstrap.Tests/InviteLinkTests.cs (builds the fragment) and Scripts/Checks/join.test.js (parses it into a roblox:// link).",
+  "valid": [
+    {
+      "placeId": 1234567890,
+      "gameInstanceId": "0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+      "launchData": null,
+      "fragment": "placeId=1234567890&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+      "deeplink": "roblox://experiences/start?placeId=1234567890&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10"
+    },
+    {
+      "placeId": 1,
+      "gameInstanceId": "0B7D7A3C-5C6A-4E2E-9A11-3F6D2B9C8E10",
+      "launchData": null,
+      "fragment": "placeId=1&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+      "deeplink": "roblox://experiences/start?placeId=1&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10"
+    },
+    {
+      "placeId": 999999999999999999,
+      "gameInstanceId": "0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+      "launchData": "{\"team\":\"red\"}",
+      "fragment": "placeId=999999999999999999&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&launchData=%7B%22team%22%3A%22red%22%7D",
+      "deeplink": "roblox://experiences/start?placeId=999999999999999999&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&launchData=%7B%22team%22%3A%22red%22%7D"
+    },
+    {
+      "placeId": 42,
+      "gameInstanceId": "0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+      "launchData": "a b+c&d=e#f!'()*",
+      "fragment": "placeId=42&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&launchData=a%20b%2Bc%26d%3De%23f%21%27%28%29%2A",
+      "deeplink": "roblox://experiences/start?placeId=42&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&launchData=a%20b%2Bc%26d%3De%23f%21%27%28%29%2A"
+    }
+  ],
+  "parseOnly": [
+    {
+      "comment": "an address without a server code is still an invite to the game",
+      "fragment": "#placeId=77",
+      "deeplink": "roblox://experiences/start?placeId=77"
+    },
+    {
+      "comment": "anything but the three known values is dropped, so nothing can be smuggled into the link",
+      "fragment": "placeId=5&accessCode=secret&roblox-player=x&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&browserTrackerId=1",
+      "deeplink": "roblox://experiences/start?placeId=5&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10"
+    },
+    {
+      "comment": "empty launch data is left out",
+      "fragment": "placeId=5&launchData=",
+      "deeplink": "roblox://experiences/start?placeId=5"
+    }
+  ],
+  "invalidFragments": [
+    "",
+    "#",
+    "gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10",
+    "placeId=",
+    "placeId=abc",
+    "placeId=0",
+    "placeId=-1",
+    "placeId=01",
+    "placeId=1.5",
+    "placeId=1e5",
+    "placeId=%201",
+    "placeId=1000000000000000000",
+    "placeId=12345678901234567890",
+    "placeId=1&placeId=2",
+    "placeId=1%26accessCode%3Dsecret",
+    "placeId=1%0D%0ALocation:x",
+    "placeId=1&gameInstanceId=",
+    "placeId=1&gameInstanceId=notaguid",
+    "placeId=1&gameInstanceId=0b7d7a3c5c6a4e2e9a113f6d2b9c8e10",
+    "placeId=1&gameInstanceId={0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10}",
+    "placeId=1&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e1g",
+    "placeId=1&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e10&gameInstanceId=0b7d7a3c-5c6a-4e2e-9a11-3f6d2b9c8e11",
+    "placeId=1&launchData=a&launchData=b",
+    "placeId=1&launchData=%00",
+    "placeId=1&launchData=%0A",
+    "placeId=1&launchData=a%7Fb"
+  ]
+}

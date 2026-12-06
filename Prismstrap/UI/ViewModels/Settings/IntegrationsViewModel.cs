@@ -72,11 +72,13 @@ namespace Prismstrap.UI.ViewModels.Settings
                 if (!value)
                 {
                     ShowServerDetailsEnabled = value;
+                    SessionSummaryEnabled = value;
                     DisableAppPatchEnabled = value;
                     DiscordActivityEnabled = value;
                     DiscordActivityJoinEnabled = value;
 
                     OnPropertyChanged(nameof(ShowServerDetailsEnabled));
+                    OnPropertyChanged(nameof(SessionSummaryEnabled));
                     OnPropertyChanged(nameof(DisableAppPatchEnabled));
                     OnPropertyChanged(nameof(DiscordActivityEnabled));
                     OnPropertyChanged(nameof(DiscordActivityJoinEnabled));
@@ -88,6 +90,12 @@ namespace Prismstrap.UI.ViewModels.Settings
         {
             get => App.Settings.Prop.ShowServerDetails;
             set => App.Settings.Prop.ShowServerDetails = value;
+        }
+
+        public bool SessionSummaryEnabled
+        {
+            get => App.Settings.Prop.ShowSessionSummary;
+            set => App.Settings.Prop.ShowSessionSummary = value;
         }
 
         public bool DiscordActivityEnabled

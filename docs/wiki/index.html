@@ -45,6 +45,13 @@
   <li><a href="#modding">Modding</a></li>
   <li><a href="#engine-settings">Engine settings (FastFlags)</a></li>
   <li><a href="#maintenance">Updates, cleaning and importing</a></li>
+  <li><a href="#profiles">Profiles</a></li>
+  <li><a href="#mod-packs">Customization packs</a></li>
+  <li><a href="#diagnosis">Diagnosis</a></li>
+  <li><a href="#network-and-privacy">Network and privacy</a></li>
+  <li><a href="#invite-links">Web invite links</a></li>
+  <li><a href="#accessibility">Accessibility</a></li>
+  <li><a href="#verify-download">Checking a download</a></li>
   <li><a href="#activity-tracking">Activity tracking</a></li>
   <li><a href="#server-location-hints">Server location</a></li>
   <li><a href="#discord-rich-presence">Discord Rich Presence</a></li>
@@ -108,6 +115,37 @@
 <p><strong>Import settings</strong> reads, without changing anything there, the configuration of Bloxstrap, Corestrap or Fishstrap if one is installed, and brings over a closed list: update and confirmation options, Discord and activity options, theme, loading screen style, language, and allowlisted FastFlags. It never brings custom integrations (they start programs), cookie access, or anything Prismstrap does not have. Your current files are copied to <code>.before-import</code> first.</p>
 <p><strong>Loading screen theme</strong> (Settings → Appearance) lets the window shown while Roblox starts be light or dark independently of the menu.</p>
 
+<h2 id="profiles">Profiles</h2>
+<p>A profile is a named set of engine settings, for example "Quality", "Performance" or "Laptop". Open <strong>Settings → Profiles</strong>, set your engine settings the way you want them, type a name and press Save. Applying a profile loads those settings into the editor; they are written when you press Save in the main window, like any other change.</p>
+<p>A profile can be tied to a game: add the game's number (the digits in its address, <code>roblox.com/games/<em>number</em>/name</code>) and that profile is applied automatically when you launch that game from a link. Nothing else changes: your own settings are restored when you open the settings window.</p>
+<p>Profiles can be exported to a file and imported again. An imported profile keeps only flags that are on Roblox's allowlist and have plain number or true/false values, and it never brings in a games list. Profiles only change the engine settings file, so they do nothing while the engine settings editor is turned off.</p>
+
+<h2 id="mod-packs">Customization packs</h2>
+<p>A pack is a <code>.zip</code> of cursors, sounds, fonts or skyboxes in the same folder layout as the <a href="#modding">modding</a> table. Press <strong>Import pack</strong> in Settings → Mods, choose the file, and Prismstrap shows what it contains and what it will ignore before installing anything. It checks every file against the same closed list as any other mod: path tricks, programs and files that are not what their extension says are refused, and a FastFlags file is never taken from a pack.</p>
+<p>Files that already exist in your mods folder are left exactly as they are. <strong>Remove pack</strong> deletes the files the pack installed, but keeps any you have replaced since. Packs take effect the next time Roblox starts.</p>
+
+<h2 id="diagnosis">Diagnosis</h2>
+<p>Settings → Diagnosis runs checks when it opens: Windows version and edition, free disk space, WebView2, the graphics adapter, and whether Roblox is installed. Pressing the button also tests the connection to Roblox, with one request to Roblox's version server. A server edition of Windows or a software-only graphics adapter (common on a virtual machine or a remote desktop) is shown as a warning, because Roblox may not run well there.</p>
+<p><strong>Copy report</strong> puts a text on the clipboard that is safe to paste in a help request: your Windows user name, computer name, e-mail addresses, numeric user ids, IP addresses, cookies and long tokens are removed before it is built. Look it over before you send it. <strong>Reinstall Roblox</strong> makes Prismstrap download the game files again the next time you launch.</p>
+
+<h2 id="network-and-privacy">Network and privacy</h2>
+<p>Settings → Network and privacy lists every server Prismstrap connects to and why, and which setting controls it. Nothing else is contacted and nothing is sent for statistics. The list is kept in the program's code, and the project's checks fail if a new server is added without being listed there.</p>
+
+<h2 id="invite-links">Web invite links</h2>
+<p>While you are in a public game, the tray icon's menu has <strong>Copy web invite link</strong>. The link opens a page on this site that checks it and offers a button to open the same server in Roblox. It is useful where a <code>roblox://</code> link cannot be clicked, such as in a chat. Private servers are not shared this way.</p>
+<p>The game and server are in the part of the address after the <code>#</code>, which a browser never sends to this site, so the site does not see who invited whom. The page only accepts a game number, a server code and short plain text; it contains no code that connects to anything, and it never opens Roblox by itself. Roblox decides whether you can join.</p>
+
+<h2 id="accessibility">Accessibility</h2>
+<p>In Settings → Appearance: <strong>Motion</strong> follows Windows' animation setting, or can be forced to reduced or full; reduced motion turns off the page transitions of the settings window. <strong>Interface size</strong> scales Prismstrap's windows to 100, 110, 125 or 150 percent and applies to windows opened afterwards. When Windows high-contrast mode is on, Prismstrap uses its colours. These settings change only Prismstrap's own windows, never the game.</p>
+<p>An optional <strong>session summary</strong> (Settings → Integrations, off by default) shows a note with how long you played when you leave a game. It uses only the join and leave times that activity tracking already keeps on your computer.</p>
+
+<h2 id="verify-download">Checking a download</h2>
+<p>Releases are not code-signed, so Windows SmartScreen warns the first time. To check that a file is the one this project built:</p>
+<ol>
+  <li>Compare its SHA-256 with the one in the release notes (or the <code>.sha256</code> file next to it). In PowerShell: <code>Get-FileHash .\Prismstrap-vX.Y.Z.exe -Algorithm SHA256</code>.</li>
+  <li>If you have the <a href="https://cli.github.com/">GitHub CLI</a>, run <code>gh attestation verify Prismstrap-vX.Y.Z.exe --repo Arkot-t/prismstrap</code>. It checks a signed statement of which workflow and commit built that exact file. It does not say the program is safe: for that, read the <a href="https://github.com/Arkot-t/prismstrap/blob/main/POLICY.md">policy</a> and the source.</li>
+</ol>
+
 <h2 id="activity-tracking">Activity tracking</h2>
 <p>When enabled, Prismstrap reads Roblox's own log files (read-only) to learn when you join or leave a game. Nothing is sent anywhere by this alone. Rich Presence, server location and the game history use it. It never reads Roblox's memory.</p>
 
@@ -131,7 +169,7 @@
 <p>Open Windows Settings → Apps → Installed apps, find Prismstrap and uninstall it. The uninstaller asks whether to keep your settings and mods. Prismstrap's files live in <code>%LocalAppData%\Prismstrap</code>. Uninstalling also gives Roblox's links (<code>roblox:</code>) back to Roblox's own launcher if it is still installed; if it is not, reinstall Roblox from roblox.com.</p>
 
 <h2 id="privacy-policy">Privacy</h2>
-<p>Prismstrap has no telemetry and no analytics endpoint. Data leaves your PC only for: downloads from Roblox's official hosts; update checks against this project's GitHub releases; and options you turn on and that are described in the interface (for example the server-location lookup above, or the optional newsfeed, which is off by default). Prismstrap never reads or stores your Roblox session cookie.</p>
+<p>Prismstrap has no telemetry and no analytics endpoint. Data leaves your PC only for: downloads from Roblox's official hosts; update checks against this project's GitHub releases; and options you turn on and that are described in the interface (for example the server-location lookup above, or the optional newsfeed, which is off by default). The full list is in <a href="#network-and-privacy">Network and privacy</a>. Prismstrap never reads or stores your Roblox session cookie.</p>
 
 </main>
 <footer>

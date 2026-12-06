@@ -34,24 +34,10 @@ namespace Prismstrap.Models
         {
             Title = item.Title;
             Date = item.PublishDate;
-            ThumbnailURL = item.Images?.First().AbsoluteUri;
+            // a post without a picture is normal: First() would throw on an empty list and the whole feed would fail to load
+            ThumbnailURL = item.Images?.FirstOrDefault()?.AbsoluteUri;
             PostURL = item.Uri?.AbsoluteUri;
         }
-
-#if DEBUG
-        public static List<NewsItem> MakeTestSet()
-        {
-            const string testImage = "https://images.wondershare.com/filmora/article-images/2021/importance-with-video-walls-1.jpg";
-            return new()
-            {
-                //new NewsItem("1 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                //new NewsItem("2 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("3 Teeeeeeeeeeeeeeeeessssssssssttttttttttttt", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("4 Test Test Test Test Test Test Test Test Test Test Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("5 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-            };
-        }
-#endif
     }
 }
 
