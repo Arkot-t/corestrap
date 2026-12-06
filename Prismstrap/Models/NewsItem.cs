@@ -37,21 +37,6 @@ namespace Prismstrap.Models
             ThumbnailURL = item.Images?.First().AbsoluteUri;
             PostURL = item.Uri?.AbsoluteUri;
         }
-
-#if DEBUG
-        public static List<NewsItem> MakeTestSet()
-        {
-            const string testImage = "https://images.wondershare.com/filmora/article-images/2021/importance-with-video-walls-1.jpg";
-            return new()
-            {
-                //new NewsItem("1 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                //new NewsItem("2 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("3 Teeeeeeeeeeeeeeeeessssssssssttttttttttttt", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("4 Test Test Test Test Test Test Test Test Test Test Test", DateTimeOffset.Now, testImage, "https://google.com"),
-                new NewsItem("5 Test", DateTimeOffset.Now, testImage, "https://google.com"),
-            };
-        }
-#endif
     }
 }
 

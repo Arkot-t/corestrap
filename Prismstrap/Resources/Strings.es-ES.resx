@@ -1663,4 +1663,61 @@ Se dejaron fuera {0} ajuste(s) porque Roblox no los permite o su valor no es vá
   <data name="Menu.Doctor.Hint.Connection.Problem" xml:space="preserve">
     <value>Prismstrap no pudo conectar con los servidores de Roblox. Revisa tu internet, el cortafuegos y el antivirus. status.roblox.com indica si Roblox está caído.</value>
   </data>
+  <data name="Menu.Privacy.Title" xml:space="preserve">
+    <value>Red y privacidad</value>
+  </data>
+  <data name="Menu.Privacy.Description" xml:space="preserve">
+    <value>Todos los servidores a los que se conecta Prismstrap y para qué. No se contacta ningún otro, y no se envía nada para estadísticas ni analítica. Roblox, por su parte, se conecta a Roblox como siempre.</value>
+  </data>
+  <data name="Menu.Privacy.Required" xml:space="preserve">
+    <value>Necesario</value>
+  </data>
+  <data name="Menu.Privacy.LocalOnly" xml:space="preserve">
+    <value>Se queda en este equipo</value>
+  </data>
+  <data name="Menu.Privacy.Footer" xml:space="preserve">
+    <value>La lista está en el código (Models/NetworkInventory.cs), y las comprobaciones del proyecto fallan si se añade un servidor sin listarlo aquí.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Title" xml:space="preserve">
+    <value>Descargas de Roblox</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Purpose" xml:space="preserve">
+    <value>Descarga los archivos del juego desde los servidores de Roblox y los comprueba con las sumas de verificación de Roblox.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Title" xml:space="preserve">
+    <value>Versión de Roblox</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Purpose" xml:space="preserve">
+    <value>Pregunta a Roblox cuál es la versión actual.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Title" xml:space="preserve">
+    <value>Nombre e icono del juego</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Purpose" xml:space="preserve">
+    <value>Obtiene el nombre y el icono del juego en el que estás, y tu avatar si elegiste mostrarlo, de las páginas web públicas de Roblox. Se usa para Discord y el historial de partidas. No se envía ningún inicio de sesión.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Title" xml:space="preserve">
+    <value>Actualizaciones de Prismstrap</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Purpose" xml:space="preserve">
+    <value>Busca versiones nuevas en la página de GitHub del proyecto al arrancar o cuando pulsas el botón, y las descarga solo después de comprobar su SHA-256.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Title" xml:space="preserve">
+    <value>Ubicación del servidor</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Purpose" xml:space="preserve">
+    <value>Envía la dirección de un servidor de juego a un servicio de terceros (ipinfo.io) para mostrar en qué ciudad está. Desactivado por defecto.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Title" xml:space="preserve">
+    <value>Noticias</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Purpose" xml:space="preserve">
+    <value>Lee las noticias del proyecto desde su web. Desactivado por defecto.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Title" xml:space="preserve">
+    <value>Presencia en Discord</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Purpose" xml:space="preserve">
+    <value>Muestra lo que juegas en la aplicación de Discord de este equipo. No usa internet.</value>
+  </data>
 </root>

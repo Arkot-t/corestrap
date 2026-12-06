@@ -10,7 +10,10 @@ Fails (exit code 1) when the code base:
   3. declares raw P/Invoke (DllImport / LibraryImport) - native calls must go through the
      reviewed CsWin32 allowlist - or COM interop outside the reviewed files.
   4. mentions names that must not appear in this product (the upstream launchers' names and Roblox's
-     anti-cheat vendor), outside the few places where credit or a license requires them.
+     anti-cheat vendor), outside the few places where credit or a license requires them;
+  5. writes a FastFlag by name that is not on Roblox's allowlist;
+  6. contains a server name that is neither in the network inventory (Prismstrap/Models/NetworkInventory.cs,
+     which the settings page shows) nor on the short list of addresses that are only shown as links.
 
 Standard library only. Run it with:  python3 -I Scripts/Policy/check_policy.py
 Prove the guard itself works:        python3 -I Scripts/Policy/check_policy.py --self-test
@@ -30,6 +33,11 @@ SKIP_DIRS = {".git", "bin", "obj", "wpfui", "node_modules"}
 
 # COM interop is allowed only in these reviewed files (paths relative to the repository root, '/' separated).
 COMIMPORT_ALLOWED_SUFFIXES = ("UI/Utility/TaskbarProgress.cs",)
+
+# The diagnosis report removes session cookies from the text it copies, so its sanitizer and the tests of it have to name the
+# cookie. They never read one. The exception covers only the cookie rule, in only these two files.
+COOKIE_REDACTION_FILES = ("Prismstrap/Models/Diagnostics.cs", "Prismstrap.Tests/DiagnosticsTests.cs")
+COOKIE_RULE_WHY = "touches the Roblox session cookie"
 
 # (regex, why). These match source text in *.cs files.
 FORBIDDEN = [
@@ -70,7 +78,7 @@ FORBIDDEN = [
      "synthesises or captures input (macros, keyloggers)"),
     # --- credentials ---------------------------------------------------------------------------
     (r"ROBLOSECURITY|RobloxCookies|\.ROBLOSECURITY",
-     "touches the Roblox session cookie"),
+     COOKIE_RULE_WHY),
     (r"\bProtectedData\b",
      "decrypts DPAPI-protected data (cookie stores)"),
     # --- raw native interop must go through the CsWin32 allowlist ------------------------------
@@ -204,6 +212,8 @@ def check_sources(root):
         for number, line in enumerate(clean.splitlines(), 1):
             for rx, why in compiled:
                 match = rx.search(line)
+                if match and why == COOKIE_RULE_WHY and path_rel in COOKIE_REDACTION_FILES:
+                    continue
                 if match:
                     problems.append(f"{path_rel}:{number}: '{match.group(0)}' - {why}")
             if COMIMPORT.search(line) and not path_rel.endswith(COMIMPORT_ALLOWED_SUFFIXES):
@@ -255,11 +265,45 @@ def check_fast_flags(root):
     return problems
 
 
+HOST_LITERAL = re.compile(r"https?://([A-Za-z0-9.-]+)")
+INVENTORY_HOST = re.compile(r'"([a-z0-9][a-z0-9.-]*\.[a-z]{2,})"')
+NETWORK_INVENTORY = "Prismstrap/Models/NetworkInventory.cs"
+
+# Addresses that appear in the code only as a link the person can open, or as text, and that Prismstrap never requests.
+# Anything that is requested belongs in the network inventory instead. Changing this list is a privacy change: it needs review.
+LINK_ONLY_HOSTS = {
+    "devforum.roblox.com",    # the source of the FastFlag allowlist, shown as a reference
+    "status.roblox.com",      # linked from the "Roblox is down" message
+    "www.roblox.com",         # the game page that a Discord presence button opens, and a default inside Roblox's own settings file
+    "support.microsoft.com",  # linked from a message about Windows
+}
+
+
+def check_network_hosts(root):
+    """Every server name in the code must be in the network inventory, so a new connection cannot slip in unlisted."""
+    problems = []
+    inventory_path = os.path.join(root, *NETWORK_INVENTORY.split("/"))
+    if not os.path.isfile(inventory_path):
+        return problems
+    known = set(INVENTORY_HOST.findall(read_text(inventory_path))) | LINK_ONLY_HOSTS
+    for path in iter_files(root, ".cs"):
+        path_rel = rel(path)
+        if path_rel == NETWORK_INVENTORY or "/Prismstrap.Tests/" in "/" + path_rel:
+            continue
+        for number, line in enumerate(strip_comments(read_text(path)).splitlines(), 1):
+            for host in HOST_LITERAL.findall(line):
+                if host.lower().rstrip(".") not in known:
+                    problems.append(f"{path_rel}:{number}: server '{host}' is not in the network inventory ({NETWORK_INVENTORY}) "
+                                    "- list what it is for there, so the settings page shows it, or add it to LINK_ONLY_HOSTS if it is only a link")
+    return problems
+
+
 def run(root, allowed):
     problems, found_native = check_native_methods(root, allowed)
     problems += check_sources(root)
     problems += check_branding(root)
     problems += check_fast_flags(root)
+    problems += check_network_hosts(root)
     return problems, found_native
 
 
@@ -279,15 +323,28 @@ def self_test():
                 "  [DllImport(\"kernel32\")] static extern int X();\n"
                 "}\n"
             )
+        os.makedirs(os.path.join(tmp, "Prismstrap", "Models"))
+        with open(os.path.join(tmp, "Prismstrap", "Models", "NetworkInventory.cs"), "w") as handle:
+            handle.write('class Inv { string[] H = { "listed.example.org" }; }\n')
+        with open(os.path.join(tmp, "Proj", "Net.cs"), "w") as handle:
+            handle.write(
+                "class Net {\n"
+                "  // https://commented.example.net/ is only a comment\n"
+                "  string A = \"https://listed.example.org/ok\";\n"
+                "  string B = \"https://tracker.example.net/collect\";\n"
+                "  string C = \"https://www.roblox.com/games/1\";\n"
+                "}\n"
+            )
         with open(os.path.join(tmp, "Proj", "Page.xaml"), "w") as handle:
             handle.write('<TextBlock Text="Welcome to Bloxstrap" />\n<!-- credit: https://github.com/selvoxel/corestrap -->\n')
         problems, _ = run(tmp, load_allowed())
         text = "\n".join(problems)
         expected = ["'WriteProcessMemory' is not in", "'.PriorityClass'", "ROBLOSECURITY", "DllImport",
                     "Process.GetProcesses(", "ROBLOX_singletonMutex", "RobloxCrashHandler", ".MainWindowTitle",
-                    "Page.xaml:1: 'Blox'"]
+                    "Page.xaml:1: 'Blox'", "server 'tracker.example.net' is not in the network inventory"]
         missing = [e for e in expected if e not in text]
-        if missing or "OpenProcess" in text or "Page.xaml:2" in text:
+        if (missing or "OpenProcess" in text or "Page.xaml:2" in text or "commented.example.net" in text
+                or "listed.example.org" in text or "www.roblox.com" in text):
             print("SELF-TEST FAILED. Missing detections: %s. Output was:\n%s" % (missing, text))
             return 1
         print("self-test ok: %d violations detected in the sample tree, comments ignored" % len(problems))

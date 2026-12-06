@@ -4266,5 +4266,176 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Doctor.Hint.Connection.Problem", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Network and privacy.
+        /// </summary>
+        public static string Menu_Privacy_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Every server Prismstrap connects to, and why. Nothing else is contacted, and nothing is sent for statistics or analytics. Roblox itself connects to Roblox as usual..
+        /// </summary>
+        public static string Menu_Privacy_Description {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Required.
+        /// </summary>
+        public static string Menu_Privacy_Required {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Required", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Stays on this computer.
+        /// </summary>
+        public static string Menu_Privacy_LocalOnly {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.LocalOnly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The list lives in the code (Models/NetworkInventory.cs), and the project's checks fail if a server is added without being listed here..
+        /// </summary>
+        public static string Menu_Privacy_Footer {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Footer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox downloads.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxDownloads_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxDownloads.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Downloads Roblox's game files from Roblox's own servers and checks them against Roblox's checksums..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxDownloads_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxDownloads.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox version.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxVersion_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxVersion.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Asks Roblox which version is the current one..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxVersion_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxVersion.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Game name and icon.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxGameInfo_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxGameInfo.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gets the name and icon of the game you are in, and your avatar if you chose to show it, from Roblox's public web pages. Used for Discord presence and game history. No login is sent..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_RobloxGameInfo_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.RobloxGameInfo.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap updates.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Updates_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Updates.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Looks for new versions on this project's GitHub page when it starts, or when you press the button, and downloads them only after checking their SHA-256..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Updates_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Updates.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Server location.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_ServerLocation_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.ServerLocation.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sends a game server's address to a third-party service (ipinfo.io) to show which city it is in. Off by default..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_ServerLocation_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.ServerLocation.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to News.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Newsfeed_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Newsfeed.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reads this project's news from its website. Off by default..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Newsfeed_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Newsfeed.Purpose", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Discord presence.
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Discord_Title {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Discord.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shows what you are playing in the Discord app on this computer. It does not use the internet..
+        /// </summary>
+        public static string Menu_Privacy_Endpoint_Discord_Purpose {
+            get {
+                return ResourceManager.GetString("Menu.Privacy.Endpoint.Discord.Purpose", resourceCulture);
+            }
+        }
     }
 }

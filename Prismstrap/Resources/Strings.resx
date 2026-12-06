@@ -1629,4 +1629,61 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Doctor.Hint.Connection.Problem" xml:space="preserve">
     <value>Prismstrap could not reach Roblox's servers. Check your internet, firewall and antivirus. status.roblox.com shows whether Roblox itself is down.</value>
   </data>
+  <data name="Menu.Privacy.Title" xml:space="preserve">
+    <value>Network and privacy</value>
+  </data>
+  <data name="Menu.Privacy.Description" xml:space="preserve">
+    <value>Every server Prismstrap connects to, and why. Nothing else is contacted, and nothing is sent for statistics or analytics. Roblox itself connects to Roblox as usual.</value>
+  </data>
+  <data name="Menu.Privacy.Required" xml:space="preserve">
+    <value>Required</value>
+  </data>
+  <data name="Menu.Privacy.LocalOnly" xml:space="preserve">
+    <value>Stays on this computer</value>
+  </data>
+  <data name="Menu.Privacy.Footer" xml:space="preserve">
+    <value>The list lives in the code (Models/NetworkInventory.cs), and the project's checks fail if a server is added without being listed here.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Title" xml:space="preserve">
+    <value>Roblox downloads</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxDownloads.Purpose" xml:space="preserve">
+    <value>Downloads Roblox's game files from Roblox's own servers and checks them against Roblox's checksums.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Title" xml:space="preserve">
+    <value>Roblox version</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxVersion.Purpose" xml:space="preserve">
+    <value>Asks Roblox which version is the current one.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Title" xml:space="preserve">
+    <value>Game name and icon</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.RobloxGameInfo.Purpose" xml:space="preserve">
+    <value>Gets the name and icon of the game you are in, and your avatar if you chose to show it, from Roblox's public web pages. Used for Discord presence and game history. No login is sent.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Title" xml:space="preserve">
+    <value>Prismstrap updates</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Updates.Purpose" xml:space="preserve">
+    <value>Looks for new versions on this project's GitHub page when it starts, or when you press the button, and downloads them only after checking their SHA-256.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Title" xml:space="preserve">
+    <value>Server location</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.ServerLocation.Purpose" xml:space="preserve">
+    <value>Sends a game server's address to a third-party service (ipinfo.io) to show which city it is in. Off by default.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Title" xml:space="preserve">
+    <value>News</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Newsfeed.Purpose" xml:space="preserve">
+    <value>Reads this project's news from its website. Off by default.</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Title" xml:space="preserve">
+    <value>Discord presence</value>
+  </data>
+  <data name="Menu.Privacy.Endpoint.Discord.Purpose" xml:space="preserve">
+    <value>Shows what you are playing in the Discord app on this computer. It does not use the internet.</value>
+  </data>
 </root>
