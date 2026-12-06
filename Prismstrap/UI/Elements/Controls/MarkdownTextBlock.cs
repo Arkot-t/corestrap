@@ -113,7 +113,9 @@ namespace Prismstrap.UI.Elements.Controls
 
             markdownTextBlock.Inlines.Clear();
 
-            var lastBlock = document.Last();
+            // an empty text (a description that is blank until something is chosen, for example) has no blocks at all:
+            // Last() would throw and take the whole page down with it while its XAML loads
+            var lastBlock = document.LastOrDefault();
 
             // matt was evidently very tired on the night he was first writing this
             // https://github.com/selvoxel/corestrap/blob/289b9dec77cf35b2cc6504019bc9c7701626be1f/Prismstrap/UI/Elements/Controls/MarkdownTextBlock.cs#L111
