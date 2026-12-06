@@ -1524,4 +1524,109 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Profiles.ImportDone" xml:space="preserve">
     <value>Imported the profile '{0}' with {1} setting(s).{2}</value>
   </data>
+  <data name="Menu.Doctor.Title" xml:space="preserve">
+    <value>Diagnosis</value>
+  </data>
+  <data name="Menu.Doctor.Description" xml:space="preserve">
+    <value>Checks the things that most often stop Roblox from starting, and builds a report you can paste into a bug report. Nothing is sent anywhere, and the report has no cookies, passwords or personal data.</value>
+  </data>
+  <data name="Menu.Doctor.Run.Button" xml:space="preserve">
+    <value>Run diagnosis</value>
+  </data>
+  <data name="Menu.Doctor.Run.Note" xml:space="preserve">
+    <value>The basic checks run when you open this page. The button also tests the connection to Roblox's servers.</value>
+  </data>
+  <data name="Menu.Doctor.Copy.Button" xml:space="preserve">
+    <value>Copy report</value>
+  </data>
+  <data name="Menu.Doctor.Copy.Done" xml:space="preserve">
+    <value>The report was copied. Paste it where you are asking for help.</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Title" xml:space="preserve">
+    <value>Reinstall Roblox</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Description" xml:space="preserve">
+    <value>Downloads Roblox again the next time you start it. Your settings, profiles and mods are kept. Use it if Roblox crashes or its files are damaged.</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Button" xml:space="preserve">
+    <value>Reinstall</value>
+  </data>
+  <data name="Menu.Doctor.Repair.Done" xml:space="preserve">
+    <value>Roblox will be downloaded again the next time you start it.</value>
+  </data>
+  <data name="Menu.Doctor.Logs.Button" xml:space="preserve">
+    <value>Open logs folder</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Ok" xml:space="preserve">
+    <value>Everything looks fine.</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Warning" xml:space="preserve">
+    <value>There are warnings to read.</value>
+  </data>
+  <data name="Menu.Doctor.Summary.Problem" xml:space="preserve">
+    <value>Something may stop Roblox from working.</value>
+  </data>
+  <data name="Menu.Doctor.Status.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Menu.Doctor.Status.Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Menu.Doctor.Status.Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Menu.Doctor.Status.Problem" xml:space="preserve">
+    <value>Problem</value>
+  </data>
+  <data name="Menu.Doctor.Check.Os.Title" xml:space="preserve">
+    <value>Operating system</value>
+  </data>
+  <data name="Menu.Doctor.Check.Architecture.Title" xml:space="preserve">
+    <value>64-bit Windows</value>
+  </data>
+  <data name="Menu.Doctor.Check.Runtime.Title" xml:space="preserve">
+    <value>.NET runtime</value>
+  </data>
+  <data name="Menu.Doctor.Check.WebView2.Title" xml:space="preserve">
+    <value>WebView2 runtime</value>
+  </data>
+  <data name="Menu.Doctor.Check.Disk.Title" xml:space="preserve">
+    <value>Free disk space</value>
+  </data>
+  <data name="Menu.Doctor.Check.Roblox.Title" xml:space="preserve">
+    <value>Roblox installation</value>
+  </data>
+  <data name="Menu.Doctor.Check.Graphics.Title" xml:space="preserve">
+    <value>Graphics adapter</value>
+  </data>
+  <data name="Menu.Doctor.Check.Connection.Title" xml:space="preserve">
+    <value>Roblox servers</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Os.Warning" xml:space="preserve">
+    <value>Roblox does not officially support Windows Server. It may not start, or may draw nothing. This is not a Prismstrap problem.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Os.Problem" xml:space="preserve">
+    <value>Roblox needs Windows 10 or later.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Architecture.Problem" xml:space="preserve">
+    <value>Prismstrap and Roblox need a 64-bit Windows.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.WebView2.Warning" xml:space="preserve">
+    <value>Install the Microsoft Edge WebView2 Runtime. Some Roblox windows need it.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Disk.Warning" xml:space="preserve">
+    <value>Free some space: Roblox needs several GB to install and to update.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Disk.Problem" xml:space="preserve">
+    <value>There is almost no space left. Roblox cannot install or update until you free some.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Roblox.Info" xml:space="preserve">
+    <value>Roblox is downloaded the first time you start it.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Graphics.Warning" xml:space="preserve">
+    <value>No hardware graphics adapter was found. Roblox may not start, or may be very slow. Update the graphics drivers or use a PC with a graphics card.</value>
+  </data>
+  <data name="Menu.Doctor.Hint.Connection.Problem" xml:space="preserve">
+    <value>Prismstrap could not reach Roblox's servers. Check your internet, firewall and antivirus. status.roblox.com shows whether Roblox itself is down.</value>
+  </data>
 </root>

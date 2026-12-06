@@ -3951,5 +3951,320 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Profiles.ImportDone", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Diagnosis.
+        /// </summary>
+        public static string Menu_Doctor_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Checks the things that most often stop Roblox from starting, and builds a report you can paste into a bug report. Nothing is sent anywhere, and the report has no cookies, passwords or personal data..
+        /// </summary>
+        public static string Menu_Doctor_Description {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Run diagnosis.
+        /// </summary>
+        public static string Menu_Doctor_Run_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Run.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The basic checks run when you open this page. The button also tests the connection to Roblox's servers..
+        /// </summary>
+        public static string Menu_Doctor_Run_Note {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Run.Note", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Copy report.
+        /// </summary>
+        public static string Menu_Doctor_Copy_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Copy.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The report was copied. Paste it where you are asking for help..
+        /// </summary>
+        public static string Menu_Doctor_Copy_Done {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Copy.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reinstall Roblox.
+        /// </summary>
+        public static string Menu_Doctor_Repair_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Downloads Roblox again the next time you start it. Your settings, profiles and mods are kept. Use it if Roblox crashes or its files are damaged..
+        /// </summary>
+        public static string Menu_Doctor_Repair_Description {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reinstall.
+        /// </summary>
+        public static string Menu_Doctor_Repair_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox will be downloaded again the next time you start it..
+        /// </summary>
+        public static string Menu_Doctor_Repair_Done {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Repair.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Open logs folder.
+        /// </summary>
+        public static string Menu_Doctor_Logs_Button {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Logs.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Everything looks fine..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Ok {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Ok", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There are warnings to read..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Something may stop Roblox from working..
+        /// </summary>
+        public static string Menu_Doctor_Summary_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Summary.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to OK.
+        /// </summary>
+        public static string Menu_Doctor_Status_Ok {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Ok", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Info.
+        /// </summary>
+        public static string Menu_Doctor_Status_Info {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Info", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Warning.
+        /// </summary>
+        public static string Menu_Doctor_Status_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Problem.
+        /// </summary>
+        public static string Menu_Doctor_Status_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Status.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Operating system.
+        /// </summary>
+        public static string Menu_Doctor_Check_Os_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Os.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 64-bit Windows.
+        /// </summary>
+        public static string Menu_Doctor_Check_Architecture_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Architecture.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .NET runtime.
+        /// </summary>
+        public static string Menu_Doctor_Check_Runtime_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Runtime.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to WebView2 runtime.
+        /// </summary>
+        public static string Menu_Doctor_Check_WebView2_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.WebView2.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Free disk space.
+        /// </summary>
+        public static string Menu_Doctor_Check_Disk_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Disk.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox installation.
+        /// </summary>
+        public static string Menu_Doctor_Check_Roblox_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Roblox.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Graphics adapter.
+        /// </summary>
+        public static string Menu_Doctor_Check_Graphics_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Graphics.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox servers.
+        /// </summary>
+        public static string Menu_Doctor_Check_Connection_Title {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Check.Connection.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox does not officially support Windows Server. It may not start, or may draw nothing. This is not a Prismstrap problem..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Os_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Os.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox needs Windows 10 or later..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Os_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Os.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap and Roblox need a 64-bit Windows..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Architecture_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Architecture.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Install the Microsoft Edge WebView2 Runtime. Some Roblox windows need it..
+        /// </summary>
+        public static string Menu_Doctor_Hint_WebView2_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.WebView2.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Free some space: Roblox needs several GB to install and to update..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Disk_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Disk.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There is almost no space left. Roblox cannot install or update until you free some..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Disk_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Disk.Problem", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roblox is downloaded the first time you start it..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Roblox_Info {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Roblox.Info", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No hardware graphics adapter was found. Roblox may not start, or may be very slow. Update the graphics drivers or use a PC with a graphics card..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Graphics_Warning {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Graphics.Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap could not reach Roblox's servers. Check your internet, firewall and antivirus. status.roblox.com shows whether Roblox itself is down..
+        /// </summary>
+        public static string Menu_Doctor_Hint_Connection_Problem {
+            get {
+                return ResourceManager.GetString("Menu.Doctor.Hint.Connection.Problem", resourceCulture);
+            }
+        }
     }
 }
