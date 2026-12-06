@@ -4437,5 +4437,68 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Privacy.Endpoint.Discord.Purpose", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Motion.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Title {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reduced motion removes the sliding between pages. "Same as Windows" follows Windows' "Show animations" setting..
+        /// </summary>
+        public static string Menu_Appearance_Motion_Description {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Same as Windows.
+        /// </summary>
+        public static string Menu_Appearance_Motion_System {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.System", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reduced.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Reduced {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Reduced", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Full.
+        /// </summary>
+        public static string Menu_Appearance_Motion_Full {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Motion.Full", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Interface size.
+        /// </summary>
+        public static string Menu_Appearance_Scale_Title {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Scale.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Makes the settings and dialogs larger. It applies to windows you open from now on. The loading screen does not change. Windows' high contrast mode is followed automatically..
+        /// </summary>
+        public static string Menu_Appearance_Scale_Description {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.Scale.Description", resourceCulture);
+            }
+        }
     }
 }

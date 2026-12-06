@@ -1686,4 +1686,25 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Privacy.Endpoint.Discord.Purpose" xml:space="preserve">
     <value>Shows what you are playing in the Discord app on this computer. It does not use the internet.</value>
   </data>
+  <data name="Menu.Appearance.Motion.Title" xml:space="preserve">
+    <value>Motion</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Description" xml:space="preserve">
+    <value>Reduced motion removes the sliding between pages. "Same as Windows" follows Windows' "Show animations" setting.</value>
+  </data>
+  <data name="Menu.Appearance.Motion.System" xml:space="preserve">
+    <value>Same as Windows</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Reduced" xml:space="preserve">
+    <value>Reduced</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Full" xml:space="preserve">
+    <value>Full</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Title" xml:space="preserve">
+    <value>Interface size</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Description" xml:space="preserve">
+    <value>Makes the settings and dialogs larger. It applies to windows you open from now on. The loading screen does not change. Windows' high contrast mode is followed automatically.</value>
+  </data>
 </root>

@@ -23,6 +23,10 @@ namespace Prismstrap.Models.Persistable
         public string? SelectedCustomTheme { get; set; } = null;
         public bool ShowNewsfeed { get; set; } = false;
 
+        // accessibility
+        public MotionPreference Motion { get; set; } = MotionPreference.System;
+        public int UiScalePercent { get; set; } = 100; // one of AccessibilityLogic.ScaleSteps
+
         // integration configuration
         public bool EnableActivityTracking { get; set; } = true;
         public bool UseDiscordRichPresence { get; set; } = true;

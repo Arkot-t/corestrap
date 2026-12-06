@@ -1720,4 +1720,25 @@ Se dejaron fuera {0} ajuste(s) porque Roblox no los permite o su valor no es vá
   <data name="Menu.Privacy.Endpoint.Discord.Purpose" xml:space="preserve">
     <value>Muestra lo que juegas en la aplicación de Discord de este equipo. No usa internet.</value>
   </data>
+  <data name="Menu.Appearance.Motion.Title" xml:space="preserve">
+    <value>Movimiento</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Description" xml:space="preserve">
+    <value>El movimiento reducido quita el deslizamiento entre páginas. «Igual que Windows» sigue el ajuste de Windows «Mostrar animaciones».</value>
+  </data>
+  <data name="Menu.Appearance.Motion.System" xml:space="preserve">
+    <value>Igual que Windows</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Reduced" xml:space="preserve">
+    <value>Reducido</value>
+  </data>
+  <data name="Menu.Appearance.Motion.Full" xml:space="preserve">
+    <value>Completo</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Title" xml:space="preserve">
+    <value>Tamaño de la interfaz</value>
+  </data>
+  <data name="Menu.Appearance.Scale.Description" xml:space="preserve">
+    <value>Hace más grandes los ajustes y los cuadros de diálogo. Se aplica a las ventanas que abras desde ahora. La pantalla de carga no cambia. El modo de alto contraste de Windows se sigue automáticamente.</value>
+  </data>
 </root>
