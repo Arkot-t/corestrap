@@ -79,11 +79,22 @@ and reading or touching other applications' windows.
 
 ## 6. Privacy
 
-No telemetry and no analytics endpoint exists in the code. Data leaves the machine only for downloads from Roblox's
-official hosts, update checks against this project's GitHub releases, and optional features described in the
-interface: Discord rich presence (on by default; it talks only to the Discord app on the same PC), the server location
-lookup through a third-party IP service (off by default), the newsfeed from this project's site (off by default), and
-emoji font downloads (checked against a known checksum).
+No telemetry and no analytics endpoint exists in the code. Data leaves the machine only for the servers below, and the
+interface (Settings > Network and privacy) shows the same list.
+
+| Servers | Why | Default |
+|---|---|---|
+| Roblox's download and version servers (`rbxcdn.com`, `clientsettingscdn.roblox.com` and the like) | Download Roblox's files, check their checksums, learn the current version. | Required |
+| Roblox's public web APIs (`games`, `thumbnails`, `users`) | Name and icon of the game being played, and the avatar if it is shown. No login is sent. | On with activity tracking |
+| This project's GitHub releases (`api.github.com`, `github.com`, release storage) | Look for updates; a download is installed only after its SHA-256 matches. | On, can be turned off |
+| `ipinfo.io` (third party) | Turn a game server's address into a city. The address is sent to it. | **Off** |
+| This project's site (`arkot-t.github.io`) | Read the news. | **Off** |
+| Discord | Rich presence talks to the Discord app on the same computer, not to the internet. | On (local only) |
+
+The complete list lives in `Prismstrap/Models/NetworkInventory.cs` and is the one the settings page shows. The policy
+guard fails the build when a C# source file contains a server name that is not in that list (or in the guard's short list
+of addresses that are only shown as links to open in a browser), so a new connection cannot be added without being listed
+here and reviewed. Customization packs, profiles, the diagnosis report and the session summary use no network at all.
 
 ## 7. Enforcement
 
@@ -93,12 +104,65 @@ emoji font downloads (checked against a known checksum).
   launchers or of Roblox's anti-cheat vendor appear outside the license and the credits. The one exception is the
   settings importer, which has to name the launchers whose configuration it reads (three source files and the one
   sentence on the import screen, listed in the guard); the anti-cheat vendor's name has no exception.
+- The guard also checks the network inventory described in section 6.
+- One narrow exception exists for the session cookie rule: the diagnosis report removes cookies and credentials from the log
+  text it copies, so its sanitizer has to name `.ROBLOSECURITY` to remove it. The guard allows that string in exactly two
+  files, `Prismstrap/Models/Diagnostics.cs` and its tests, and anywhere else it still fails the build.
+- Other checks run in CI: `Scripts/Checks/check_xaml.py` (every icon and text a window names exists, so a typo cannot crash
+  a window at run time), the invite page test (`Scripts/Checks/join.test.js`), the winget manifest tests, and the unit tests.
 - The guard is a safety net, not the policy. Reviewers apply this document.
 - Changes to this file and to `Scripts/Policy/` need code-owner review (see `.github/CODEOWNERS`).
 - To propose an exception, open an issue that says what is needed, why it is not a red-zone behaviour, and what published
   Roblox statement supports it. If accepted, this document and the allowlist change in the same pull request.
 
-## 8. Disclaimers
+## 9. Features added after the first review
+
+Each one was checked against sections 1 to 6 before it was added. The rules are part of the feature, not a promise.
+
+- **Settings profiles.** A profile is a set of FastFlags from the allowlist; nothing else. A profile can be tied to a game
+  by its place number, which comes from the launch link, and is applied by writing the FastFlags file before Roblox starts,
+  like any other setting. Importing a shared profile keeps only allowlisted flags with plain numeric or true/false values
+  and never imports the games list. The person's own flags are restored before the settings window opens.
+- **Diagnosis page.** Reads the Windows version, free disk space, the WebView2 version and the names of the display adapters from the
+  registry, read-only. The optional connection test is one request to Roblox's version endpoint, made when the person presses
+  the button. The report that can be copied has the log tail, the user name, machine name, e-mail addresses, numeric user
+  ids, IP addresses and long tokens removed. "Reinstall Roblox" sets Prismstrap's own flag to download the files again.
+- **Network and privacy page.** Shows the inventory in section 6.
+- **Customization packs.** A `.zip` of cursors, sounds, fonts and skyboxes goes through the same closed list as any mod
+  (section 4). Path tricks, executables and renamed programs are refused before anything is written, a FastFlags file is never
+  taken from a pack, a file that already exists is never overwritten, and removing a pack deletes only the files that are still
+  exactly as the pack installed them.
+- **Web invite links.** A static page on this project's site (`docs/join/`) turns a game number and server code into a
+  `roblox://experiences/start` link. Only a server of a public game is shared; private servers are not. The data is in the part
+  of the address after `#`, which browsers do not send to the site. The page has no network code, loads nothing from other
+  sites, accepts only a number, a GUID and short plain text, and never opens anything by itself.
+- **Accessibility.** Reduced motion, interface size and high-contrast support. They change only Prismstrap's own windows.
+- **Session summary.** Off by default. A local note with the length of the visit, from times the activity tracker already keeps.
+
+## 10. Distribution and verification
+
+- Releases are not code-signed, and Windows SmartScreen will warn. To make a download checkable anyway, each release ships
+  its SHA-256 next to the file (the updater verifies it too) and, when the build workflow can create it, a signed build
+  provenance attestation. It states which workflow and commit built that exact file; it does not say the program is safe.
+  To check one: `gh attestation verify Prismstrap-vX.Y.Z.exe --repo Arkot-t/prismstrap`.
+- `Scripts/Packaging/make_winget.py` writes a winget manifest for a release (the workflow stores it as a build artifact).
+  It is experimental and never submitted automatically: it has been checked against the schema's required fields by tests,
+  not installed through winget on a real machine. Submitting it to the winget community repository is a manual decision.
+
+## 11. Features we decided against
+
+Other launchers offer these. They are not here, and the reason is part of the record.
+
+| Feature | Where it exists | Why Prismstrap does not have it |
+|---|---|---|
+| RAM trimming | Nyxstrap | It acts on the Roblox process's memory (section 5). |
+| Disabling Roblox's crash handler | Nyxstrap | It interferes with Roblox's own reporting components (section 3, red zone). |
+| AI-generated FastFlags | Voidstrap | It would produce flags outside Roblox's allowlist, which the client ignores. |
+| Multiple instances | several | Decided out of scope (section 3). |
+| FPS cap through global settings | Fishstrap | It is not an allowlisted flag, and Roblox's position on editing those settings was not verified. Revisit if Roblox lists it. |
+| Server details from third-party community APIs | Fishstrap | A third-party service would see which server you are in. The one lookup we have is optional, listed, and off by default. |
+
+## 12. Disclaimers
 
 Prismstrap is provided as is, without warranty, under the MIT license (the original license notice is preserved in
 `LICENSE`). Roblox and its logos are trademarks of Roblox Corporation; the name is used here only to describe

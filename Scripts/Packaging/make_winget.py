@@ -6,8 +6,8 @@
 The three files (version, installer, default locale) are written to
 <out>/manifests/a/Arkot-t/Prismstrap/<version>/ in the layout of the winget-pkgs repository.
 
-This only writes files. Submitting them to winget-pkgs is a manual step done by the maintainer (see docs in POLICY.md,
-section 9). The manifest is experimental: it has been checked against the published schema's required fields by the
+This only writes files. Submitting them to winget-pkgs is a manual step done by the maintainer (see POLICY.md,
+section 10). The manifest is experimental: it has been checked against the published schema's required fields by the
 tests, not installed through winget on a real machine.
 
 Everything that goes into a file is validated first, so a mistyped version or a malformed checksum stops the script

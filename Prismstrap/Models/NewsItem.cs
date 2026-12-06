@@ -34,7 +34,8 @@ namespace Prismstrap.Models
         {
             Title = item.Title;
             Date = item.PublishDate;
-            ThumbnailURL = item.Images?.First().AbsoluteUri;
+            // a post without a picture is normal: First() would throw on an empty list and the whole feed would fail to load
+            ThumbnailURL = item.Images?.FirstOrDefault()?.AbsoluteUri;
             PostURL = item.Uri?.AbsoluteUri;
         }
     }
