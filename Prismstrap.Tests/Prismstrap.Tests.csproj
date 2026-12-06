@@ -26,6 +26,7 @@
     <Compile Include="..\Prismstrap\Models\Diagnostics.cs" Link="Diagnostics.cs" />
     <Compile Include="..\Prismstrap\Models\NetworkInventory.cs" Link="NetworkInventory.cs" />
     <Compile Include="..\Prismstrap\Models\Accessibility.cs" Link="Accessibility.cs" />
+    <Compile Include="..\Prismstrap\Models\ModPacks.cs" Link="ModPacks.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GithubRelease.cs" Link="GithubRelease.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GitHubReleaseAsset.cs" Link="GitHubReleaseAsset.cs" />
   </ItemGroup>

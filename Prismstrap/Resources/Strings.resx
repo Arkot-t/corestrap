@@ -1707,4 +1707,94 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Appearance.Scale.Description" xml:space="preserve">
     <value>Makes the settings and dialogs larger. It applies to windows you open from now on. The loading screen does not change. Windows' high contrast mode is followed automatically.</value>
   </data>
+  <data name="Menu.Mods.Packs.Title" xml:space="preserve">
+    <value>Customization packs</value>
+  </data>
+  <data name="Menu.Mods.Packs.Description" xml:space="preserve">
+    <value>Import a .zip with cursors, sounds, fonts or skyboxes. Every file goes through the same closed list as any other mod, nothing is ever overwritten, and the whole pack can be removed in one click.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Import" xml:space="preserve">
+    <value>Import pack...</value>
+  </data>
+  <data name="Menu.Mods.Packs.FileFilter" xml:space="preserve">
+    <value>Customization pack (.zip)</value>
+  </data>
+  <data name="Menu.Mods.Packs.Installed" xml:space="preserve">
+    <value>Installed packs</value>
+  </data>
+  <data name="Menu.Mods.Packs.InstalledNone" xml:space="preserve">
+    <value>No packs installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Remove" xml:space="preserve">
+    <value>Remove pack</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Cursor" xml:space="preserve">
+    <value>cursors</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Sound" xml:space="preserve">
+    <value>sounds</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Font" xml:space="preserve">
+    <value>fonts</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.FontFamily" xml:space="preserve">
+    <value>font families</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Skybox" xml:space="preserve">
+    <value>skyboxes</value>
+  </data>
+  <data name="Menu.Mods.Packs.Confirm" xml:space="preserve">
+    <value>Install the pack "{0}"?
+
+Files that can be installed: {1} ({2}).
+{3}
+Files that already exist in your mods folder are left as they are. The pack is applied the next time Roblox starts.</value>
+  </data>
+  <data name="Menu.Mods.Packs.ConfirmIgnored" xml:space="preserve">
+    <value>Files that will be ignored: {0}{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.Done" xml:space="preserve">
+    <value>The pack "{0}" was installed: {1} files.{2}</value>
+  </data>
+  <data name="Menu.Mods.Packs.DoneSkipped" xml:space="preserve">
+    <value>
+{0} files already existed and were left untouched.</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemoveConfirm" xml:space="preserve">
+    <value>Remove the pack "{0}"? Files you have changed since are kept.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Removed" xml:space="preserve">
+    <value>Removed {0} files.{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemovedKept" xml:space="preserve">
+    <value>
+{0} files that you had changed were kept.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NotZip" xml:space="preserve">
+    <value>That file is not a valid .zip.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyFiles" xml:space="preserve">
+    <value>The pack has more than {0} files.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooLarge" xml:space="preserve">
+    <value>The pack is too large (the limit is {0} MB once unpacked).</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingAllowed" xml:space="preserve">
+    <value>The pack has no files that can be installed. Only cursors, sounds, fonts and skyboxes are accepted; FastFlags have their own page.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.AlreadyInstalled" xml:space="preserve">
+    <value>A pack called "{0}" is already installed. Remove it first.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyPacks" xml:space="preserve">
+    <value>You can have at most {0} packs installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingInstalled" xml:space="preserve">
+    <value>Every file in the pack already exists in your mods folder, so nothing was installed.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.InvalidName" xml:space="preserve">
+    <value>The pack's name is not valid.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.Read" xml:space="preserve">
+    <value>The pack could not be read: {0}</value>
+  </data>
 </root>

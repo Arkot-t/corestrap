@@ -4500,5 +4500,257 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Appearance.Scale.Description", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Customization packs.
+        /// </summary>
+        public static string Menu_Mods_Packs_Title {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import a .zip with cursors, sounds, fonts or skyboxes. Every file goes through the same closed list as any other mod, nothing is ever overwritten, and the whole pack can be removed in one click..
+        /// </summary>
+        public static string Menu_Mods_Packs_Description {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import pack....
+        /// </summary>
+        public static string Menu_Mods_Packs_Import {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Import", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Customization pack (.zip).
+        /// </summary>
+        public static string Menu_Mods_Packs_FileFilter {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.FileFilter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Installed packs.
+        /// </summary>
+        public static string Menu_Mods_Packs_Installed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Installed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No packs installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_InstalledNone {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.InstalledNone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove pack.
+        /// </summary>
+        public static string Menu_Mods_Packs_Remove {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Remove", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to cursors.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Cursor {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Cursor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to sounds.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Sound {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Sound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to fonts.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Font {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Font", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to font families.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_FontFamily {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.FontFamily", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to skyboxes.
+        /// </summary>
+        public static string Menu_Mods_Packs_Category_Skybox {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Category.Skybox", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Install the pack "{0}"?  Files that can be installed: {1} ({2}). {3} Files that already exist in your mods folder are left as they are. The pack is applied the next time Roblox starts..
+        /// </summary>
+        public static string Menu_Mods_Packs_Confirm {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Confirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Files that will be ignored: {0}{1}.
+        /// </summary>
+        public static string Menu_Mods_Packs_ConfirmIgnored {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.ConfirmIgnored", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack "{0}" was installed: {1} files.{2}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Done {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Done", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to  {0} files already existed and were left untouched..
+        /// </summary>
+        public static string Menu_Mods_Packs_DoneSkipped {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.DoneSkipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove the pack "{0}"? Files you have changed since are kept..
+        /// </summary>
+        public static string Menu_Mods_Packs_RemoveConfirm {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.RemoveConfirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Removed {0} files.{1}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Removed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Removed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to  {0} files that you had changed were kept..
+        /// </summary>
+        public static string Menu_Mods_Packs_RemovedKept {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.RemovedKept", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That file is not a valid .zip..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NotZip {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NotZip", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack has more than {0} files..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooManyFiles {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooManyFiles", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack is too large (the limit is {0} MB once unpacked)..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooLarge {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooLarge", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack has no files that can be installed. Only cursors, sounds, fonts and skyboxes are accepted; FastFlags have their own page..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NothingAllowed {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NothingAllowed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A pack called "{0}" is already installed. Remove it first..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_AlreadyInstalled {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.AlreadyInstalled", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You can have at most {0} packs installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_TooManyPacks {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.TooManyPacks", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Every file in the pack already exists in your mods folder, so nothing was installed..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_NothingInstalled {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.NothingInstalled", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack's name is not valid..
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_InvalidName {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.InvalidName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The pack could not be read: {0}.
+        /// </summary>
+        public static string Menu_Mods_Packs_Error_Read {
+            get {
+                return ResourceManager.GetString("Menu.Mods.Packs.Error.Read", resourceCulture);
+            }
+        }
     }
 }

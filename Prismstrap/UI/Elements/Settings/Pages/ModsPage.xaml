@@ -48,6 +48,26 @@
             </ui:CardAction>
         </Grid>
 
+        <TextBlock Text="{x:Static resources:Strings.Menu_Mods_Packs_Title}" FontSize="20" FontWeight="Medium" Margin="0,16,0,0" />
+        <TextBlock Margin="0,4,0,8" TextWrapping="Wrap" Text="{x:Static resources:Strings.Menu_Mods_Packs_Description}" FontSize="12" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Mods_Packs_Import}">
+            <ui:Button MinWidth="160" Icon="FolderZip20" Content="{x:Static resources:Strings.Menu_Mods_Packs_Import}" Command="{Binding ImportPackCommand}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Mods_Packs_Installed}">
+            <StackPanel>
+                <TextBlock Text="{x:Static resources:Strings.Menu_Mods_Packs_InstalledNone}" Visibility="{Binding NoPacksVisibility, Mode=OneWay}" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+                <StackPanel Orientation="Horizontal" Visibility="{Binding PacksVisibility, Mode=OneWay}">
+                    <ComboBox MinWidth="200" Margin="0,0,8,0" ItemsSource="{Binding InstalledPacks}" SelectedItem="{Binding SelectedPack, Mode=TwoWay}"
+                              AutomationProperties.Name="{x:Static resources:Strings.Menu_Mods_Packs_Installed}" />
+                    <ui:Button MinWidth="120" IsEnabled="{Binding HasSelectedPack}" Icon="Delete16" Content="{x:Static resources:Strings.Menu_Mods_Packs_Remove}" Command="{Binding RemovePackCommand}" />
+                </StackPanel>
+            </StackPanel>
+        </controls:OptionControl>
+
         <TextBlock Text="{x:Static resources:Strings.Common_Miscellaneous}" FontSize="20" FontWeight="Medium" Margin="0,16,0,0" />
 
         <controls:OptionControl 

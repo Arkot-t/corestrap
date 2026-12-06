@@ -1741,4 +1741,94 @@ Se dejaron fuera {0} ajuste(s) porque Roblox no los permite o su valor no es vá
   <data name="Menu.Appearance.Scale.Description" xml:space="preserve">
     <value>Hace más grandes los ajustes y los cuadros de diálogo. Se aplica a las ventanas que abras desde ahora. La pantalla de carga no cambia. El modo de alto contraste de Windows se sigue automáticamente.</value>
   </data>
+  <data name="Menu.Mods.Packs.Title" xml:space="preserve">
+    <value>Paquetes de personalización</value>
+  </data>
+  <data name="Menu.Mods.Packs.Description" xml:space="preserve">
+    <value>Importa un .zip con cursores, sonidos, fuentes o cielos. Cada archivo pasa por la misma lista cerrada que cualquier otro mod, nunca se sobrescribe nada, y el paquete entero se quita con un clic.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Import" xml:space="preserve">
+    <value>Importar paquete...</value>
+  </data>
+  <data name="Menu.Mods.Packs.FileFilter" xml:space="preserve">
+    <value>Paquete de personalización (.zip)</value>
+  </data>
+  <data name="Menu.Mods.Packs.Installed" xml:space="preserve">
+    <value>Paquetes instalados</value>
+  </data>
+  <data name="Menu.Mods.Packs.InstalledNone" xml:space="preserve">
+    <value>No hay paquetes instalados.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Remove" xml:space="preserve">
+    <value>Quitar paquete</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Cursor" xml:space="preserve">
+    <value>cursores</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Sound" xml:space="preserve">
+    <value>sonidos</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Font" xml:space="preserve">
+    <value>fuentes</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.FontFamily" xml:space="preserve">
+    <value>familias de fuentes</value>
+  </data>
+  <data name="Menu.Mods.Packs.Category.Skybox" xml:space="preserve">
+    <value>cielos</value>
+  </data>
+  <data name="Menu.Mods.Packs.Confirm" xml:space="preserve">
+    <value>¿Instalar el paquete "{0}"?
+
+Archivos que se pueden instalar: {1} ({2}).
+{3}
+Los archivos que ya existen en tu carpeta de mods se dejan como están. El paquete se aplica la próxima vez que se inicie Roblox.</value>
+  </data>
+  <data name="Menu.Mods.Packs.ConfirmIgnored" xml:space="preserve">
+    <value>Archivos que se ignorarán: {0}{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.Done" xml:space="preserve">
+    <value>El paquete "{0}" se instaló: {1} archivos.{2}</value>
+  </data>
+  <data name="Menu.Mods.Packs.DoneSkipped" xml:space="preserve">
+    <value>
+{0} archivos ya existían y no se tocaron.</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemoveConfirm" xml:space="preserve">
+    <value>¿Quitar el paquete "{0}"? Los archivos que hayas cambiado después se conservan.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Removed" xml:space="preserve">
+    <value>Se quitaron {0} archivos.{1}</value>
+  </data>
+  <data name="Menu.Mods.Packs.RemovedKept" xml:space="preserve">
+    <value>
+{0} archivos que habías cambiado se conservaron.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NotZip" xml:space="preserve">
+    <value>Ese archivo no es un .zip válido.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyFiles" xml:space="preserve">
+    <value>El paquete tiene más de {0} archivos.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooLarge" xml:space="preserve">
+    <value>El paquete es demasiado grande (el límite es {0} MB descomprimido).</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingAllowed" xml:space="preserve">
+    <value>El paquete no tiene archivos que se puedan instalar. Solo se aceptan cursores, sonidos, fuentes y cielos; los FastFlags tienen su propia página.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.AlreadyInstalled" xml:space="preserve">
+    <value>Ya hay un paquete llamado "{0}". Quítalo primero.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.TooManyPacks" xml:space="preserve">
+    <value>Puedes tener como máximo {0} paquetes instalados.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.NothingInstalled" xml:space="preserve">
+    <value>Todos los archivos del paquete ya existen en tu carpeta de mods, así que no se instaló nada.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.InvalidName" xml:space="preserve">
+    <value>El nombre del paquete no es válido.</value>
+  </data>
+  <data name="Menu.Mods.Packs.Error.Read" xml:space="preserve">
+    <value>No se pudo leer el paquete: {0}</value>
+  </data>
 </root>
