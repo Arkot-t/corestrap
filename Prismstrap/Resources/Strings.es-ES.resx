@@ -1834,4 +1834,25 @@ Los archivos que ya existen en tu carpeta de mods se dejan como están. El paque
   <data name="ContextMenu.CopyWebInvite" xml:space="preserve">
     <value>Copiar enlace de invitación web</value>
   </data>
+  <data name="Menu.Integrations.SessionSummary.Title" xml:space="preserve">
+    <value>Resumen de la sesión</value>
+  </data>
+  <data name="Menu.Integrations.SessionSummary.Description" xml:space="preserve">
+    <value>Muestra una nota con cuánto tiempo jugaste al salir de un juego. Solo usa las horas de entrada y salida que ya se guardan en este equipo; no se envía nada. Se aplica la próxima vez que se inicie Roblox.</value>
+  </data>
+  <data name="SessionSummary.Title" xml:space="preserve">
+    <value>Sesión terminada</value>
+  </data>
+  <data name="SessionSummary.Text" xml:space="preserve">
+    <value>Jugaste a {0} durante {1}.</value>
+  </data>
+  <data name="SessionSummary.UnknownGame" xml:space="preserve">
+    <value>un juego</value>
+  </data>
+  <data name="SessionSummary.Duration.Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="SessionSummary.Duration.HoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
 </root>

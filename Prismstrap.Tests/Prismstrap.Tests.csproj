@@ -28,6 +28,7 @@
     <Compile Include="..\Prismstrap\Models\Accessibility.cs" Link="Accessibility.cs" />
     <Compile Include="..\Prismstrap\Models\ModPacks.cs" Link="ModPacks.cs" />
     <Compile Include="..\Prismstrap\Models\InviteLink.cs" Link="InviteLink.cs" />
+    <Compile Include="..\Prismstrap\Models\SessionSummary.cs" Link="SessionSummary.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GithubRelease.cs" Link="GithubRelease.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GitHubReleaseAsset.cs" Link="GitHubReleaseAsset.cs" />
   </ItemGroup>

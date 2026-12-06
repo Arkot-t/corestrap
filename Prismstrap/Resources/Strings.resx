@@ -1800,4 +1800,25 @@ Files that already exist in your mods folder are left as they are. The pack is a
   <data name="ContextMenu.CopyWebInvite" xml:space="preserve">
     <value>Copy web invite link</value>
   </data>
+  <data name="Menu.Integrations.SessionSummary.Title" xml:space="preserve">
+    <value>Session summary</value>
+  </data>
+  <data name="Menu.Integrations.SessionSummary.Description" xml:space="preserve">
+    <value>Shows a note with how long you played when you leave a game. It only uses the join and leave times that are already kept on this computer; nothing is sent anywhere. Takes effect the next time Roblox starts.</value>
+  </data>
+  <data name="SessionSummary.Title" xml:space="preserve">
+    <value>Session finished</value>
+  </data>
+  <data name="SessionSummary.Text" xml:space="preserve">
+    <value>You played {0} for {1}.</value>
+  </data>
+  <data name="SessionSummary.UnknownGame" xml:space="preserve">
+    <value>a game</value>
+  </data>
+  <data name="SessionSummary.Duration.Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="SessionSummary.Duration.HoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
 </root>

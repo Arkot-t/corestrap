@@ -33,6 +33,7 @@ namespace Prismstrap.Models.Persistable
         public bool HideRPCButtons { get; set; } = true;
         public bool ShowAccountOnRichPresence { get; set; } = false;
         public bool ShowServerDetails { get; set; } = false;
+        public bool ShowSessionSummary { get; set; } = false; // a local note with the length of the visit when a game is left
         public ObservableCollection<CustomIntegration> CustomIntegrations { get; set; } = new();
 
         // mod preset configuration

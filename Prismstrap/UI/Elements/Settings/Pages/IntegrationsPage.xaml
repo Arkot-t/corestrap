@@ -34,6 +34,13 @@
         </controls:OptionControl>
 
         <controls:OptionControl 
+            Header="{x:Static resources:Strings.Menu_Integrations_SessionSummary_Title}" 
+            Description="{x:Static resources:Strings.Menu_Integrations_SessionSummary_Description}"
+            IsEnabled="{Binding InnerContent.IsChecked, ElementName=ActivityTrackingOption, Mode=OneWay}">
+            <ui:ToggleSwitch IsChecked="{Binding SessionSummaryEnabled, Mode=TwoWay}" />
+        </controls:OptionControl>
+
+        <controls:OptionControl 
             Header="{x:Static resources:Strings.Menu_Integrations_DesktopApp_Title}" 
             Description="{Binding Source={x:Static resources:Strings.Menu_Integrations_DesktopApp_Description}, Converter={StaticResource StringFormatConverter}, ConverterParameter='https://arkot-t.github.io/prismstrap/wiki/#dont-exit-to-desktop-app'}"
             HelpLink="https://arkot-t.github.io/prismstrap/wiki/#dont-exit-to-desktop-app"

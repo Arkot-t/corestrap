@@ -4761,5 +4761,68 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("ContextMenu.CopyWebInvite", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Session summary.
+        /// </summary>
+        public static string Menu_Integrations_SessionSummary_Title {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.SessionSummary.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shows a note with how long you played when you leave a game. It only uses the join and leave times that are already kept on this computer; nothing is sent anywhere. Takes effect the next time Roblox starts..
+        /// </summary>
+        public static string Menu_Integrations_SessionSummary_Description {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.SessionSummary.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Session finished.
+        /// </summary>
+        public static string SessionSummary_Title {
+            get {
+                return ResourceManager.GetString("SessionSummary.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You played {0} for {1}..
+        /// </summary>
+        public static string SessionSummary_Text {
+            get {
+                return ResourceManager.GetString("SessionSummary.Text", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to a game.
+        /// </summary>
+        public static string SessionSummary_UnknownGame {
+            get {
+                return ResourceManager.GetString("SessionSummary.UnknownGame", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} min.
+        /// </summary>
+        public static string SessionSummary_Duration_Minutes {
+            get {
+                return ResourceManager.GetString("SessionSummary.Duration.Minutes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} h {1} min.
+        /// </summary>
+        public static string SessionSummary_Duration_HoursMinutes {
+            get {
+                return ResourceManager.GetString("SessionSummary.Duration.HoursMinutes", resourceCulture);
+            }
+        }
     }
 }
