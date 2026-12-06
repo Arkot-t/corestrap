@@ -22,6 +22,7 @@
     <Compile Include="..\Prismstrap\Models\CacheCleaner.cs" Link="CacheCleaner.cs" />
     <Compile Include="..\Prismstrap\Models\UpdateChecker.cs" Link="UpdateChecker.cs" />
     <Compile Include="..\Prismstrap\Models\SettingsImporter.cs" Link="SettingsImporter.cs" />
+    <Compile Include="..\Prismstrap\Models\SettingsProfiles.cs" Link="SettingsProfiles.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GithubRelease.cs" Link="GithubRelease.cs" />
     <Compile Include="..\Prismstrap\Models\APIs\GitHub\GitHubReleaseAsset.cs" Link="GitHubReleaseAsset.cs" />
   </ItemGroup>

@@ -153,6 +153,21 @@ namespace Prismstrap
             return mapping.First().Key;
         }
 
+        /// <summary>
+        /// Replaces every flag with the given set, keeping only the ones on Roblox's allowlist. Used when a profile is applied.
+        /// The change is kept in memory until <see cref="Save"/> is called.
+        /// </summary>
+        public void ReplaceAll(IReadOnlyDictionary<string, string> flags)
+        {
+            var (allowed, _) = FastFlagAllowlist.Filter(flags.Select(pair => new KeyValuePair<string, object>(pair.Key, pair.Value)));
+
+            Prop = allowed;
+
+            // the same rule Load applies: the manual Alt+Enter fullscreen stays off
+            if (GetPreset("Rendering.ManualFullscreen") != "False")
+                SetPreset("Rendering.ManualFullscreen", "False");
+        }
+
         public override void Save()
         {
             // convert all flag values to strings before saving

@@ -3645,5 +3645,311 @@ namespace Prismstrap.Resources {
                 return ResourceManager.GetString("Menu.Appearance.LoadingTheme.SameAsMenu", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Profiles.
+        /// </summary>
+        public static string Menu_Profiles_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save sets of FastFlag settings and switch between them. A game can have its own profile: when Roblox starts for that game, Prismstrap uses it, and for any other game it goes back to your own settings..
+        /// </summary>
+        public static string Menu_Profiles_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The FastFlag manager is turned off on the FastFlags page, so profiles have no effect until you turn it on..
+        /// </summary>
+        public static string Menu_Profiles_FlagManagerOff {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.FlagManagerOff", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save current settings as a profile.
+        /// </summary>
+        public static string Menu_Profiles_Save_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Takes the FastFlags as they are now. Saving under a name that exists replaces that profile..
+        /// </summary>
+        public static string Menu_Profiles_Save_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save.
+        /// </summary>
+        public static string Menu_Profiles_Save_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Save.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Profile.
+        /// </summary>
+        public static string Menu_Profiles_Select_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Select.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} settings · {1} games.
+        /// </summary>
+        public static string Menu_Profiles_Summary {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Summary", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use this profile.
+        /// </summary>
+        public static string Menu_Profiles_Actions_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Actions.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Apply puts its settings on the FastFlags page; press Save to keep them. Export writes a file you can share..
+        /// </summary>
+        public static string Menu_Profiles_Actions_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Actions.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Apply.
+        /// </summary>
+        public static string Menu_Profiles_Apply_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Apply.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Export.
+        /// </summary>
+        public static string Menu_Profiles_Export_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Export.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Delete.
+        /// </summary>
+        public static string Menu_Profiles_Delete_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Delete.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Games for this profile.
+        /// </summary>
+        public static string Menu_Profiles_Games_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Games.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Type the number from a game's address (roblox.com/games/NUMBER/name). A game belongs to one profile at most..
+        /// </summary>
+        public static string Menu_Profiles_Games_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Games.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Add game.
+        /// </summary>
+        public static string Menu_Profiles_AddGame_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.AddGame.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove.
+        /// </summary>
+        public static string Menu_Profiles_RemoveGame_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.RemoveGame.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import a profile.
+        /// </summary>
+        public static string Menu_Profiles_Import_Title {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reads a profile file somebody shared. Only the FastFlags Roblox allows are taken, and games are never imported..
+        /// </summary>
+        public static string Menu_Profiles_Import_Description {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Import.
+        /// </summary>
+        public static string Menu_Profiles_Import_Button {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Import.Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prismstrap profile.
+        /// </summary>
+        public static string Menu_Profiles_FileFilter {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.FileFilter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Imported.
+        /// </summary>
+        public static string Menu_Profiles_ImportedName {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportedName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The name must have 1 to {0} characters and cannot contain / \ : * ? " &lt; &gt; |..
+        /// </summary>
+        public static string Menu_Profiles_InvalidName {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.InvalidName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You can keep up to {0} profiles. Delete one first..
+        /// </summary>
+        public static string Menu_Profiles_LimitReached {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.LimitReached", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Type only the number from the game's address..
+        /// </summary>
+        public static string Menu_Profiles_InvalidGame {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.InvalidGame", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A profile can have up to {0} games..
+        /// </summary>
+        public static string Menu_Profiles_TooManyGames {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.TooManyGames", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That profile or game no longer exists..
+        /// </summary>
+        public static string Menu_Profiles_NotFound {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.NotFound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The file could not be written: {0}.
+        /// </summary>
+        public static string Menu_Profiles_SaveFailed {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.SaveFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A profile named '{0}' already exists. Replace it?.
+        /// </summary>
+        public static string Menu_Profiles_Replace {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Replace", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The settings of '{0}' are now on the FastFlags page. Press Save to keep them..
+        /// </summary>
+        public static string Menu_Profiles_Applied {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.Applied", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Delete the profile '{0}'?.
+        /// </summary>
+        public static string Menu_Profiles_DeleteConfirm {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.DeleteConfirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That file is not a Prismstrap profile, or it is too large..
+        /// </summary>
+        public static string Menu_Profiles_ImportFailed {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to   {0} setting(s) were left out because Roblox does not allow them or their value is not valid: {1}..
+        /// </summary>
+        public static string Menu_Profiles_ImportSkipped {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportSkipped", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Imported the profile '{0}' with {1} setting(s).{2}.
+        /// </summary>
+        public static string Menu_Profiles_ImportDone {
+            get {
+                return ResourceManager.GetString("Menu.Profiles.ImportDone", resourceCulture);
+            }
+        }
     }
 }

@@ -1454,4 +1454,108 @@ Tus archivos anteriores se conservaron junto a los originales con la terminació
   <data name="Menu.Appearance.LoadingTheme.SameAsMenu" xml:space="preserve">
     <value>Igual que el menú</value>
   </data>
+  <data name="Menu.Profiles.Title" xml:space="preserve">
+    <value>Perfiles</value>
+  </data>
+  <data name="Menu.Profiles.Description" xml:space="preserve">
+    <value>Guarda conjuntos de ajustes de FastFlags y cambia entre ellos. Un juego puede tener su propio perfil: al abrir Roblox para ese juego, Prismstrap lo usa, y con cualquier otro vuelve a tus ajustes.</value>
+  </data>
+  <data name="Menu.Profiles.FlagManagerOff" xml:space="preserve">
+    <value>El gestor de FastFlags está desactivado en la página FastFlags, así que los perfiles no tienen efecto hasta que lo actives.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Title" xml:space="preserve">
+    <value>Guardar los ajustes actuales como perfil</value>
+  </data>
+  <data name="Menu.Profiles.Save.Description" xml:space="preserve">
+    <value>Toma los FastFlags tal como están ahora. Si usas un nombre que ya existe, ese perfil se reemplaza.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Button" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Menu.Profiles.Select.Title" xml:space="preserve">
+    <value>Perfil</value>
+  </data>
+  <data name="Menu.Profiles.Summary" xml:space="preserve">
+    <value>{0} ajustes · {1} juegos</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Title" xml:space="preserve">
+    <value>Usar este perfil</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Description" xml:space="preserve">
+    <value>Aplicar pone sus ajustes en la página FastFlags; pulsa Guardar para conservarlos. Exportar crea un archivo que puedes compartir.</value>
+  </data>
+  <data name="Menu.Profiles.Apply.Button" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="Menu.Profiles.Export.Button" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="Menu.Profiles.Delete.Button" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Menu.Profiles.Games.Title" xml:space="preserve">
+    <value>Juegos de este perfil</value>
+  </data>
+  <data name="Menu.Profiles.Games.Description" xml:space="preserve">
+    <value>Escribe el número de la dirección del juego (roblox.com/games/NÚMERO/nombre). Un juego pertenece como mucho a un perfil.</value>
+  </data>
+  <data name="Menu.Profiles.AddGame.Button" xml:space="preserve">
+    <value>Añadir juego</value>
+  </data>
+  <data name="Menu.Profiles.RemoveGame.Button" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Menu.Profiles.Import.Title" xml:space="preserve">
+    <value>Importar un perfil</value>
+  </data>
+  <data name="Menu.Profiles.Import.Description" xml:space="preserve">
+    <value>Lee un archivo de perfil que alguien compartió. Solo se toman los FastFlags que Roblox permite, y los juegos nunca se importan.</value>
+  </data>
+  <data name="Menu.Profiles.Import.Button" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="Menu.Profiles.FileFilter" xml:space="preserve">
+    <value>Perfil de Prismstrap</value>
+  </data>
+  <data name="Menu.Profiles.ImportedName" xml:space="preserve">
+    <value>Importado</value>
+  </data>
+  <data name="Menu.Profiles.InvalidName" xml:space="preserve">
+    <value>El nombre debe tener de 1 a {0} caracteres y no puede contener / \ : * ? " &lt; &gt; |.</value>
+  </data>
+  <data name="Menu.Profiles.LimitReached" xml:space="preserve">
+    <value>Puedes guardar hasta {0} perfiles. Elimina alguno primero.</value>
+  </data>
+  <data name="Menu.Profiles.InvalidGame" xml:space="preserve">
+    <value>Escribe solo el número de la dirección del juego.</value>
+  </data>
+  <data name="Menu.Profiles.TooManyGames" xml:space="preserve">
+    <value>Un perfil puede tener hasta {0} juegos.</value>
+  </data>
+  <data name="Menu.Profiles.NotFound" xml:space="preserve">
+    <value>Ese perfil o juego ya no existe.</value>
+  </data>
+  <data name="Menu.Profiles.SaveFailed" xml:space="preserve">
+    <value>No se pudo escribir el archivo: {0}</value>
+  </data>
+  <data name="Menu.Profiles.Replace" xml:space="preserve">
+    <value>Ya existe un perfil llamado '{0}'. ¿Reemplazarlo?</value>
+  </data>
+  <data name="Menu.Profiles.Applied" xml:space="preserve">
+    <value>Los ajustes de '{0}' ya están en la página FastFlags. Pulsa Guardar para conservarlos.</value>
+  </data>
+  <data name="Menu.Profiles.DeleteConfirm" xml:space="preserve">
+    <value>¿Eliminar el perfil '{0}'?</value>
+  </data>
+  <data name="Menu.Profiles.ImportFailed" xml:space="preserve">
+    <value>Ese archivo no es un perfil de Prismstrap, o es demasiado grande.</value>
+  </data>
+  <data name="Menu.Profiles.ImportSkipped" xml:space="preserve">
+    <value>
+
+Se dejaron fuera {0} ajuste(s) porque Roblox no los permite o su valor no es válido: {1}.</value>
+  </data>
+  <data name="Menu.Profiles.ImportDone" xml:space="preserve">
+    <value>Se importó el perfil '{0}' con {1} ajuste(s).{2}</value>
+  </data>
 </root>

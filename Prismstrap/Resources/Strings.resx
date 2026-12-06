@@ -1420,4 +1420,108 @@ Your previous files were kept next to the originals with the ending .before-impo
   <data name="Menu.Appearance.LoadingTheme.SameAsMenu" xml:space="preserve">
     <value>Same as the menu</value>
   </data>
+  <data name="Menu.Profiles.Title" xml:space="preserve">
+    <value>Profiles</value>
+  </data>
+  <data name="Menu.Profiles.Description" xml:space="preserve">
+    <value>Save sets of FastFlag settings and switch between them. A game can have its own profile: when Roblox starts for that game, Prismstrap uses it, and for any other game it goes back to your own settings.</value>
+  </data>
+  <data name="Menu.Profiles.FlagManagerOff" xml:space="preserve">
+    <value>The FastFlag manager is turned off on the FastFlags page, so profiles have no effect until you turn it on.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Title" xml:space="preserve">
+    <value>Save current settings as a profile</value>
+  </data>
+  <data name="Menu.Profiles.Save.Description" xml:space="preserve">
+    <value>Takes the FastFlags as they are now. Saving under a name that exists replaces that profile.</value>
+  </data>
+  <data name="Menu.Profiles.Save.Button" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Menu.Profiles.Select.Title" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Menu.Profiles.Summary" xml:space="preserve">
+    <value>{0} settings · {1} games</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Title" xml:space="preserve">
+    <value>Use this profile</value>
+  </data>
+  <data name="Menu.Profiles.Actions.Description" xml:space="preserve">
+    <value>Apply puts its settings on the FastFlags page; press Save to keep them. Export writes a file you can share.</value>
+  </data>
+  <data name="Menu.Profiles.Apply.Button" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Menu.Profiles.Export.Button" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Menu.Profiles.Delete.Button" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Menu.Profiles.Games.Title" xml:space="preserve">
+    <value>Games for this profile</value>
+  </data>
+  <data name="Menu.Profiles.Games.Description" xml:space="preserve">
+    <value>Type the number from a game's address (roblox.com/games/NUMBER/name). A game belongs to one profile at most.</value>
+  </data>
+  <data name="Menu.Profiles.AddGame.Button" xml:space="preserve">
+    <value>Add game</value>
+  </data>
+  <data name="Menu.Profiles.RemoveGame.Button" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Menu.Profiles.Import.Title" xml:space="preserve">
+    <value>Import a profile</value>
+  </data>
+  <data name="Menu.Profiles.Import.Description" xml:space="preserve">
+    <value>Reads a profile file somebody shared. Only the FastFlags Roblox allows are taken, and games are never imported.</value>
+  </data>
+  <data name="Menu.Profiles.Import.Button" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Menu.Profiles.FileFilter" xml:space="preserve">
+    <value>Prismstrap profile</value>
+  </data>
+  <data name="Menu.Profiles.ImportedName" xml:space="preserve">
+    <value>Imported</value>
+  </data>
+  <data name="Menu.Profiles.InvalidName" xml:space="preserve">
+    <value>The name must have 1 to {0} characters and cannot contain / \ : * ? " &lt; &gt; |.</value>
+  </data>
+  <data name="Menu.Profiles.LimitReached" xml:space="preserve">
+    <value>You can keep up to {0} profiles. Delete one first.</value>
+  </data>
+  <data name="Menu.Profiles.InvalidGame" xml:space="preserve">
+    <value>Type only the number from the game's address.</value>
+  </data>
+  <data name="Menu.Profiles.TooManyGames" xml:space="preserve">
+    <value>A profile can have up to {0} games.</value>
+  </data>
+  <data name="Menu.Profiles.NotFound" xml:space="preserve">
+    <value>That profile or game no longer exists.</value>
+  </data>
+  <data name="Menu.Profiles.SaveFailed" xml:space="preserve">
+    <value>The file could not be written: {0}</value>
+  </data>
+  <data name="Menu.Profiles.Replace" xml:space="preserve">
+    <value>A profile named '{0}' already exists. Replace it?</value>
+  </data>
+  <data name="Menu.Profiles.Applied" xml:space="preserve">
+    <value>The settings of '{0}' are now on the FastFlags page. Press Save to keep them.</value>
+  </data>
+  <data name="Menu.Profiles.DeleteConfirm" xml:space="preserve">
+    <value>Delete the profile '{0}'?</value>
+  </data>
+  <data name="Menu.Profiles.ImportFailed" xml:space="preserve">
+    <value>That file is not a Prismstrap profile, or it is too large.</value>
+  </data>
+  <data name="Menu.Profiles.ImportSkipped" xml:space="preserve">
+    <value>
+
+{0} setting(s) were left out because Roblox does not allow them or their value is not valid: {1}.</value>
+  </data>
+  <data name="Menu.Profiles.ImportDone" xml:space="preserve">
+    <value>Imported the profile '{0}' with {1} setting(s).{2}</value>
+  </data>
 </root>

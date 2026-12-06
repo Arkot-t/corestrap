@@ -180,6 +180,9 @@ namespace Prismstrap
             {
                 bool showAlreadyRunningWarning = Process.GetProcessesByName(App.ProjectName).Length > 1;
 
+                // what is edited in the settings is the person's own FastFlags, not the ones a game's profile put there
+                ProfileService.RestoreOwnFlags();
+
                 var window = new UI.Elements.Settings.MainWindow(showAlreadyRunningWarning);
 
                 // typically we'd use Show(), but we need to block to ensure IPL stays in scope
